@@ -1,0 +1,88 @@
+{
+  "name": "DealCloud",
+  "id": 10,
+  "category": "CRM and Sales",
+  "one_liner": "DealCloud is a specialized CRM and deal management platform designed for capital markets and financial services firms to manage relationships, deals, and fund management.",
+  "auth_methods": [
+    "API key",
+    "Token"
+  ],
+  "self_serve": "paid-plan",
+  "self_serve_detail": "A developer needs to have an existing DealCloud account with a system admin role (e.g., Platform Manager) to retrieve the API key and client ID from their profile settings.",
+  "api_type": "REST",
+  "api_breadth": "broad",
+  "api_breadth_detail": "The API offers comprehensive endpoints for authentication, user management, schema querying, CRUD operations on core data like deals, contacts, and companies, as well as backups, real-time event publications, and relationship intelligence integrations.",
+  "existing_mcp": "yes-official",
+  "buildable_today": "yes",
+  "main_blocker": "paid-plan",
+  "evidence": [
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmxrWkpp9opcQXFXBdfVtnCWf2yA-k4bRGcFNdfR3zycaOXCiYnkBUn9KpdJlGLUcPEMsYiH8i4hwfgGXXu15d0rZfxr5QqKr6qQvMRlJjoMEE5WJACPsN9ywx"
+    },
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9G4c3Tek2aURvWAnLmQPOwLX6E-gHdMdT9lXCPUSvJ6a9AL7MgDlxXsXF6RfS_N5CBhdy4xatLxI-9bFj7ZG8uK3UGLPnjCc80MvGhrtrbuXBdcRqCWuwPQZnz8kT9lZIxYC36PYbONNJ8g=="
+    },
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2ePmGTU1qsetOoyD3uockMsxdFf-QVZmsCp4fDtOM5SlIBxT0qS1njHmw6IzaaPDOsO7oilVU07paGaRuZnUf26IPWpX-OR_P7RnkOVh71t-ZWjceWB3u5aDAWfNJpBedB7leqdaQfjBa5g=="
+    },
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1yMvHO5OqQ6i8YlUDgvG7n0Nu4jTJBeYB3sb7umEelanaee-_0G97h5aLZ3UUpYuRiyGUSzWXaciiYLHCSMyFYGZmqa2ePinbQP5ig_Q25eF175tuvcgN-jXO"
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMJ3qjUvmZJCkNipMPZgBptdPcPfBk0r6G40JL7qPEjaXk3806lWNqbmvrGpoS7jZDTyJretOLShsHjt0ZRDKpYe-2ttgIMr63aaPrUeTb_dV-YhT-AQmL3P0xW4A="
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhF_1cG68VwWcTF6c5sEfruDYbQGIXKb2FJ3Lovmz3OuP5Hih7GHxxsurXLTbQwpjHbgQzHfoecN6lWmx4WuDz4gwWhrdEPO1gtNPFeUpF00dUwcKniQ_GEnpwGBuFmL09ns352MKf07cTJXntEQVX96oLJofBsCI-mRArX9_X5_hrm6CTa2lvAjHcFZv9-ynWHLEq"
+    },
+    {
+      "claim": "self_serve",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhF_1cG68VwWcTF6c5sEfruDYbQGIXKb2FJ3Lovmz3OuP5Hih7GHxxsurXLTbQwpjHbgQzHfoecN6lWmx4WuDz4gwWhrdEPO1gtNPFeUpF00dUwcKniQ_GEnpwGBuFmL09ns352MKf07cTJXntEQVX96oLJofBsCI-mRArX9_X5_hrm6CTa2lvAjHcFZv9-ynWHLEq"
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhF_1cG68VwWcTF6c5sEfruDYbQGIXKb2FJ3Lovmz3OuP5Hih7GHxxsurXLTbQwpjHbgQzHfoecN6lWmx4WuDz4gwWhrdEPO1gtNPFeUpF00dUwcKniQ_GEnpwGBuFmL09ns352MKf07cTJXntEQVX96oLJofBsCI-mRArX9_X5_hrm6CTa2lvAjHcFZv9-ynWHLEq"
+    },
+    {
+      "claim": "api_type",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMJ3qjUvmZJCkNipMPZgBptdPcPfBk0r6G40JL7qPEjaXk3806lWNqbmvrGpoS7jZDTyJretOLShsHjt0ZRDKpYe-2ttgIMr63aaPrUeTb_dV-YhT-AQmL3P0xW4A="
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMJ3qjUvmZJCkNipMPZgBptdPcPfBk0r6G40JL7qPEjaXk3806lWNqbmvrGpoS7jZDTyJretOLShsHjt0ZRDKpYe-2ttgIMr63aaPrUeTb_dV-YhT-AQmL3P0xW4A="
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMJ3qjUvmZJCkNipMPZgBptdPcPfBk0r6G40JL7qPEjaXk3806lWNqbmvrGpoS7jZDTyJretOLShsHjt0ZRDKpYe-2ttgIMr63aaPrUeTb_dV-YhT-AQmL3P0xW4A="
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWKg2og4NT6-j1IqzF87pKTbdviY91YQFNVIGrS7iKWccZAscD6VHFfNXfwrtCc0LGn4xTzG4WkGJRNv7aX-wCqnX3MWMPN2bIWoBMTQRnt2mFi59fz4igaOFkDdfsw2P7nQ=="
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGREer6ksTWB_FowwD1k4StSAEjcei7ezQMzBwwvnTwnIWUBrKjDREc--EWu2g7tjx8lgfldctIobFLo2P5MN6b5UAD39x3HA3rWuZWY3TjdIQMjKmbq3ZJwVpXsdnmfgLG81CHbkQ="
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECHzp3g9SA4Q1qeSP-3KgpqrxUe1YbpFKRkxPxeVsjRgSAbrklvp3xK_qAF4M0zQSMG1vB5ABdOUqRhYLw8UqI0ecz516JTZ5m3FTF6Sp9qBt8CClXbq16FmegrACRt--ps1891IrOh2C8"
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxsC38wyjGtUkt7oNsX3_0Dt3HMp5iHxVOuxmBUB_P-iUBv20GY-A3FYJ6bY1RcRgG7JVQ0VGT5B_7ULJcMRegha6Rni7aHfr8I9XasqyI1ktAQmslEBH15YVE3c6kovlCDLk1nBzJuB4="
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEflbDTiM3fL2E-ZwFIAgT7gqIlMS2s3P1LSneAuUV_86NZRYn9kkgVdQIgD5wOSnOpPslg0hlMiTi7RTbNsI5mspMSwcUQQc_j2h1a1f1i1frCeLrjnR3V272_yb2ORjWj"
+    }
+  ],
+  "confidence": "high",
+  "notes": "Access to the DealCloud API requires an existing DealCloud account with system administrator privileges, indicating it is not available for free self-serve developer access.",
+  "researched_at": "2026-07-09T14:41:57.779Z",
+  "pass": "first"
+}

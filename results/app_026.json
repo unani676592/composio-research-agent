@@ -1,0 +1,64 @@
+{
+  "name": "Discord",
+  "id": 26,
+  "category": "Communications and Messaging",
+  "one_liner": "A free voice and text chat app for communities ranging from gamers to education and businesses.",
+  "auth_methods": [
+    "OAuth2",
+    "Token"
+  ],
+  "self_serve": "self-serve",
+  "self_serve_detail": "Developers can obtain API credentials (Client ID and Client Secret for OAuth2, or Bot Tokens) directly from the Discord Developer Portal without sales interaction.",
+  "api_type": "REST",
+  "api_breadth": "broad",
+  "api_breadth_detail": "The API covers a wide range of functionalities including user and guild management, message handling, bot interactions, application commands, and more.",
+  "existing_mcp": "yes-community",
+  "buildable_today": "yes",
+  "main_blocker": "none",
+  "evidence": [
+    {
+      "claim": "one_liner",
+      "url": "https://discord.com/"
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://discord.com/developers/docs/topics/oauth2"
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://discord.com/developers/docs/reference/authentication"
+    },
+    {
+      "claim": "self_serve",
+      "url": "https://discord.com/developers/applications"
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://discord.com/developers/applications"
+    },
+    {
+      "claim": "api_type",
+      "url": "https://discord.com/developers/docs/intro#api-overview"
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://discord.com/developers/docs/intro#api-overview"
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://discord.com/developers/docs/resources/channel#list-guild-channels"
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://github.com/SaseQ/discord-mcp"
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://github.com/BrainDAO/mcp-discord"
+    }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "researched_at": "2026-07-09T15:20:06.079Z",
+  "pass": "first"
+}

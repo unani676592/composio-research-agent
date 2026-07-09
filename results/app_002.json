@@ -1,0 +1,156 @@
+{
+  "name": "HubSpot",
+  "id": 2,
+  "category": "CRM and Sales",
+  "one_liner": "HubSpot is a comprehensive customer platform offering marketing, sales, customer service, and CRM software to help businesses grow.",
+  "auth_methods": [
+    "OAuth2",
+    "Token"
+  ],
+  "self_serve": "self-serve",
+  "self_serve_detail": "Developers can create a free HubSpot developer account and test portals to obtain API credentials (OAuth or private app access tokens) without needing to contact sales, although access to certain advanced APIs may be tied to paid HubSpot product tiers.",
+  "api_type": "REST",
+  "api_breadth": "broad",
+  "api_breadth_detail": "The HubSpot API offers extensive coverage across its platform, allowing management of CRM data (contacts, companies, deals, pipelines), marketing automation, sales tracking, CMS content, analytics, and customer service interactions.",
+  "existing_mcp": "yes-official",
+  "buildable_today": "yes",
+  "main_blocker": "none",
+  "evidence": [
+    {
+      "claim": "one_liner",
+      "url": "https://developers.hubspot.com/"
+    },
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELWlQ-jmsvK5ucG0Bhe6C4fogwjg6WN1CN5OeNFsZSswzLP1OLRdt0pWsw43izMM1CuCqzHQ0o3hKdsbYhu2KTdnnuj0PUZEnI3v2LBmll-P0U3rpzau9BOshkYheYQb1PN88PfmYbMb8C1svmF9Ci8g3VvJvdM8btMt0SUPaA6U70Jw=="
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://developers.hubspot.com/docs/api/overview"
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnWEXV5_73IQarscFg1RZfxTQNOh9bAXYzja9VK-lT1FkmvTFSd1pHedr1zA0qrhEE-mX_Fn1N1tSAm3EuoMfVJhIAtBLBoKrpEYzCDsV3h3ZdSs5RyLEb4Jish2AxLpzTGoFEO_xljA3qaIVhIdIZQw9JTvbC_QBRw_MZhQUYv3wUyuHTa4IMnraSg=="
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8X2CoFo4uGV5rkJrDylCO3ipCWgvaG43F3A4cuQBLn064UzT-34oJL8JQjzEOGHLJCKhwf2JcaBDLDR6hUDaUkCeo1hjABBApePlemXnX2zzXs6g8yJT3fBz_-CCQpXPGLqTjoFGg28v-NczxkTnsY2o7pndlfAkuBeOCV05BajFoNM="
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS2Np98fOmzTEi6nrILN-i1BqlGOFUm_-xOhVTnmsJ2I7wcvBQfI1jnAoOyLwjaTWG6skk5k63hw0Jkr0pwSF-WtbzdodOM4bTqAfOUzsMsoHz4eLDWTq5pQLz8uwXJx6QSraKjIs2v_ZwGDGLVy_BfXrlp9ujmJhw08jfDx0uuQkkpnaxUH9Jdd4LXP9aNzlGCVU4vhrHozY="
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF6DGW0Npjo5XgK2tZ0eZnuQ3Pimn52bPyYS24joR2wqO-i2uyQokV95bj99_NTL2wZPpORcRDaXPi0byHMWrlRsYv7ovz4HAS1ZNyJBsQdFx92C-tSaSR"
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWDu-pxJlsLZXiJ6Z9BygaccDKgrABWeeco1qYRuKE4LknMMh0gaU8SR7U7fHmETMUWruIYaf1NsaAxNW9pGYq9gSGiuzLkmiLA2wU174QS0VJt0ihEsQ7LSK3YkhJa9QLNMMk2kaOynU_qSDkbTRGXHFVUo1JYBFc2OQcVu6F2aQ=="
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjN_k-shua7qLgQXZOYx3pQOxMCzbvyPvaFfW5M2TQLOJe_ekhEg7qfHvI9ca0rhuA-NodSvOVZ8aha_-MJvrJjwQrulHlaQqts129dtz8cyTB5RGtE97PDi2nYWl5e1kEDLaC9HL435RO3yBVs-5UwoavW4GZvpu6RJ0ylvZvV7qNZCpcWnl3vcWuQitceux9-MS2o6UxufvJuiEBCmWwBHe8weM="
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFj5LUIRIrm7rPsswm2Xv5DxEDZRcFzPKeG8ib5HVR2elqXA3CeVET5n1QXSj0OQshr6a7fSfGRziTNN4UgXB_NZK617rEcGLBdrEhMZGnLBVKcmAdKfiV0ys5WvlrLcYIouEoXKYueoLPBv2t6B82gK-r2Qk2qUlmC4LMnsYrKXZU_99rbYs7lq6XKcZbZEHq9GKzik9AJMAKp38ZjjavC_k2Q4cs="
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6QinoLb9ebb1Z4qHemZ9rVdwDCOpFvj9xxypsx59g_xN8iesIk_Wv3npcNMO284rPep2CJGgKSVOW6cqrJhbhUE4fWNv4sX1304JsOJ7ATKAy0T6SMztyagilodCafTm5Yp24A3uesK3gH88sDdw9JBv_vp7eTtQ3BZd4d8Jw-6115oT_rJHzPCxJ0zFX71HoNlJvoreQfmhwbXeqHrCg7-4="
+    },
+    {
+      "claim": "self_serve",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuWa3J7vtbnkKLgG2xMDNB9huoEQVHs7VBHtfd6LrZaa-YwqIaK3EoSECpaGh7URiShprJfWcEjOksDV5A2MCLhQ_AeGPyBrv3vMcZiUhkx20WCQoJx6TOEgMJU_19Un7K"
+    },
+    {
+      "claim": "self_serve",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw-BwBGuYFet0CFCSE4u2a5depEFai8nN9efXeFvRoVZz2lO6ikWUf6f_q_WTPOlhiDPoqmCXCz4Zlu8kiFU_ui_Ig2AFT3mqLxaKgfkYI30rzTd8mSsUsqxthxbSXoXNlwHkTaxlY-UQbvHBhXInLKr-atXlWa62MttmSWomFUYrTXA=="
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://developers.hubspot.com/"
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS2Np98fOmzTEi6nrILN-i1BqlGOFUm_-xOhVTnmsJ2I7wcvBQfI1jnAoOyLwjaTWG6skk5k63hw0Jkr0pwSF-WtbzdodOM4bTqAfOUzsMsoHz4eLDWTq5pQLz8uwXJx6QSraKjIs2v_ZwGDGLVy_BfXrlp9ujmJhw08jfDx0uuQkkpnaxUH9Jdd4LXP9aNzlGCVU4vhrHozY="
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPXG0A7qFxdHvlhNqntGk7nAndUROVI8PzExvIdQUrInkCExlFO_ZH6IcLAAi0PuluUOy84tGeoyzmvdJp7RwMEbQQunIMMVpPDGRLC1H2gX7oDSTPkxeNt1MrEi2LVa6Y_KkiaDXiVitGzJBfjcoLXXmLJRvBrRgt9iF1OaG31I5GQKp4pc0u9nxX1I1qNlU="
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpKNfPnhMBkizCzzkjhj7aMgn9IaMi7vFxjYbD8KTJUcxfe0HVbEOMOio35OU1qqmpY6flCwB1HB1lbgOuKd2PTJLxHiew2qCFxCkP12pGsjcgZncRP0XN9c4rfdnMe2dG5UyqtVUXP5i9swDMgOjt"
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzFgOz7lvcA98KTnscBoU0QWg2NjMUGkPxI4cen-KHXGwWANqZlkzQT5gTDmfPRr2JbuaCbjwajPrZbjmmW-LZlhwkTa8hKzWs7bVCRrwgu7dxEjjoE3dj8DiFnxGPIWHobwAo8A3WJ8_0kawelEY="
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkbUT_EoQl9O5ZnwBRBKPuK_OsE6wIJuxtvff-eMbmSuzP_XCiULHpTe9ArIdZcnmiYTiUnb-P1DBZoyg6toIr26pSu3mgnMVXzCMDYoDHrc9wkw82A8-SJxhtfhvFLQYa2UDfUB6xPKp2sAXS5DVT1dWF4XGaAUzIq5JMVc2XV1GZr_HE6g=="
+    },
+    {
+      "claim": "api_type",
+      "url": "https://developers.hubspot.com/"
+    },
+    {
+      "claim": "api_type",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH896r5qDzeaEJGhknbHWLEtaXHpWALZydzPws2KGEFRFmNdsZNZlEN4VUraIt-BNZGcZ6oBReFjX9szo0W_shYHe5xk7TLxgngwMycqfnKUuITbyn9wG40KoUvzJBK8NE6nXvx1fkzDlRFZgYFjg-LPEGiPN7dIy0kLy5XtcJ6XypZOTV9oI3_-DK3"
+    },
+    {
+      "claim": "api_type",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETz1Fbuoc_tzVeFpTQBeI4ysa-KXMK7KD7vM7byvbIoo3el23VT_YPkriNLv_vyCvptsvY4T7HnH7zphXhnETCDB5JgRA5xQ0_RAHDmkVtGldbBVgJiwYHc2QQ7N5UycmWLkyfGgqHbIogOpRpdGn23ZfiuXPBkA=="
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhL1whLa_LoxgJ9nD3Fgd3mm3m-oXLel4luTfM6k5Nl4yHT7lw_jQj_IWLQuc_p5J8qxOTATtzTHxFHs9A3Q6-67xK-AwFhTYOCkr9DiqmtXBgIrp6l-U5j7427tjrfk8ePT0KN8wrtj83frTOu7C2goz0soKO5w=="
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH896r5qDzeaEJGhknbHWLEtaXHpWALZydzPws2KGEFRFmNdsZNZlEN4VUraIt-BNZGcZ6oBReFjX9szo0W_shYHe5xk7TLxgngwMycqfnKUuITbyn9wG40KoUvzJBK8NE6nXvx1fkzDlRFZgYFjg-LPEGiPN7dIy0kLy5XtcJ6XypZOTV9oI3_-DK3"
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2-4N5kbwPdkPp4PVsvgB1YcrN2gYKzh48LvAu98NvJs1T2Ae80C5rWLFMnoyk1mzt-B80rxYb8K3kluNAOsprBTqhcXmhZjbdDUTLpQoS4ahq0JfTNZPf5Bv3NYa6eXAmVpumZeNdFXdlQafWkpqymH2ygKza_3Bg_LCf"
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGO_PYK0LmxwNGIR4OsOatY6CGL35hUeE3cdszNF4bSsjZpibjDBDmfr9Uq3AGyLTxyzx-IgzcGU0sV_AvMpUGw00NkQqhS0GG99r12RDs6371E0Pf-NCWnJ57KUDq1A7q-f8zNiVsvdqsu4FCHVNdfY5G29q_ndpLGHF1fvft4JBZcf_wWTQVNkOA8R-A="
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhL1whLa_LoxgJ9nD3Fgd3mm3m-oXLel4luTfM6k5Nl4yHT7lw_jQj_IWLQuc_p5J8qxOTATtzTHxFHs9A3Q6-67xK-AwFhTYOCkr9DiqmtXBgIrp6l-U5j7427tjrfk8ePT0KN8wrtj83frTOu7C2goz0soKO5w=="
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH896r5qDzeaEJGhknbHWLEtaXHpWALZydzPws2KGEFRFmNdsZNZlEN4VUraIt-BNZGcZ6oBReFjX9szo0W_shYHe5xk7TLxgngwMycqfnKUuITbyn9wG40KoUvzJBK8NE6nXvx1fkzDlRFZgYFjg-LPEGiPN7dIy0kLy5XtcJ6XypZOTV9oI3_-DK3"
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2-4N5kbwPdkPp4PVsvgB1YcrN2gYKzh48LvAu98NvJs1T2Ae80C5rWLFMnoyk1mzt-B80rxYb8K3kluNAOsprBTqhcXmhZjbdDUTLpQoS4ahq0JfTNZPf5Bv3NYa6eXAmVpumZeNdFXdlQafWkpqymH2ygKza_3Bg_LCf"
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGO_PYK0LmxwNGIR4OsOatY6CGL35hUeE3cdszNF4bSsjZpibjDBDmfr9Uq3AGyLTxyzx-IgzcGU0sV_AvMpUGw00NkQqhS0GG99r12RDs6371E0Pf-NCWnJ57KUDq1A7q-f8zNiVsvdqsu4FCHVNdfY5G29q_ndpLGHF1fvft4JBZcf_wWTQVNkOA8R-A="
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH896r5qDzeaEJGhknbHWLEtaXHpWALZydzPws2KGEFRFmNdsZNZlEN4VUraIt-BNZGcZ6oBReFjX9szo0W_shYHe5xk7TLxgngwMycqfnKUuITbyn9wG40KoUvzJBK8NE6nXvx1fkzDlRFZgYFjg-LPEGiPN7dIy0kLy5XtcJ6XypZOTV9oI3_-DK3"
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFs0T7kE32teR67Lp2gjU9myYXEMVoN2z5d8lzRzBX2F6FHT0IDC12Cw4PTCf-nq2J4npEX6vwknzx-r5ToG9mdWYbBcwinqSQAMIV7vM89Sdwa2akYCk_gfdzVUEhlotkYxqG-qxU="
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUj0ydsNP_pYWHE1kzFNUxSFBC3u0nZcIoNgxd403mSAyHV_8Fj6SDLBg6c14MEH1GMSjeR1OM9s7hyT8W9K4OKIl1tEYQ0gheWXqIJOfklyqOzkfi5fpPds3wdF-MQnNWWWwZA1iG"
+    }
+  ],
+  "confidence": "high",
+  "notes": "HubSpot officially deprecated API keys in late 2022, recommending OAuth and private app access tokens for authentication. Service keys are currently in public beta for direct REST API queries. The availability of specific APIs can vary depending on the HubSpot product and subscription tier.",
+  "researched_at": "2026-07-09T14:41:28.506Z",
+  "pass": "first"
+}

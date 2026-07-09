@@ -1,0 +1,60 @@
+{
+  "name": "Aircall",
+  "id": 29,
+  "category": "Communications and Messaging",
+  "one_liner": "Aircall is a cloud-based phone system and call-center platform that provides REST APIs and webhooks for accessing calls, contacts, users, numbers, and other related resources.",
+  "auth_methods": [
+    "Basic",
+    "OAuth2"
+  ],
+  "self_serve": "paid-plan",
+  "self_serve_detail": "Developers can generate API keys from the Aircall Dashboard under Integrations & API > API Keys. However, sending messages via the Message API requires the Aircall Professional plan.",
+  "api_type": "REST",
+  "api_breadth": "broad",
+  "api_breadth_detail": "The API covers core functionalities such as managing calls, users, teams, numbers, and contacts, as well as enabling messaging and webhook functionalities.",
+  "existing_mcp": "yes-official",
+  "buildable_today": "yes",
+  "main_blocker": "none",
+  "evidence": [
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKdjQ-MFIk81mpPWUqzzINCv04hXqEkeQhMy7p-IRBcQ8tCl7IPVIg9aM39NISsM7juOldhY2cWSJQviGqSx7afxKrXv2waEowEcPe1DeJ2WZfWBOB_Axrx7R7k07sWDVkAgO2PYlAAsKrEfW4PL0J04Cogmd7"
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKdjQ-MFIk81mpPWUqzzINCv04hXqEkeQhMy7p-IRBcQ8tCl7IPVIg9aM39NISsM7juOldhY2cWSJQviGqSx7afxKrXv2waEowEcPe1DeJ2WZfWBOB_Axrx7R7k07sWDVkAgO2PYlAAsKrEfW4PL0J04Cogmd7"
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIlCU1smBkz-T97JbJxEUaKSMZ19UTzSrVPReh1rlQumsk0C5Jkvun00lHGktrgQT9IlNQ_sKrwvHrDoTeHRI-f7PCZkGiQhq6Nb8WCWo89gIMnAfHhhYudgxq1MvdV6azGgGLxg=="
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEHocwMx68jY1PNI1Ie2NtdKGSgMoo6wSfER5TdG38vXNtx9M0xontq6G_Xb6iRpv_Pw_mezlH4658xfLdG06ihHH65mLrvGCjP9OTrV6EhDIgbM3QZfXA27R_tt3BGjseL-hn1RNwUbuoEx3TQljAGko="
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQSnmHp6glLpGBnlkprgcx-x6jaPPezXsHzEVyTmZkP1eaLQWtV2tHnWy_enig5rxnot9_AT1SFravSKKrPbGQ_OnnIcYX_XEXbcaj1p8S6mKstuisxOyePMBjOIB94rMLFF3lH6JJt3ahZNoP1UrwQGMT1G6vcuWbKuoGG1Q_0XRV"
+    },
+    {
+      "claim": "api_type",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIlCU1smBkz-T97JbJxEUaKSMZ19UTzSrVPReh1rlQumsk0C5Jkvun00lHGktrgQT9IlNQ_sKrwvHrDoTeHRI-f7PCZkGiQhq6Nb8WCWo89gIMnAfHhhYudgxq1MvdV6azGgGLxg=="
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKdjQ-MFIk81mpPWUqzzINCv04hXqEkeQhMy7p-IRBcQ8tCl7IPVIg9aM39NISsM7juOldhY2cWSJQviGqSx7afxKrXv2waEowEcPe1DeJ2WZfWBOB_Axrx7R7k07sWDVkAgO2PYlAAsKrEfW4PL0J04Cogmd7"
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKdjQ-MFIk81mpPWUqzzINCv04hXqEkeQhMy7p-IRBcQ8tCl7IPVIg9aM39NISsM7juOldhY2cWSJQviGqSx7afxKrXv2waEowEcPe1DeJ2WZfWBOB_Axrx7R7k07sWDVkAgO2PYlAAsKrEfW4PL0J04Cogmd7"
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTxRj3IkGzEU0af0p_P-186Hg9IcOhOjJVWHAwiugqkjxnibJH0RN5lPOZ0OZ7KZsHPx4rPhrvMHSkYOuuzE8WLqdMDwEPXAYium_l9f6PoHXzBVl1sUTjfBLNvz1l74SwLucSMwnUIunW8d7tWA9XbZg0FL0Cg5iBOcsq1-8ghu8Myp2-tJ3Ibm5d84hI"
+    }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "researched_at": "2026-07-09T15:20:30.570Z",
+  "pass": "first"
+}

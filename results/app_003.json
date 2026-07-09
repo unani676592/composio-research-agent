@@ -1,0 +1,116 @@
+{
+  "name": "Pipedrive",
+  "id": 3,
+  "category": "CRM and Sales",
+  "one_liner": "Pipedrive is a CRM platform that helps sales teams manage their sales pipelines, track deals, and automate sales processes to drive business growth.",
+  "auth_methods": [
+    "OAuth2",
+    "API key"
+  ],
+  "self_serve": "self-serve",
+  "self_serve_detail": "Developers can obtain an API token from their Pipedrive account settings under Personal preferences > API, or they can create a free developer sandbox account to get credentials for building and testing applications.",
+  "api_type": "REST",
+  "api_breadth": "broad",
+  "api_breadth_detail": "The API covers the majority of Pipedrive's core product functionality, enabling CRUD operations on entities like deals, contacts, organizations, activities, and custom fields, and supports webhooks for real-time data changes.",
+  "existing_mcp": "yes-official",
+  "buildable_today": "yes",
+  "main_blocker": "none",
+  "evidence": [
+    {
+      "claim": "Pipedrive is a CRM platform that helps sales teams manage their sales pipelines, track deals, and automate sales processes to drive business growth.",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdDuMv0SwhCD1HzrMim_NquT3jEflHHfYO1X2X74Gc-JVSVVY_4CzbweDoox-VCxBmVkbUjRjUCJ5S-1dUt2LrEs3YbMjlffyndnWbmyTrwbi_O5SLMDOjPjrVbir6Eg_IkLC3SxcI"
+    },
+    {
+      "claim": "Pipedrive is a CRM platform that helps sales teams manage their sales pipelines, track deals, and automate sales processes to drive business growth.",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETDq_NRaCtdLq2SCSxJ5_i331JY6b9Bb3xGmxI5LKmAZKbCM3tIwN_dOS6ROxS2Vzm6meJV2d0pOXeLEzuvaJyl6cb37CjpFz9-L_BFnr5UECZxsGlsG_o7PNx2KdcJbmnLdm36bSJ_5B1YbndAZBbh8h-7aHTv46a"
+    },
+    {
+      "claim": "Pipedrive is a CRM platform that helps sales teams manage their sales pipelines, track deals, and automate sales processes to drive business growth.",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHvEZLeKGplmGlbvXg3TmPdo5NugYNzwbMHBGg3MctawYll414PcFxCCDtcTM2wCmj_5CuxIgrOD7S76E28NBnqInIqQS61lzYtlz4_5n-pbax0g9TdC_lFuEvszuP6At2OgHXxoXtj7QQvwBNT11BknDp1ZBAwAYjAurYYCcIwtp8x6p0conEa5YSw-Yt5kTd20U80VGVY1drBXvry-J3yeFFrfrlR2mprQJnhfuNVsOWZueXV8g8njVc6g"
+    },
+    {
+      "claim": "API key",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFesHKMOG_ZGnUtXptZZRDL2TJ_CYWfDWdjA_PNfIF02Zh6V0ZkhQx8j8-Rv7AIYlfVAJOFH5soNVr_ucy-3Q2it9hfEQCQu3uPR-MJvCAltRy9kNreQlRaXpN7-Xy5X3PYppE-Xa3aQ=="
+    },
+    {
+      "claim": "API key",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdDuMv0SwhCD1HzrMim_NquT3jEflHHfYO1X2X74Gc-JVSVVY_4CzbweDoox-VCxBmVkbUjRjUCJ5S-1dUt2LrEs3YbMjlffyndnWbmyTrwbi_O5SLMDOjPjrVbir6Eg_IkLC3SxcI"
+    },
+    {
+      "claim": "OAuth2",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFesHKMOG_ZGnUtXptZZRDL2TJ_CYWfDWdjA_PNfIF02Zh6V0ZkhQx8j8-Rv7AIYlfVAJOFH5soNVr_ucy-3Q2it9hfEQCQu3uPR-MJvCAltRy9kNreQlRaXpN7-Xy5X3PYppE-Xa3aQ=="
+    },
+    {
+      "claim": "OAuth2",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtntLUlSsn-SVQ8YLgLtSW8uJKsUnSJX1GmSCxAUplegfW6wZlZ96wiW18kaNuUKETARF1T6VlHJ4xtzU86ojotRLEWDgf4Ik2sNBglgQ0FYnqCQ-ehEL0xUNj4TfjEVEHEH72MzA3QqoDaA=="
+    },
+    {
+      "claim": "Developers can obtain an API token from their Pipedrive account settings under Personal preferences > API",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGXB0dwLyxnAjW8ggA0HSGfRZx8mFVgs-AyMKLU7ySseLw6Gn5wdZb5ykYjoi2iHOoC9rR6W5fTvyGm0PiGLkfgpI6ehhAXvpmVT48kNeWWRWhpWVWIDTkXnpYMeoUbELGbaFIoonVYLrAtjsWcecXYun0FDwApCEgynvj4kCSkpr1JE3wfQ=="
+    },
+    {
+      "claim": "or they can create a free developer sandbox account to get credentials for building and testing applications.",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdDuMv0SwhCD1HzrMim_NquT3jEflHHfYO1X2X74Gc-JVSVVY_4CzbweDoox-VCxBmVkbUjRjUCJ5S-1dUt2LrEs3YbMjlffyndnWbmyTrwbi_O5SLMDOjPjrVbir6Eg_IkLC3SxcI"
+    },
+    {
+      "claim": "or they can create a free developer sandbox account to get credentials for building and testing applications.",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN-5bcJZdPW2VDI0C_FMZMdpVNtVQ_koVK_YyUEdU3PKyjlKaKychJTg0o_AAdDpVEKR42soZxGV-aqhxjA4osBfYGcCLcBFXj6NGaHYXGJTFzSrI7an31lg9PoXrCd0UkyK0jHyUKxE394wAbpA=="
+    },
+    {
+      "claim": "or they can create a free developer sandbox account to get credentials for building and testing applications.",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6g_iyHNb4J6gXWVQ-EsRJ20PY7Ljl-lK1mMUyeytgQMAu_bmE6swNQYAOVH4AIfLyVIeG8_lfjwnW1pHzbNfXR_0f1-2G4_12hD3j3gbwWoj53y0SfuhEGNDPMkVILialu1WvDjFfm5MTog8DFTE="
+    },
+    {
+      "claim": "REST",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdDuMv0SwhCD1HzrMim_NquT3jEflHHfYO1X2X74Gc-JVSVVY_4CzbweDoox-VCxBmVkbUjRjUCJ5S-1dUt2LrEs3YbMjlffyndnWbmyTrwbi_O5SLMDOjPjrVbir6Eg_IkLC3SxcI"
+    },
+    {
+      "claim": "REST",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLdtd5bgt-gTUqswNnbOPgXuBsGgHaSeikyDdBiU8VzEylMPOOsT90pBvT3-alvFCNEWbMAG_gfJoFeqmCnZt_cTk2-I02gyNOy6u96pJBMoEsjezH_jlFyjDtpg7i_ly-KmlOVMHp8lRH5fw_sT-LmTrtPR8"
+    },
+    {
+      "claim": "REST",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFesHKMOG_ZGnUtXptZZRDL2TJ_CYWfDWdjA_PNfIF02Zh6V0ZkhQx8j8-Rv7AIYlfVAJOFH5soNVr_ucy-3Q2it9hfEQCQu3uPR-MJvCAltRy9kNreQlRaXpN7-Xy5X3PYppE-Xa3aQ=="
+    },
+    {
+      "claim": "REST",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERWTpxxdctdsfKdLVewg90e5M2vWSJICi5SOWe85wuW0KfvuNvidmWtQfpP8IPEOnw_KDy9BBXzX9iZNQIuwD_lUZkYLqw1hjs7IUmMBDkys1LRdWDZSgsR6Tfh7TZ70k99DY5C3-nnWkuVYQALjimwygp1dMjok44MDp0lNnJL-U="
+    },
+    {
+      "claim": "The API covers the majority of Pipedrive's core product functionality, enabling CRUD operations on entities like deals, contacts, organizations, activities, and custom fields, and supports webhooks for real-time data changes.",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdDuMv0SwhCD1HzrMim_NquT3jEflHHfYO1X2X74Gc-JVSVVY_4CzbweDoox-VCxBmVkbUjRjUCJ5S-1dUt2LrEs3YbMjlffyndnWbmyTrwbi_O5SLMDOjPjrVbir6Eg_IkLC3SxcI"
+    },
+    {
+      "claim": "The API covers the majority of Pipedrive's core product functionality, enabling CRUD operations on entities like deals, contacts, organizations, activities, and custom fields, and supports webhooks for real-time data changes.",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTPGbDe7SafkTqciq4KKkMuFDZ4d32rDV2kWlaNi-4i9fO59fkaRjftrrnnWV2DE6uKclpDby-aboEsz5E38hNDh2S-g1QwxBug-0IDMY9Jp376rOXSdI-Mr-pwR1o13x4-jOAQpTrly9J"
+    },
+    {
+      "claim": "The API covers the majority of Pipedrive's core product functionality, enabling CRUD operations on entities like deals, contacts, organizations, activities, and custom fields, and supports webhooks for real-time data changes.",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLdtd5bgt-gTUqswNnbOPgXuBsGgHaSeikyDdBiU8VzEylMPOOsT90pBvT3-alvFCNEWbMAG_gfJoFeqmCnZt_cTk2-I02gyNOy6u96pJBMoEsjezH_jlFyjDtpg7i_ly-KmlOVMHp8lRH5fw_sT-LmTrtPR8"
+    },
+    {
+      "claim": "The API covers the majority of Pipedrive's core product functionality, enabling CRUD operations on entities like deals, contacts, organizations, activities, and custom fields, and supports webhooks for real-time data changes.",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHA0r41mNR6G7XRXJSL-N4HbbM7ufiKLCHnrupnDyi9DVBCvDnrFnMuCheWhiOczk4y7cvl0yqTr9xaMsnKUCzMt9qSz4_9N9cuJ1nd9LkOHMZvOffYHATnAvHHev2wpUJA-c1Otq"
+    },
+    {
+      "claim": "The API covers the majority of Pipedrive's core product functionality, enabling CRUD operations on entities like deals, contacts, organizations, activities, and custom fields, and supports webhooks for real-time data changes.",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERWTpxxdctdsfKdLVewg90e5M2vWSJICi5SOWe85wuW0KfvuNvidmWtQfpP8IPEOnw_KDy9BBXzX9iZNQIuwD_lUZkYLqw1hjs7IUmMBDkys1LRdWDZSgsR6Tfh7TZ70k99DY5C3-nnWkuVYQALjimwygp1dMjok44MDp0lNnJL-U="
+    },
+    {
+      "claim": "Pipedrive offers an in-app Marketplace for users to integrate all the tools in their tech stack.",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN-5bcJZdPW2VDI0C_FMZMdpVNtVQ_koVK_YyUEdU3PKyjlKaKychJTg0o_AAdDpVEKR42soZxGV-aqhxjA4osBfYGcCLcBFXj6NGaHYXGJTFzSrI7an31lg9PoXrCd0UkyK0jHyUKxE394wAbpA=="
+    },
+    {
+      "claim": "Pipedrive's Marketplace offers more than 500+ ready-made integrations.",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGKcToWLia_0fMwf1yPEuIusLY62IfoIu9AXp0RuelI_7ZpbZK9RGVTIVOiNpIQhHc5qsao0Cn9o5pD3r4oXmw08DtGMeFsHXehBn8IYw7AAccGX6wcAnXY4ByqXNFYLpzqih_rJs_scjljkyOtOkgaj35"
+    },
+    {
+      "claim": "The Pipedrive API includes various endpoints to help you build an app for the Pipedrive Marketplace.",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtntLUlSsn-SVQ8YLgLtSW8uJKsUnSJX1GmSCxAUplegfW6wZlZ96wiW18kaNuUKETARF1T6VlHJ4xtzU86ojotRLEWDgf4Ik2sNBglgQ0FYnqCQ-ehEL0xUNj4TfjEVEHEH72MzA3QqoDaA=="
+    }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "researched_at": "2026-07-09T14:41:38.641Z",
+  "pass": "first"
+}

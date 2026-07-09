@@ -1,0 +1,56 @@
+{
+  "name": "Gladly",
+  "id": 20,
+  "category": "Support and Helpdesk",
+  "one_liner": "Gladly is a customer service software that centralizes customer interactions across multiple channels into a single conversation timeline, enabling efficient and personalized support.",
+  "auth_methods": [
+    "Basic",
+    "OAuth2"
+  ],
+  "self_serve": "trial-gated",
+  "self_serve_detail": "A 30-day free trial is available for the Shopify plan, which is usage-based and has a spending cap. Other plans require a demo and are quote-based.",
+  "api_type": "REST",
+  "api_breadth": "moderate",
+  "api_breadth_detail": "The API covers managing customer profile data, interacting with customer timelines, retrieving order information, and enabling actions in external systems.",
+  "existing_mcp": "no",
+  "buildable_today": "yes",
+  "main_blocker": "none",
+  "evidence": [
+    {
+      "claim": "auth_methods",
+      "url": "https://help.gladly.com/hc/en-us/articles/4407908747417-Authentication"
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://developer.gladly.com/rest-api/"
+    },
+    {
+      "claim": "self_serve",
+      "url": "https://apps.shopify.com/gladly"
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://apps.shopify.com/gladly"
+    },
+    {
+      "claim": "api_type",
+      "url": "https://developer.gladly.com/rest-api/"
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://developer.gladly.com/rest-api/"
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://developer.gladly.com/actions-api/"
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://developer.gladly.com/lookup-api/"
+    }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "researched_at": "2026-07-09T15:19:42.965Z",
+  "pass": "first"
+}

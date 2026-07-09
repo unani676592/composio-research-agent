@@ -1,0 +1,60 @@
+{
+  "name": "Slack",
+  "id": 21,
+  "category": "Communications and Messaging",
+  "one_liner": "Slack is a channel-based messaging platform that transforms how organizations communicate and work.",
+  "auth_methods": [
+    "OAuth2",
+    "API key"
+  ],
+  "self_serve": "self-serve",
+  "self_serve_detail": "Developers can create a Slack app and obtain credentials by visiting the Slack API website and following the app creation process, which involves defining scopes and installing the app to a workspace.",
+  "api_type": "REST",
+  "api_breadth": "broad",
+  "api_breadth_detail": "The API covers a wide range of functionalities including messaging, channel management, user information, file handling, and workflow automation.",
+  "existing_mcp": "yes-official",
+  "buildable_today": "yes",
+  "main_blocker": "none",
+  "evidence": [
+    {
+      "claim": "one_liner",
+      "url": "https://api.slack.com/"
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://api.slack.com/authentication/overview"
+    },
+    {
+      "claim": "self_serve",
+      "url": "https://api.slack.com/authentication/oauth-v2-cli"
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://api.slack.com/authentication/oauth-v2-cli"
+    },
+    {
+      "claim": "api_type",
+      "url": "https://api.slack.com/web-api"
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://api.slack.com/web-api"
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://api.slack.com/web-api"
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://slack.com/integrations"
+    },
+    {
+      "claim": "buildable_today",
+      "url": "https://api.slack.com/"
+    }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "researched_at": "2026-07-09T15:19:39.068Z",
+  "pass": "first"
+}

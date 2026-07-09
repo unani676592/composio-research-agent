@@ -1,0 +1,82 @@
+{
+  "name": "Zendesk",
+  "id": 11,
+  "category": "Support and Helpdesk",
+  "one_liner": "Zendesk provides a customer service and engagement platform that allows businesses to manage customer interactions across various channels, including ticketing, help center, live chat, and voice.",
+  "auth_methods": [
+    "OAuth2",
+    "API key",
+    "Basic",
+    "JWT"
+  ],
+  "self_serve": "self-serve",
+  "self_serve_detail": "Developers can create a free 14-day trial account for the Zendesk Sunshine Platform, which grants access to all features of the Professional plan, allowing them to generate API tokens or configure OAuth clients for API access without needing to contact sales.",
+  "api_type": "REST",
+  "api_breadth": "broad",
+  "api_breadth_detail": "The Zendesk API covers a wide range of functionalities including ticketing, help center management, live chat, voice, sales CRM, custom data, messaging, and AI agents, allowing for extensive customization and integration.",
+  "existing_mcp": "yes-official",
+  "buildable_today": "yes",
+  "main_blocker": "none",
+  "evidence": [
+    {
+      "claim": "what the app does, one sentence",
+      "url": "https://developer.zendesk.com/documentation/getting_started/develop-on-the-zendesk-sunshine-platform/"
+    },
+    {
+      "claim": "OAuth2",
+      "url": "https://developer.zendesk.com/documentation/developer-docs/security-and-authentication/"
+    },
+    {
+      "claim": "API key",
+      "url": "https://developer.zendesk.com/documentation/developer-docs/security-and-authentication/"
+    },
+    {
+      "claim": "Basic",
+      "url": "https://developer.zendesk.com/documentation/developer-docs/security-and-authentication/"
+    },
+    {
+      "claim": "JWT",
+      "url": "https://developer.zendesk.com/documentation/developer-docs/sunshine-conversations/api-authentication/"
+    },
+    {
+      "claim": "self-serve",
+      "url": "https://www.zendesk.com/pricing/"
+    },
+    {
+      "claim": "exactly how a developer gets credentials, and what gates exist",
+      "url": "https://www.zendesk.com/pricing/"
+    },
+    {
+      "claim": "exactly how a developer gets credentials, and what gates exist",
+      "url": "https://developer.zendesk.com/documentation/getting_started/develop-on-the-zendesk-sunshine-platform/"
+    },
+    {
+      "claim": "REST",
+      "url": "https://developer.zendesk.com/documentation/getting_started/develop-on-the-zendesk-sunshine-platform/"
+    },
+    {
+      "claim": "SDK-only",
+      "url": "https://developer.zendesk.com/documentation/developer-docs/web-widget-and-sdks/"
+    },
+    {
+      "claim": "broad",
+      "url": "https://developer.zendesk.com/documentation/developer-docs/api-reference/"
+    },
+    {
+      "claim": "1 sentence on what the API covers",
+      "url": "https://developer.zendesk.com/documentation/developer-docs/api-reference/"
+    },
+    {
+      "claim": "yes-official",
+      "url": "https://developer.zendesk.com/documentation/getting_started/develop-on-the-zendesk-sunshine-platform/"
+    },
+    {
+      "claim": "yes-official",
+      "url": "https://developer.zendesk.com/documentation/developer-docs/web-widget-and-sdks/"
+    }
+  ],
+  "confidence": "high",
+  "notes": "Basic authentication using email and password is still supported for existing customers but Zendesk recommends switching to API tokens or OAuth for improved security. JWT is specifically for the Sunshine Conversations API.",
+  "researched_at": "2026-07-09T14:42:19.397Z",
+  "pass": "first"
+}

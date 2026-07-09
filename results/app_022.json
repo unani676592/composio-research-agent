@@ -1,0 +1,52 @@
+{
+  "name": "Twilio",
+  "id": 22,
+  "category": "Communications and Messaging",
+  "one_liner": "Twilio is a cloud communications platform that enables developers to build and scale communication features like voice calls, messaging, video chats, and email into their applications.",
+  "auth_methods": [
+    "API key",
+    "Basic"
+  ],
+  "self_serve": "self-serve",
+  "self_serve_detail": "Developers can sign up for a free trial account on the Twilio website to obtain API credentials (Account SID and Auth Token, or API Keys).",
+  "api_type": "REST",
+  "api_breadth": "broad",
+  "api_breadth_detail": "Twilio offers a wide range of APIs for messaging (SMS, MMS, WhatsApp), voice calls, video, email (SendGrid), authentication (Verify API), and customer data management.",
+  "existing_mcp": "yes-official",
+  "buildable_today": "yes",
+  "main_blocker": "none",
+  "evidence": [
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXlyDHnyNmogWvE-VcsCWTDQ9kL4N0MLob4iG-XaFGMTxHRNA-nI9ZdkcSd9DvWibjpwmwMK3RF4jWM8_LUt34QxeJ3hKqlZKbJQoJueoTVwFewegykhnJH66E-yAx"
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUljt0iSR6jP5XmxzeaCIYg-uvBwdR9Bs4F--wLOzjf0TtbCOOVCxJrNqmokwlfH2ulSbjUXCmtX-Fy4QXtjHYHwxD9hJPdlkez4er5OGqoOmbDSrqo4p57w9cuJn4"
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmCli7mP0bWF2PEVthOz9D8_KNL1gD_smKkMEkDitcizlaMQo7YUdLDEXlNhMuXSObcA3O7zwYi_PVWaZiwr8LKopSNqq5CJAUj_ZbxaSUVIx12gHa6fSZefBroCN8-JxleJ-CNLc="
+    },
+    {
+      "claim": "api_type",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG64a3Rk4W24TzIwSAGaibvP4-X1zx9bWRm5uQ-euFfIE87DSPBLjlsKSPEm3LsNGiaNmEUIO1qY_LVIv3FXCm18A4ih8Wl7IAX1TQ_TTl5sp5e03Eq72Ws9dvvjoc9nHk="
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXlyDHnyNmogWvE-VcsCWTDQ9kL4N0MLob4iG-XaFGMTxHRNA-nI9ZdkcSd9DvWibjpwmwMK3RF4jWM8_LUt34QxeJ3hKqlZKbJQoJueoTVwFewegykhnJH66E-yAx"
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXlyDHnyNmogWvE-VcsCWTDQ9kL4N0MLob4iG-XaFGMTxHRNA-nI9ZdkcSd9DvWibjpwmwMK3RF4jWM8_LUt34QxeJ3hKqlZKbJQoJueoTVwFewegykhnJH66E-yAx"
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoJNeRdFhqClWPWTnDHm42_rpyTi_XBfZkEvOFQsk40BRmw9V5ZedMHoeOi_cdU2OpAdX2z8YwwdWl3pVlMgMuyiqe5Ls242mAMU_iME23q83qVHeRSu-iQA="
+    }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "researched_at": "2026-07-09T15:19:10.164Z",
+  "pass": "first"
+}

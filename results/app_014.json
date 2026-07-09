@@ -1,0 +1,112 @@
+{
+  "name": "Front",
+  "id": 14,
+  "category": "Support and Helpdesk",
+  "one_liner": "Front is an AI-powered customer operations platform that unifies customer communication across multiple channels into a shared inbox for teams to collaborate and automate workflows.",
+  "auth_methods": [
+    "OAuth2",
+    "API key"
+  ],
+  "self_serve": "self-serve",
+  "self_serve_detail": "A developer can create a free developer account by signing up on the Front Developer Portal, which provides access to a sandbox environment and allows the generation of API tokens for building and testing integrations.",
+  "api_type": "REST",
+  "api_breadth": "broad",
+  "api_breadth_detail": "The Core API allows developers to read, create, update, and delete a wide range of data across Front's entities such as conversations, contacts, inboxes, messages, comments, and tags, and also supports webhooks for real-time updates.",
+  "existing_mcp": "yes-official",
+  "buildable_today": "yes",
+  "main_blocker": "none",
+  "evidence": [
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEH4yHzxNi8R44SGxFAnNUQknkNpl6q7Gb-A7Q1urTAlBhNk31u2VLzJKOF9tIOArc3aMxaJx3DGwPJsP220pDN19jT0shPDkFfPf3yQJzVKk-OckhjEuUYgOfsvtAzSqjQ4R5BAa0qVYG8"
+    },
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbTOsMn23ZbS4JdDOwSmoRQuZ9nZFLuMfdAGqMbVriCfIadxTNdxn6847XZEUk1_xDTdGUCq69S5y4CRuVA0AwKK1_7cTdMShtBV3v-PBHNbNFZ1xb6ki7XHByRCPhQHsHW2w16kr2_XeiLFGG"
+    },
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnl79IyRvMJ6LF4RbLAUh5kjqm3VfKdc9SI7vCVz-L75uoyBQ_yau_sG-ZrTgZVcD4ndmLhsP7An2Ef2XiIl5IMBCJ-Mw-C9t40LUJ_24WRM2gIEi02KXRsA2VK0hl5ndd9Q=="
+    },
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZSjIsHFH5-rYVSXtF2Vm6wxg4YwMg7Lj8kvmfqmoYBVTYEg-wuzA69YNFennDbF5ruJh8wKsb6XQrApu6wehBxwhANE3JJKvxehYNfHWYGpd9wmWrJ0DP7liw0wu2K9gQ6gok3n5KbiAerBLbd2vhfO6yGzX4zhwjsG-Q"
+    },
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZNRW385AA8zn10Jnw1KgxXDSLPhJf32WE1Q0E3U1OnTZg31gj7glR1j2ma9HiLtTK0v54GbgswOl0mLvTMJPA7sb8QQucPAeqCgnrf13xq5I5ha_iCYgV1jaZ66IRMn5yibr8YYQSJH-HOxCo7vxucpTyIOFA8g=="
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQv6RFfZ66IR0nkxDNVMovr8QK0IvFWBaLwmmCMtwbYas4ortHagkXeL15sWuJ7kld7iu49F92y-zS5cDS-9KEFOgqHkrvsodpgD4vcRIzh4gagdsUu-Um8QUbK2z2T7pLZhJR-VxkkogH"
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGcTUg-X_xKnuc5Qr5ZCfk8PdzCswwNFOqxhnnG2Lk3xmfXGamm4lmabu2wqDW1ixesAn-g3ITvUbz2v5KDcAwZGY49HwUg0mbJazFENj4IAA5Jj2Z0DI9oqU3TPuhbdJNJ6e32RQ-"
+    },
+    {
+      "claim": "self_serve",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF79xsCnyjW3L_ZLtzsxQGQCYHyXTphF_GNvsRqXfDb2EVVdwLvSOGKkhSTln-F2q5XjXKhkcVrlO61MLu_Ln5Z90ng3TaQSA9eysnHeSV46XJ6PrGkOydxfpzDai-0b0="
+    },
+    {
+      "claim": "self_serve",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSSfn3uQT7ScD5UoD2JWl_XDFgkujtoqy7AXFmd8UcYFXKbQlGz9AVN-bkBdH8uFeccTRbxq18_uvXG1UUNepDanYp3SXSz5q6KzOLhNftKU7qn7VtNlD5P1vrjfSQ89-5xIMrByh6lNUD4H2gkLU-mf6OUukQ0JAL1ZXVANpY3nE7Zok-CHyt-B_bBIvj9GMznzYt"
+    },
+    {
+      "claim": "self_serve",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdTod0t_eZAKW-1ZKZlJuPmDc2C07h0ZQT_ntiW-hGb_AEeHX12nhKnIHC1GJr0i43NTCBSp3IMhe0aF7EJpZ77l8OKYjjsSjQYo7tEOetC7FteCeuPaxcj2w3LEsla9hvG8vJ"
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF79xsCnyjW3L_ZLtzsxQGQCYHyXTphF_GNvsRqXfDb2EVVdwLvSOGKkhSTln-F2q5XjXKhkcVrlO61MLu_Ln5Z90ng3TaQSA9eysnHeSV46XJ6PrGkOydxfpzDai-0b0="
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsiBJ1CgkzKNRNFXfXl-bb1YncHdkMZzOaIZRknJlq0Pw1qyoOQzih-ACmjztg8QAyNADL3150kT52bTfTqnB9ec-d0xL6_c4Y09DZ9shsmR90wEPdtxAQuuD-tZS9RXVSfA=="
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSSfn3uQT7ScD5UoD2JWl_XDFgkujtoqy7AXFmd8UcYFXKbQlGz9AVN-bkBdH8uFeccTRbxq18_uvXG1UUNepDanYp3SXSz5q6KzOLhNftKU7qn7VtNlD5P1vrjfSQ89-5xIMrByh6lNUD4H2gkLU-mf6OUukQ0JAL1ZXVANpY3nE7Zok-CHyt-B_bBIvj9GMznzYt"
+    },
+    {
+      "claim": "api_type",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQv6RFfZ66IR0nkxDNVMovr8QK0IvFWBaLwmmCMtwbYas4ortHagkXeL15sWuJ7kld7iu49F92y-zS5cDS-9KEFOgqHkrvsodpgD4vcRIzh4gagdsUu-Um8QUbK2z2T7pLZhJR-VxkkogH"
+    },
+    {
+      "claim": "api_type",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmsOapjG4IXUEjQ2gW9QFiwYpg4LOYjIv7U6ow9dRDQ1t90mlphnUYwk_226cFKK9DU6kXYM2FzHmVIddKOE4XgjT6cTB9oQ0X_NfGcndiqp0anXz-GtP6YuFYB0lXBO8="
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQv6RFfZ66IR0nkxDNVMovr8QK0IvFWBaLwmmCMtwbYas4ortHagkXeL15sWuJ7kld7iu49F92y-zS5cDS-9KEFOgqHkrvsodpgD4vcRIzh4gagdsUu-Um8QUbK2z2T7pLZhJR-VxkkogH"
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqPtkxfacsR80PjhtVtNspSBaI5m555SLnvCymVddwhL81ZDfGsklvtfffdJqSkvuzmL6FIUN67ln8xMmi0W7wnP0IYT4nWKO-cKMx0PhYbC4D02kDiwF9bhlKUAA1jrZ-Pw=="
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF79xsCnyjW3L_ZLtzsxQGQCYHyXTphF_GNvsRqXfDb2EVVdwLvSOGKkhSTln-F2q5XjXKhkcVrlO61MLu_Ln5Z90ng3TaQSA9eysnHeSV46XJ6PrGkOydxfpzDai-0b0="
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeB-w4FBWpdlNbSlxq3e_wlBWYbwV6fF1DCN-fF-cwSrPKms4NjTXFoq_QDekGRmMbuk3x1hSo4qRRaGqSP8yaYq6uk3_fLyGZe5JHCMGhgPQGUT911QgKTamXwzLX9g_kbR8akAcp6j7L"
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGcTUg-X_xKnuc5Qr5ZCfk8PdzCswwNFOqxhnnG2Lk3xmfXGamm4lmabu2wqDW1ixesAn-g3ITvUbz2v5KDcAwZGY49HwUg0mbJazFENj4IAA5Jj2Z0DI9oqU3TPuhbdJNJ6e32RQ-"
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_KicTej9jDnCJDcOWXlTFDZhXyTiWodkz7RV5lCmIT9Uk15p0GONo1NoZ14Fo73Le09IWIn_q2AyMFKPYRQEuURtDrlnC4cTCTb9YmgnzuNIEK4EMaVR4ypDNzGnbgSi7"
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLo2qjNoFLfKQFFzakurH8bG4ae9lU_5tvuF_7icSVP8V1zt6PkX8CXLWN6WeRrmNtDNWCjc9sXrR7ynJVwdF8qHmIKD1hILNh5mrNy3PMLvDHiIoz6YQ1nm4HFJ56pNETs4k="
+    }
+  ],
+  "confidence": "high",
+  "notes": "The search results also mentioned 'Front Systems API', which appears to be a separate product for retail systems, distinct from the main 'Front' customer operations platform (front.com or frontapp.com). All information gathered pertains to the latter.",
+  "researched_at": "2026-07-09T14:42:31.894Z",
+  "pass": "first"
+}

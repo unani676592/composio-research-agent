@@ -1,0 +1,2596 @@
+[
+  {
+    "name": "Salesforce",
+    "id": 1,
+    "category": "CRM and Sales",
+    "one_liner": "Salesforce is a leading cloud-based platform that provides customer relationship management (CRM) solutions, sales automation, marketing, and service tools to help businesses manage customer interactions and streamline operations.",
+    "auth_methods": [
+      "OAuth2",
+      "Other: Session ID",
+      "Other: SAML",
+      "Other: JWT"
+    ],
+    "self_serve": "self-serve",
+    "self_serve_detail": "A developer can get API credentials by signing up for a free Salesforce Developer Edition account, which provides a full-featured environment for building and testing applications, including full API access, without affecting a production organization.",
+    "api_type": "REST+GraphQL",
+    "api_breadth": "broad",
+    "api_breadth_detail": "Salesforce provides a comprehensive suite of APIs, including REST, SOAP, GraphQL, and specialized APIs for bulk data, UI, analytics, metadata, and real-time events, enabling developers to integrate, customize, and extend almost all aspects of the Salesforce platform.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv3VLSEZUMrWdpKep4kciDNwOlX7kHafNv8qpmvStA_qkQO_DAYB3C-WAG-4MchEWAzYzkzIeMsINzmfxY5KPgR8kvLunkEA5zJW7dcm_9z13HLdBObh7QhXZFogYokna0CZYcc8ttCA=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH5YASt64u8Oq4mrQDURHUZFF4AqtUy1TpluFdLhtgovEymQ1-_X2DUYR0E6hgauvCsw99g2VtzK9Vt6CVNklsu7r-TmP2CWYRnNMpfnMxKPi5soHI1lgxUqYx7QujPaskuupfVK1E0PdL0UqIlPJRW5fGi02yYtsB2oKJ90kGt-8dNcFV76lL4OaM2Q=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3bJrSodtdauiKl5fH14hLCNXINng762C2T6i0PgXWS6nqLcAad7JDF7wNRNCH0ReO8kvl_1yGqvB9jQGOkloNDcqKx79-t0rOjjrLAPfP40MYh1PghoVrgKlTT7OfvnhQxojJqQ=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZULzKvZBY00yFYIYQ9LGlrw-M0K1A_NhhmGhyMBGAmWzX7BXpIqFNEfwqmrMOWuDVcNwunOG5R-OgDj2y5flioyV4v07RH_dPowojqG-wc1YlROnEVG1eDKT_6Y9fpy_hY4CUipykAwT0ll34m7cUkKZTB4bpnr60s0oAuXMUAXhB2t1vdzUOWBSbNdnCNcILzDnZ3gZrgHTymZQ=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMoy5WPG0rq4YqTHJat3QJG9NPXmZKS0-3njLVKKJcuCSgaX643aylMpPIH6r3tUksVBnNc4pZGTLXAmqye4GuKPhAfGu44LsOk91mrhxRRmH83zeUBx4mwJsLYoiUlAJdFhor4pRL_WKsNVKVT3XaC6fPxqXkDnUABPoLLPlu5A9LIlbsYEQXyAcOrKsD2SLLwL0=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF5YASt64u8Oq4mrQDURHUZFF4AqtUy1TpluFdLhtgovEymQ1-_X2DUYR0E6hgauvCsw99g2VtzK9Vt6CVNklsu7r-TmP2CWYRnNMpfnMxKPi5soHI1lgxUqYx7QujPaskuupfVK1E0PdL0UqIlPJRW5fGi02yYtsB2oKJ90kGt-8dNcFV76lL4OaM2Q=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwMOehKqXB4Xwczn-JcFbD6_j2-SrPeY-KbHF4pN35rP_QdSrfawrjRiheR-kY4JuwJsUp-EkKQu0TPJiqhSSz6ul1G4uZvLPTWVANo0-Lm2KKUqw0SBhBWBkO9h8QjkVrJ8aKElfK49DZxOuUA0WjCO1t1na5bKNbmde83S7wavnLjakIJjMILooWkgS7GwwpX66mRz-LLBvaPNo8XJKCG0s=="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELZsQCsKBYbyCAq0hqJC4gzZJgljdHWBb5A_7dKY27iBn-ed3RyquHFQD6655tswptaqA6tYeaS-HgiXD79Pr4qFcuPAAbbF27RAavHY41SnWpNkg88WUpYxhg4FjdfeTpu8EYKeGIHscst1QaO-Y_jwXlrNA3gs_Yysw4awUGYWO6suZw5rv9k6MN8-NM"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYVGsEpm8wYGXV12qEuslvR07MmYg3tVGmP7JvRe6Bm6NKOglhZNc3gCdy7yLoGK0GBgVMm3EcsTj5fXK5qko7K6THMA3kS2sAaleS9SGj9dH37HPwEO0H0ZAciI9Mi2Zigs76OC1GR0-vzz4RHuKyyEp89SDe6ZWdZ2lfPlGKVjpqRcDc_TgJNRUAFKU0wBYGyhGtrImubYsK1bR8"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhM_940O7FUT0AwDVvn7nh0z04u3vKWUqzWP_cuA1hymR0zUpk4XItG6sS3xueflYymH-R-V7Tnj6gUlYMqLvaiQtclunp2PwVUEotlpDtg9H7OI_9aASrFpO-2Z_K9H_b7FcSrm7l5I5TYiwN1bgoKqlIu4BCqp3VWc0odVXsPnVQ1wH6I_the3ODV8HKcKc4JZeQrFlifTcMJWDpBV13oXPyoblf6iawiG0SEKNx41uGvFuWF8c9__-IEOg=="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELZsQCsKBYbyCAq0hqJC4gzZJgljdHWBb5A_7dKY27iBn-ed3RyquHFQD6655tswptaqA6tYeaS-HgiXD79Pr4qFcuPAAbbF27RAavHY41SnWpNkg88WUpYxhg4FjdfeTpu8EYKeGIHscst1QaO-Y_jwXlrNA3gs_Yysw4awUGYWO6suZw5rv9k6MN8-NM"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYpkNa-A87f7PUp_AjRA6toF6tHAlTi0NtrZGuMbUNLGRc7bVf9tniYAUcuWXLtzmXihH8wEk4GcIEhjtmzMh_tkfy_57g_fwwF619LumjJODjryUQNEO1ooQAXr-DT9XExlR-6Umd7zQzaxa55pK1FtStUFX9pXSDePEAvoI2S9RPhLw=="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYVGsEpm8wYGXV12qEuslvR07MmYg3tVGmP7JvRe6Bm6NKOglhZNc3gCdy7yLoGK0GBgVMm3EcsTj5fXK5qko7K6THMA3kS2sAaleS9SGj9dH37HPwEO0H0ZAciI9Mi2Zigs76OC1GR0-vzz4RHuKyyEp89SDe6ZWdZ2lfPlKGVjpqRcDc_TgJNRUAFKU0wBYGyhGtrImubYsK1bR8"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhM_940O7FUT0AwDVvn7nh0z04u3vKWUqzWP_cuA1hymR0zUpk4XItG6sS3xueflYymH-R-V7Tnj6gUlYMqLvaiQtclunp2PwVUEotlpDtg9H7OI_9aASrFpO-2Z_K9H_b7FcSrm7l5I5TYiwN1bgoKqlIu4BCqp3VWc0odVXsPnVQ1wH6I_the3ODV8HKcKc4JZeQrFlifTcMJWDpBV13oXPyoblf6iawiG0SEKNx41uGvFuWF8c9__-IEOg=="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTqKPJ5tPvQiN3lVM0zSSocaiA-Givg1EaaWtZABZ8XOQN1_4_eVHwSBZxqaR4PvIsjolhuI8nPot4IKBdCgu0OkxoS7cTbf2D11p5aV521PHS86dUSUosyj3H7UN5dJvD8vq2"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiPIZZKJjJngCmPRIQKvQbqO8_I58JPhw-tQxdnAX7JK2Twty76uAauK4r431ilSjHEMIOcxOBUmVRAjfn-KQgIlnlllrPg4UsRxu9PfHV12GJXiyxqSsXQ45mUEel6YK4zJB0v_U657seeu3miZdm4bvG-En6tRnkF7nj6GnNm_sI80yQj_3zFg=="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtjcc3dQ96ZeDEoY5uEPH-Ngv8FiAKZkdg2pJ2iJbuCC0A0-aSU5p-okRtg8ntd6kS6m1P2AS6O4GpF0mHaEROJ1E8qqhKPoB8zdx-gPRtU2_OyQMvAGua41zuDK_s5n84Wgi-bdHZmGKy1QLSejuMNl-K52qqSZcXUlfGxmmLmg=="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiPIZZKJjJngCmPRIQKvQbqO8_I58JPhw-tQxdnAX7JK2Twty76uAauK4r431ilSjHEMIOcxOBUmVRAjfn-KQgIlnlllrPg4UsRxu9PfHV12GJXiyxqSsXQ45mUEel6YK4zJB0v_U657seeu3miZdm4bvG-En6tRnkF7nj6GnNm_sI80yQj_3zFg=="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtjcc3dQ96ZeDEoY5uEPH-Ngv8FiAKZkdg2pJ2iJbuCC0A0-aSU5p-okRtg8ntd6kS6m1P2AS6O4GpF0mHaEROJ1E8qqhKPoB8zdx-gPRtU2_OyQMvAGua41zuDK_s5n84Wgi-bdHZmGKy1QLSejuMNl-K52qqSZcXUlfGxmmLmg=="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTqKPJ5tPvQiN3lVM0zSSocaiA-Givg1EaaWtZABZ8XOQN1_4_eVHwSBZxqaR4PvIsjolhuI8nPot4IKBdCgu0OkxoS7cTbf2D11p5aV521PHS86dUSUosyj3H7UN5dJvD8vq2"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQdGgXIWM9W2RXRAaTiddNKDTBygHM4T7EsVklFNhJbEV04Do25EoSE5WmcbpFpFDnwdiM6y6IZ3TocgqvBfYwx5RL18PsHOUOXjGqnIuc5g4OP8yN1gwwvadQaCcx8RVqpPlvYdlmnfq37TlOVxfUuv7Qra6zgVyfQ=="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiPIZZKJjJngCmPRIQKvQbqO8_I58JPhw-tQxdnAX7JK2Twty76uAauK4r431ilSjHEMIOcxOBUmVRAjfn-KQgIlnlllrPg4UsRxu9PfHV12GJXiyxqSsXQ45mUEel6YK4zJB0v_U657seeu3miZdm4bvG-En6tRnkF7nj6GnNm_sI80yQj_3zFg=="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtjcc3dQ96ZeDEoY5uEPH-Ngv8FiAKZkdg2pJ2iJbuCC0A0-aSU5p-okRtg8ntd6kS6m1P2AS6O4GpF0mHaEROJ1E8qqhKPoB8zdx-gPRtU2_OyQMvAGua41zuDK_s5n84Wgi-bdHZmGKy1QLSejuMNl-K52qqSZcXUlfGxmmLmg=="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGr7EbSK4IITgidCl_7GpF9WA4ls0I1RJf9AsG0EH3NdwtrWKo9m3laPmuFZhcBuFSvekzHbQca_e6bf8eDTGpM0SMv5sVrTybGcGofoCNZJUlTr_WEpvBvBLwVUatLkNhfCWFZjzFu7E71jG8a2naqiN1W0Xk="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSMihxnBXhHWWuuQYTGCk07QmShRMFdwxm-meeiC-phrAvoD85jczPkU1oWa2HT6eoOwA5rYSr-joz0i7NQLHxoGGl2jwEqX1CF3mM2FsW8VEFiaTO0Hd1zFxYh149ESX_SgwWFusixKLkH0iVfCqsgz6qZeo8msNF2TXvde_V8AHjdtGGqaKc4K_nyN0UZA=="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv3VLSEZUMrWdpKep4kciDNwOlX7kHafNv8qpmvStA_qkQO_DAYB3C-WAG-4MchEWAzYzkzIeMsINzmfxY5KPgR8kvLunkEA5zJW7dcm_9z13HLdBObh7QhXZFogYokna0CZYcc8ttCA=="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEv1FHp5UtLUVRtPZKX5LkCQBvYoTGS7PjxBLj5kNwVz5AnjohdbPjcb8ZS5x4zVaG9qZVXJ2PTlHaQYjLqkvoh39lFVZ9p-SV8VxRaoBOduNhSFlkPb2JorRwkYTon20asMG_qgfhoHGhQ14jTk6O2m5JOzL6W9LsRs7epzUPeTz_OGnnfy1i0"
+      },
+      {
+        "claim": "buildable_today",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELZsQCsKBYbyCAq0hqJC4gzZJgljdHWBb5A_7dKY27iBn-ed3RyquHFQD6655tswptaqA6tYeaS-HgiXD79Pr4qFcuPAAbbF27RAavHY41SnWpNkg88WUpYxhg4FjdfeTpu8EYKeGIHscst1QaO-Y_jwXlrNA3gs_Yysw4awUGYWO6suZw5rv9k6MN8-NM"
+      },
+      {
+        "claim": "buildable_today",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYpkNa-A87f7PUp_AjRA6toF6tHAlTi0NtrZGuMbUNLGRc7bVf9tniYAUcuWXLtzmXihH8wEk4GcIEhjtmzMh_tkfy_57g_fwwF619LumjJODjryUQNEO1ooQAXr-DT9XExlR-6U6md7zQzaxa55pK1FtStUFX9pXSDePEAvoI2S9RPhLw=="
+      },
+      {
+        "claim": "buildable_today",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYVGsEpm8wYGXV12qEuslvR07MmYg3tVGmP7JvRe6Bm6NKOglhZNc3gCdy7yLoGK0GBgVMm3EcsTj5fXK5qko7K6THMA3kS2sAaleS9SGj9dH37HPwEO0H0ZAciI9Mi2Zigs76OC1GR0-vzz4RHuKyyEp89SDe6ZWdZ2lfPlKGVjpqRcDc_TgJNRUAFKU0wBYGyhGtrImubYsK1bR8"
+      },
+      {
+        "claim": "buildable_today",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhM_940O7FUT0AwDVvn7nh0z04u3vKWUqzWP_cuA1hymR0zUpk4XItG6sS3xueflYymH-R-V7Tnj6gUlYMqLvaiQtclunp2PwVUEotlpDtg9H7OI_9aASrFpO-2Z_K9H_b7FcSrm7l5I5TYiwN1bgoKqlIu4BCqp3VWc0odVXsPnVQ1wH6I_the3ODV8HKcKc4JZeQrFlifTcMJWDpBV13oXPyoblf6iawiG0SEKNx41uGvFuWF8c9__-IEOg=="
+      }
+    ],
+    "confidence": "high",
+    "notes": "The Salesforce API ecosystem is very broad, with many specialized APIs in addition to general-purpose REST and GraphQL. Understanding which API to use for specific tasks is crucial due to the sheer volume and different protocols (REST, SOAP, GraphQL, gRPC for Pub/Sub).",
+    "researched_at": "2026-07-09T14:37:37.535Z",
+    "pass": "first"
+  },
+  {
+    "name": "HubSpot",
+    "id": 2,
+    "category": "CRM and Sales",
+    "one_liner": "HubSpot is a comprehensive customer platform offering marketing, sales, customer service, and CRM software to help businesses grow.",
+    "auth_methods": [
+      "OAuth2",
+      "Token"
+    ],
+    "self_serve": "self-serve",
+    "self_serve_detail": "Developers can create a free HubSpot developer account and test portals to obtain API credentials (OAuth or private app access tokens) without needing to contact sales, although access to certain advanced APIs may be tied to paid HubSpot product tiers.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The HubSpot API offers extensive coverage across its platform, allowing management of CRM data (contacts, companies, deals, pipelines), marketing automation, sales tracking, CMS content, analytics, and customer service interactions.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://developers.hubspot.com/"
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELWlQ-jmsvK5ucG0Bhe6C4fogwjg6WN1CN5OeNFsZSswzLP1OLRdt0pWsw43izMM1CuCqzHQ0o3hKdsbYhu2KTdnnuj0PUZEnI3v2LBmll-P0U3rpzau9BOshkYheYQb1PN88PfmYbMb8C1svmF9Ci8g3VvJvdM8btMt0SUPaA6U70Jw=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://developers.hubspot.com/docs/api/overview"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnWEXV5_73IQarscFg1RZfxTQNOh9bAXYzja9VK-lT1FkmvTFSd1pHedr1zA0qrhEE-mX_Fn1N1tSAm3EuoMfVJhIAtBLBoKrpEYzCDsV3h3ZdSs5RyLEb4Jish2AxLpzTGoFEO_xljA3qaIVhIdIZQw9JTvbC_QBRw_MZhQUYv3wUyuHTa4IMnraSg=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8X2CoFo4uGV5rkJrDylCO3ipCWgvaG43F3A4cuQBLn064UzT-34oJL8JQjzEOGHLJCKhwf2JcaBDLDR6hUDaUkCeo1hjABBApePlemXnX2zzXs6g8yJT3fBz_-CCQpXPGLqTjoFGg28v-NczxkTnsY2o7pndlfAkuBeOCV05BajFoNM="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS2Np98fOmzTEi6nrILN-i1BqlGOFUm_-xOhVTnmsJ2I7wcvBQfI1jnAoOyLwjaTWG6skk5k63hw0Jkr0pwSF-WtbzdodOM4bTqAfOUzsMsoHz4eLDWTq5pQLz8uwXJx6QSraKjIs2v_ZwGDGLVy_BfXrlp9ujmJhw08jfDx0uuQkkpnaxUH9Jdd4LXP9aNzlGCVU4vhrHozY="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF6DGW0Npjo5XgK2tZ0eZnuQ3Pimn52bPyYS24joR2wqO-i2uyQokV95bj99_NTL2wZPpORcRDaXPi0byHMWrlRsYv7ovz4HAS1ZNyJBsQdFx92C-tSaSR"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWDu-pxJlsLZXiJ6Z9BygaccDKgrABWeeco1qYRuKE4LknMMh0gaU8SR7U7fHmETMUWruIYaf1NsaAxNW9pGYq9gSGiuzLkmiLA2wU174QS0VJt0ihEsQ7LSK3YkhJa9QLNMMk2kaOynU_qSDkbTRGXHFVUo1JYBFc2OQcVu6F2aQ=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjN_k-shua7qLgQXZOYx3pQOxMCzbvyPvaFfW5M2TQLOJe_ekhEg7qfHvI9ca0rhuA-NodSvOVZ8aha_-MJvrJjwQrulHlaQqts129dtz8cyTB5RGtE97PDi2nYWl5e1kEDLaC9HL435RO3yBVs-5UwoavW4GZvpu6RJ0ylvZvV7qNZCpcWnl3vcWuQitceux9-MS2o6UxufvJuiEBCmWwBHe8weM="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFj5LUIRIrm7rPsswm2Xv5DxEDZRcFzPKeG8ib5HVR2elqXA3CeVET5n1QXSj0OQshr6a7fSfGRziTNN4UgXB_NZK617rEcGLBdrEhMZGnLBVKcmAdKfiV0ys5WvlrLcYIouEoXKYueoLPBv2t6B82gK-r2Qk2qUlmC4LMnsYrKXZU_99rbYs7lq6XKcZbZEHq9GKzik9AJMAKp38ZjjavC_k2Q4cs="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6QinoLb9ebb1Z4qHemZ9rVdwDCOpFvj9xxypsx59g_xN8iesIk_Wv3npcNMO284rPep2CJGgKSVOW6cqrJhbhUE4fWNv4sX1304JsOJ7ATKAy0T6SMztyagilodCafTm5Yp24A3uesK3gH88sDdw9JBv_vp7eTtQ3BZd4d8Jw-6115oT_rJHzPCxJ0zFX71HoNlJvoreQfmhwbXeqHrCg7-4="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuWa3J7vtbnkKLgG2xMDNB9huoEQVHs7VBHtfd6LrZaa-YwqIaK3EoSECpaGh7URiShprJfWcEjOksDV5A2MCLhQ_AeGPyBrv3vMcZiUhkx20WCQoJx6TOEgMJU_19Un7K"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw-BwBGuYFet0CFCSE4u2a5depEFai8nN9efXeFvRoVZz2lO6ikWUf6f_q_WTPOlhiDPoqmCXCz4Zlu8kiFU_ui_Ig2AFT3mqLxaKgfkYI30rzTd8mSsUsqxthxbSXoXNlwHkTaxlY-UQbvHBhXInLKr-atXlWa62MttmSWomFUYrTXA=="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://developers.hubspot.com/"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS2Np98fOmzTEi6nrILN-i1BqlGOFUm_-xOhVTnmsJ2I7wcvBQfI1jnAoOyLwjaTWG6skk5k63hw0Jkr0pwSF-WtbzdodOM4bTqAfOUzsMsoHz4eLDWTq5pQLz8uwXJx6QSraKjIs2v_ZwGDGLVy_BfXrlp9ujmJhw08jfDx0uuQkkpnaxUH9Jdd4LXP9aNzlGCVU4vhrHozY="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPXG0A7qFxdHvlhNqntGk7nAndUROVI8PzExvIdQUrInkCExlFO_ZH6IcLAAi0PuluUOy84tGeoyzmvdJp7RwMEbQQunIMMVpPDGRLC1H2gX7oDSTPkxeNt1MrEi2LVa6Y_KkiaDXiVitGzJBfjcoLXXmLJRvBrRgt9iF1OaG31I5GQKp4pc0u9nxX1I1qNlU="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpKNfPnhMBkizCzzkjhj7aMgn9IaMi7vFxjYbD8KTJUcxfe0HVbEOMOio35OU1qqmpY6flCwB1HB1lbgOuKd2PTJLxHiew2qCFxCkP12pGsjcgZncRP0XN9c4rfdnMe2dG5UyqtVUXP5i9swDMgOjt"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzFgOz7lvcA98KTnscBoU0QWg2NjMUGkPxI4cen-KHXGwWANqZlkzQT5gTDmfPRr2JbuaCbjwajPrZbjmmW-LZlhwkTa8hKzWs7bVCRrwgu7dxEjjoE3dj8DiFnxGPIWHobwAo8A3WJ8_0kawelEY="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkbUT_EoQl9O5ZnwBRBKPuK_OsE6wIJuxtvff-eMbmSuzP_XCiULHpTe9ArIdZcnmiYTiUnb-P1DBZoyg6toIr26pSu3mgnMVXzCMDYoDHrc9wkw82A8-SJxhtfhvFLQYa2UDfUB6xPKp2sAXS5DVT1dWF4XGaAUzIq5JMVc2XV1GZr_HE6g=="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://developers.hubspot.com/"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH896r5qDzeaEJGhknbHWLEtaXHpWALZydzPws2KGEFRFmNdsZNZlEN4VUraIt-BNZGcZ6oBReFjX9szo0W_shYHe5xk7TLxgngwMycqfnKUuITbyn9wG40KoUvzJBK8NE6nXvx1fkzDlRFZgYFjg-LPEGiPN7dIy0kLy5XtcJ6XypZOTV9oI3_-DK3"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETz1Fbuoc_tzVeFpTQBeI4ysa-KXMK7KD7vM7byvbIoo3el23VT_YPkriNLv_vyCvptsvY4T7HnH7zphXhnETCDB5JgRA5xQ0_RAHDmkVtGldbBVgJiwYHc2QQ7N5UycmWLkyfGgqHbIogOpRpdGn23ZfiuXPBkA=="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhL1whLa_LoxgJ9nD3Fgd3mm3m-oXLel4luTfM6k5Nl4yHT7lw_jQj_IWLQuc_p5J8qxOTATtzTHxFHs9A3Q6-67xK-AwFhTYOCkr9DiqmtXBgIrp6l-U5j7427tjrfk8ePT0KN8wrtj83frTOu7C2goz0soKO5w=="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH896r5qDzeaEJGhknbHWLEtaXHpWALZydzPws2KGEFRFmNdsZNZlEN4VUraIt-BNZGcZ6oBReFjX9szo0W_shYHe5xk7TLxgngwMycqfnKUuITbyn9wG40KoUvzJBK8NE6nXvx1fkzDlRFZgYFjg-LPEGiPN7dIy0kLy5XtcJ6XypZOTV9oI3_-DK3"
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2-4N5kbwPdkPp4PVsvgB1YcrN2gYKzh48LvAu98NvJs1T2Ae80C5rWLFMnoyk1mzt-B80rxYb8K3kluNAOsprBTqhcXmhZjbdDUTLpQoS4ahq0JfTNZPf5Bv3NYa6eXAmVpumZeNdFXdlQafWkpqymH2ygKza_3Bg_LCf"
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGO_PYK0LmxwNGIR4OsOatY6CGL35hUeE3cdszNF4bSsjZpibjDBDmfr9Uq3AGyLTxyzx-IgzcGU0sV_AvMpUGw00NkQqhS0GG99r12RDs6371E0Pf-NCWnJ57KUDq1A7q-f8zNiVsvdqsu4FCHVNdfY5G29q_ndpLGHF1fvft4JBZcf_wWTQVNkOA8R-A="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhL1whLa_LoxgJ9nD3Fgd3mm3m-oXLel4luTfM6k5Nl4yHT7lw_jQj_IWLQuc_p5J8qxOTATtzTHxFHs9A3Q6-67xK-AwFhTYOCkr9DiqmtXBgIrp6l-U5j7427tjrfk8ePT0KN8wrtj83frTOu7C2goz0soKO5w=="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH896r5qDzeaEJGhknbHWLEtaXHpWALZydzPws2KGEFRFmNdsZNZlEN4VUraIt-BNZGcZ6oBReFjX9szo0W_shYHe5xk7TLxgngwMycqfnKUuITbyn9wG40KoUvzJBK8NE6nXvx1fkzDlRFZgYFjg-LPEGiPN7dIy0kLy5XtcJ6XypZOTV9oI3_-DK3"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2-4N5kbwPdkPp4PVsvgB1YcrN2gYKzh48LvAu98NvJs1T2Ae80C5rWLFMnoyk1mzt-B80rxYb8K3kluNAOsprBTqhcXmhZjbdDUTLpQoS4ahq0JfTNZPf5Bv3NYa6eXAmVpumZeNdFXdlQafWkpqymH2ygKza_3Bg_LCf"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGO_PYK0LmxwNGIR4OsOatY6CGL35hUeE3cdszNF4bSsjZpibjDBDmfr9Uq3AGyLTxyzx-IgzcGU0sV_AvMpUGw00NkQqhS0GG99r12RDs6371E0Pf-NCWnJ57KUDq1A7q-f8zNiVsvdqsu4FCHVNdfY5G29q_ndpLGHF1fvft4JBZcf_wWTQVNkOA8R-A="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH896r5qDzeaEJGhknbHWLEtaXHpWALZydzPws2KGEFRFmNdsZNZlEN4VUraIt-BNZGcZ6oBReFjX9szo0W_shYHe5xk7TLxgngwMycqfnKUuITbyn9wG40KoUvzJBK8NE6nXvx1fkzDlRFZgYFjg-LPEGiPN7dIy0kLy5XtcJ6XypZOTV9oI3_-DK3"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFs0T7kE32teR67Lp2gjU9myYXEMVoN2z5d8lzRzBX2F6FHT0IDC12Cw4PTCf-nq2J4npEX6vwknzx-r5ToG9mdWYbBcwinqSQAMIV7vM89Sdwa2akYCk_gfdzVUEhlotkYxqG-qxU="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUj0ydsNP_pYWHE1kzFNUxSFBC3u0nZcIoNgxd403mSAyHV_8Fj6SDLBg6c14MEH1GMSjeR1OM9s7hyT8W9K4OKIl1tEYQ0gheWXqIJOfklyqOzkfi5fpPds3wdF-MQnNWWWwZA1iG"
+      }
+    ],
+    "confidence": "high",
+    "notes": "HubSpot officially deprecated API keys in late 2022, recommending OAuth and private app access tokens for authentication. Service keys are currently in public beta for direct REST API queries. The availability of specific APIs can vary depending on the HubSpot product and subscription tier.",
+    "researched_at": "2026-07-09T14:41:28.506Z",
+    "pass": "first"
+  },
+  {
+    "name": "Pipedrive",
+    "id": 3,
+    "category": "CRM and Sales",
+    "one_liner": "Pipedrive is a CRM platform that helps sales teams manage their sales pipelines, track deals, and automate sales processes to drive business growth.",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "self_serve_detail": "Developers can obtain an API token from their Pipedrive account settings under Personal preferences > API, or they can create a free developer sandbox account to get credentials for building and testing applications.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The API covers the majority of Pipedrive's core product functionality, enabling CRUD operations on entities like deals, contacts, organizations, activities, and custom fields, and supports webhooks for real-time data changes.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "Pipedrive is a CRM platform that helps sales teams manage their sales pipelines, track deals, and automate sales processes to drive business growth.",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdDuMv0SwhCD1HzrMim_NquT3jEflHHfYO1X2X74Gc-JVSVVY_4CzbweDoox-VCxBmVkbUjRjUCJ5S-1dUt2LrEs3YbMjlffyndnWbmyTrwbi_O5SLMDOjPjrVbir6Eg_IkLC3SxcI"
+      },
+      {
+        "claim": "Pipedrive is a CRM platform that helps sales teams manage their sales pipelines, track deals, and automate sales processes to drive business growth.",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETDq_NRaCtdLq2SCSxJ5_i331JY6b9Bb3xGmxI5LKmAZKbCM3tIwN_dOS6ROxS2Vzm6meJV2d0pOXeLEzuvaJyl6cb37CjpFz9-L_BFnr5UECZxsGlsG_o7PNx2KdcJbmnLdm36bSJ_5B1YbndAZBbh8h-7aHTv46a"
+      },
+      {
+        "claim": "Pipedrive is a CRM platform that helps sales teams manage their sales pipelines, track deals, and automate sales processes to drive business growth.",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHvEZLeKGplmGlbvXg3TmPdo5NugYNzwbMHBGg3MctawYll414PcFxCCDtcTM2wCmj_5CuxIgrOD7S76E28NBnqInIqQS61lzYtlz4_5n-pbax0g9TdC_lFuEvszuP6At2OgHXxoXtj7QQvwBNT11BknDp1ZBAwAYjAurYYCcIwtp8x6p0conEa5YSw-Yt5kTd20U80VGVY1drBXvry-J3yeFFrfrlR2mprQJnhfuNVsOWZueXV8g8njVc6g"
+      },
+      {
+        "claim": "API key",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFesHKMOG_ZGnUtXptZZRDL2TJ_CYWfDWdjA_PNfIF02Zh6V0ZkhQx8j8-Rv7AIYlfVAJOFH5soNVr_ucy-3Q2it9hfEQCQu3uPR-MJvCAltRy9kNreQlRaXpN7-Xy5X3PYppE-Xa3aQ=="
+      },
+      {
+        "claim": "API key",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdDuMv0SwhCD1HzrMim_NquT3jEflHHfYO1X2X74Gc-JVSVVY_4CzbweDoox-VCxBmVkbUjRjUCJ5S-1dUt2LrEs3YbMjlffyndnWbmyTrwbi_O5SLMDOjPjrVbir6Eg_IkLC3SxcI"
+      },
+      {
+        "claim": "OAuth2",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFesHKMOG_ZGnUtXptZZRDL2TJ_CYWfDWdjA_PNfIF02Zh6V0ZkhQx8j8-Rv7AIYlfVAJOFH5soNVr_ucy-3Q2it9hfEQCQu3uPR-MJvCAltRy9kNreQlRaXpN7-Xy5X3PYppE-Xa3aQ=="
+      },
+      {
+        "claim": "OAuth2",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtntLUlSsn-SVQ8YLgLtSW8uJKsUnSJX1GmSCxAUplegfW6wZlZ96wiW18kaNuUKETARF1T6VlHJ4xtzU86ojotRLEWDgf4Ik2sNBglgQ0FYnqCQ-ehEL0xUNj4TfjEVEHEH72MzA3QqoDaA=="
+      },
+      {
+        "claim": "Developers can obtain an API token from their Pipedrive account settings under Personal preferences > API",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGXB0dwLyxnAjW8ggA0HSGfRZx8mFVgs-AyMKLU7ySseLw6Gn5wdZb5ykYjoi2iHOoC9rR6W5fTvyGm0PiGLkfgpI6ehhAXvpmVT48kNeWWRWhpWVWIDTkXnpYMeoUbELGbaFIoonVYLrAtjsWcecXYun0FDwApCEgynvj4kCSkpr1JE3wfQ=="
+      },
+      {
+        "claim": "or they can create a free developer sandbox account to get credentials for building and testing applications.",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdDuMv0SwhCD1HzrMim_NquT3jEflHHfYO1X2X74Gc-JVSVVY_4CzbweDoox-VCxBmVkbUjRjUCJ5S-1dUt2LrEs3YbMjlffyndnWbmyTrwbi_O5SLMDOjPjrVbir6Eg_IkLC3SxcI"
+      },
+      {
+        "claim": "or they can create a free developer sandbox account to get credentials for building and testing applications.",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN-5bcJZdPW2VDI0C_FMZMdpVNtVQ_koVK_YyUEdU3PKyjlKaKychJTg0o_AAdDpVEKR42soZxGV-aqhxjA4osBfYGcCLcBFXj6NGaHYXGJTFzSrI7an31lg9PoXrCd0UkyK0jHyUKxE394wAbpA=="
+      },
+      {
+        "claim": "or they can create a free developer sandbox account to get credentials for building and testing applications.",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6g_iyHNb4J6gXWVQ-EsRJ20PY7Ljl-lK1mMUyeytgQMAu_bmE6swNQYAOVH4AIfLyVIeG8_lfjwnW1pHzbNfXR_0f1-2G4_12hD3j3gbwWoj53y0SfuhEGNDPMkVILialu1WvDjFfm5MTog8DFTE="
+      },
+      {
+        "claim": "REST",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdDuMv0SwhCD1HzrMim_NquT3jEflHHfYO1X2X74Gc-JVSVVY_4CzbweDoox-VCxBmVkbUjRjUCJ5S-1dUt2LrEs3YbMjlffyndnWbmyTrwbi_O5SLMDOjPjrVbir6Eg_IkLC3SxcI"
+      },
+      {
+        "claim": "REST",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLdtd5bgt-gTUqswNnbOPgXuBsGgHaSeikyDdBiU8VzEylMPOOsT90pBvT3-alvFCNEWbMAG_gfJoFeqmCnZt_cTk2-I02gyNOy6u96pJBMoEsjezH_jlFyjDtpg7i_ly-KmlOVMHp8lRH5fw_sT-LmTrtPR8"
+      },
+      {
+        "claim": "REST",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFesHKMOG_ZGnUtXptZZRDL2TJ_CYWfDWdjA_PNfIF02Zh6V0ZkhQx8j8-Rv7AIYlfVAJOFH5soNVr_ucy-3Q2it9hfEQCQu3uPR-MJvCAltRy9kNreQlRaXpN7-Xy5X3PYppE-Xa3aQ=="
+      },
+      {
+        "claim": "REST",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERWTpxxdctdsfKdLVewg90e5M2vWSJICi5SOWe85wuW0KfvuNvidmWtQfpP8IPEOnw_KDy9BBXzX9iZNQIuwD_lUZkYLqw1hjs7IUmMBDkys1LRdWDZSgsR6Tfh7TZ70k99DY5C3-nnWkuVYQALjimwygp1dMjok44MDp0lNnJL-U="
+      },
+      {
+        "claim": "The API covers the majority of Pipedrive's core product functionality, enabling CRUD operations on entities like deals, contacts, organizations, activities, and custom fields, and supports webhooks for real-time data changes.",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdDuMv0SwhCD1HzrMim_NquT3jEflHHfYO1X2X74Gc-JVSVVY_4CzbweDoox-VCxBmVkbUjRjUCJ5S-1dUt2LrEs3YbMjlffyndnWbmyTrwbi_O5SLMDOjPjrVbir6Eg_IkLC3SxcI"
+      },
+      {
+        "claim": "The API covers the majority of Pipedrive's core product functionality, enabling CRUD operations on entities like deals, contacts, organizations, activities, and custom fields, and supports webhooks for real-time data changes.",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTPGbDe7SafkTqciq4KKkMuFDZ4d32rDV2kWlaNi-4i9fO59fkaRjftrrnnWV2DE6uKclpDby-aboEsz5E38hNDh2S-g1QwxBug-0IDMY9Jp376rOXSdI-Mr-pwR1o13x4-jOAQpTrly9J"
+      },
+      {
+        "claim": "The API covers the majority of Pipedrive's core product functionality, enabling CRUD operations on entities like deals, contacts, organizations, activities, and custom fields, and supports webhooks for real-time data changes.",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLdtd5bgt-gTUqswNnbOPgXuBsGgHaSeikyDdBiU8VzEylMPOOsT90pBvT3-alvFCNEWbMAG_gfJoFeqmCnZt_cTk2-I02gyNOy6u96pJBMoEsjezH_jlFyjDtpg7i_ly-KmlOVMHp8lRH5fw_sT-LmTrtPR8"
+      },
+      {
+        "claim": "The API covers the majority of Pipedrive's core product functionality, enabling CRUD operations on entities like deals, contacts, organizations, activities, and custom fields, and supports webhooks for real-time data changes.",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHA0r41mNR6G7XRXJSL-N4HbbM7ufiKLCHnrupnDyi9DVBCvDnrFnMuCheWhiOczk4y7cvl0yqTr9xaMsnKUCzMt9qSz4_9N9cuJ1nd9LkOHMZvOffYHATnAvHHev2wpUJA-c1Otq"
+      },
+      {
+        "claim": "The API covers the majority of Pipedrive's core product functionality, enabling CRUD operations on entities like deals, contacts, organizations, activities, and custom fields, and supports webhooks for real-time data changes.",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERWTpxxdctdsfKdLVewg90e5M2vWSJICi5SOWe85wuW0KfvuNvidmWtQfpP8IPEOnw_KDy9BBXzX9iZNQIuwD_lUZkYLqw1hjs7IUmMBDkys1LRdWDZSgsR6Tfh7TZ70k99DY5C3-nnWkuVYQALjimwygp1dMjok44MDp0lNnJL-U="
+      },
+      {
+        "claim": "Pipedrive offers an in-app Marketplace for users to integrate all the tools in their tech stack.",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN-5bcJZdPW2VDI0C_FMZMdpVNtVQ_koVK_YyUEdU3PKyjlKaKychJTg0o_AAdDpVEKR42soZxGV-aqhxjA4osBfYGcCLcBFXj6NGaHYXGJTFzSrI7an31lg9PoXrCd0UkyK0jHyUKxE394wAbpA=="
+      },
+      {
+        "claim": "Pipedrive's Marketplace offers more than 500+ ready-made integrations.",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGKcToWLia_0fMwf1yPEuIusLY62IfoIu9AXp0RuelI_7ZpbZK9RGVTIVOiNpIQhHc5qsao0Cn9o5pD3r4oXmw08DtGMeFsHXehBn8IYw7AAccGX6wcAnXY4ByqXNFYLpzqih_rJs_scjljkyOtOkgaj35"
+      },
+      {
+        "claim": "The Pipedrive API includes various endpoints to help you build an app for the Pipedrive Marketplace.",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtntLUlSsn-SVQ8YLgLtSW8uJKsUnSJX1GmSCxAUplegfW6wZlZ96wiW18kaNuUKETARF1T6VlHJ4xtzU86ojotRLEWDgf4Ik2sNBglgQ0FYnqCQ-ehEL0xUNj4TfjEVEHEH72MzA3QqoDaA=="
+      }
+    ],
+    "confidence": "high",
+    "notes": "",
+    "researched_at": "2026-07-09T14:41:38.641Z",
+    "pass": "first"
+  },
+  {
+    "name": "Attio",
+    "id": 4,
+    "category": "CRM and Sales",
+    "one_liner": "Attio is a data-driven, AI-native CRM built for go-to-market teams that offers a flexible, customizable data model, automatic enrichment, and AI features to manage customer relationships and automate workflows.",
+    "auth_methods": [
+      "OAuth2",
+      "API key",
+      "Basic"
+    ],
+    "self_serve": "self-serve",
+    "self_serve_detail": "Developers can obtain API keys by navigating to 'Workspace settings' -> 'Developers' -> '+ New access token' in their Attio account, selecting appropriate scopes, and copying the generated token, which is available on all plans including the free tier.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The Attio REST API provides full read and write access to CRM data, enabling management of contacts, companies, deals, users, lists, custom objects, attributes, and webhooks for real-time event subscriptions.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaAbdLT4JtwXbK83vi9kJChUz4GnCIsLKroBl4AkLmJ7lYEOS9rWeVE7_aE5xdI5ETKxr-E0p42YnVOmff3emJhRfE2eUlogoR0Kql5eKKX6txznfCQVzsIIV-yxty5c_4BiklAK8HG4Mo7-2QdbvLYvLIGghlVIBydo-ZdY8iEJr9OoAhfRh33b0"
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDwNHT2xp7gP5IAPkwaE5FXrKs43_2gO55Eo2rpgIK62nnKYO0YtR5u_7ZaIJyJB1sfTB_aG79PhLvTG-fbbZGVrw-7qvxldwqhpsXixZGhwpkpGr9tOWfSXuGiWTO3QVtXjhl_7BHnd2Gy3Zv5hlO3aOKgcmy24CM3bxBEvvXZun9VnzI5s0Ha9PXD-k"
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKs6gjXrdSndLdyU9yM_HzMhqTDntNV2SW4AhMjQdQLCIlWPvur6vvC8XD1Pz91yn3cB_lB0cQbpvNH_pfpJYvZbsnXY4ipGZX7WRClYs_bdOl-9F0ZrGpd7RKgKHuux3LooQ-9JXxTQ=="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHqDfXO4a88g7D9choQcsxGDEKdKM96_s9LM2yeGTdsL9l8zKd_Jkd0TeOHBimwy4hPovkZaG5p9ErLsnyVJ9Af3dhGf9av3HJxvSRue0zeGXWqWxstCvcx--0_ZfickTfR_jdzCSuZ3M8ZeP1I6JVzJIhkkE3"
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEAl8G22mfRP_QlaL4_gmbmcHPlqoX7L02NdHEs_jOqD9GYQX7oY-cVExJ9hqBm06HOLJqcZymgK3DzP-rqJCckMlPANH_hVXcdx58_Q=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUarTU1VYXHkVANiZTkFzODnjXuQjWOTgPoo1STcIt2aY-W0ijwN0M61X8cwCfM_Y2wWk4fDsPD8A9aQrmFJG9eivydjPpBFYdQ_pFWLmKL44R_eH3oaIrHc5bYT7FKc0-YK8fBNKsz81GkqMzT7kl"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGD1TMGX0RKln18ayjQI5777d1RU2pzD5bKQTKP-9BA7jb_KoiRhYVvivyJapMTLHAJ3ygVWzaYtI5LlGNy-7i0TWSHPhpy45RQXeSUR77SBIR4Y58="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMVywv2WsQKAKq7mho7BPkk1pXAEFQO3H1Fp4iIEtkMgT-h62LqxT1ln5i6KbfEhr6Y7nNnslEeoM35o7YwNPW2mWuVHI7wQyT3fj5V-KZ2fhkkN8GKIfIAjnMsoLe7gae7UQAREM77zPlsfJz7aYnqHpKrpSLP-vE-QwJRBMWW1RQL-wvyXFxKunUZjTW0Q=="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ4YK3EK-Ao6uHynvMvA0zxa8MaRM6wqNCMESeWsvypdracpsBlLu2n1fmYKU-cNk1L0nJyLAuiGc4ip4rVQzYHVdBE4HDEp62JSVD2z_ZNAF0gp68Xdg=="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLaP_ULQKv8xKVzvxk-RRMwx-6zs1C26Klr2ty6yQwnX7qVCjGLPE6iAD2d_hA3PRdJRvwY2kOWOkDK4izdnGv2vU_JLxY1jYaAhF0so2xYHtXtr_Vezmwrm5Bu-eBq8tR5RcXWe2MEHRVn_FVm5heYGrEiR4ZrsZ2JJshRKTYId8F5SizF8O2w7sHQaBlUZp-jbfvvPgc3_MgKdoT09tyIA=="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUUG1LETCqzAlYgDvdmdoPRMSuYtIluegliDPMK_6NpcTkwecDRM4KkJ7HR2T1BeW9aVJ4NtOWzgWsbz92W3D9qD7IjI9_KUIgcOKKRMkfe2foI_4baaxIVTCrty_q944GNmseOYk92-xAWkJxG5iYoOghOzHUwQ=="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUarTU1VYXHkVANiZTkFzODnjXuQjWOTgPoo1STcIt2aY-W0ijwN0M61X8cwCfM_Y2wWk4fDsPD8A9aQrmFJG9eivydjPpBFYdQ_pFWLmKL44R_eH3oaIrHc5bYT7FKc0-YK8fBNKsz81GkqMzT7kl"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqc9kOyGHoZ2fqlotImW_7dV8DEf9gBYMqHNbIGbuVsCq0PDPuasYI7ekPx2vrtTSYeJmI5n2niM43JZA6pG1CTATugB0rgEuBobk_fGkrW7r2uwy6EwpyckBa0_tiFbYyIsA="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5Wlj3I1cR-4DP-JGtqrJjSH900qdSlN7YfDWD21XYQh2LPyqSWgE5rs70VyCKCqp1SU4izjqsPVgtRloeRM75uXL16EN1nVoFToT33lvZbRomQsrsUqKs2KGjifVvgQ=="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDwNHT2xp7gP5IAPkwaE5FXrKs43_2gO55Eo2rpgIK62nnKYO0YtR5u_7ZaIJyJB1sfTB_aG79PhLvTG-fbbZGVrw-7qvxldwqhpsXixZGhwpkpGr9tOWfSXuGiWTO3QVtXjhl_7BHnd2Gy3Zv5hlO3aOKgcmy24CM3bxBEvvXZun9VnzI5s0Ha9PXD-k"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLaP_ULQKv8xKVzvxk-RRMwx-6zs1C26Klr2ty6yQwnX7qVCjGLPE6iAD2d_hA3PRdJRvwY2kOWOkDK4izdnGv2vU_JLxY1jYaAhF0so2xYHtXtr_Vezmwrm5Bu-eBq8tR5RcXWe2MEHRVn_FVm5heYGrEiR4ZrsZ2JJshRKTYId8F5SizF8O2w7sHQaBlUZp-jbfvvPgc3_MgKdoT09tyIA=="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5Wlj3I1cR-4DP-JGtqrJjSH900qdSlN7YfDW21XYQh2LPyqSWgE5rs70VyCKCqp1SU4izjqsPVgtRloeRM75uXL16EN1nVoFToT33lvZbRomQsrsUqKs2KGjifVvgQ=="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEr-i3-57Ul6qt-nGcQCI3BGulbOt7htfNasISsEAGvrOEvzO9nzb6O637ZP6fC9m2gtWiHjhMbGAMKBX6v1RAE_fefKyOgrfQhiXNydemp5JFwcP8FPo31bAOPs4z9gFw="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5Wlj3I1cR-4DP-JGtqrJjSH900qdSlN7YfDW21XYQh2LPyqSWgE5rs70VyCKCqp1SU4izjqsPVgtRloeRM75uXL16EN1nVoFToT33lvZbRomQsrsUqKs2KGjifVvgQ=="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEr-i3-57Ul6qt-nGcQCI3BGulbOt7htfNasISsEAGvrOEvzO9nzb6O637ZP6fC9m2gtWiHjhMbGAMKBX6v1RAE_fefKyOgrfQhiXNydemp5JFwcP8FPo31bAOPs4z9gFw="
+      },
+      {
+        "claim": "buildable_today",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUarTU1VYXHkVANiZTkFzODnjXuQjWOTgPoo1STcIt2aY-W0ijwN0M61X8cwCfM_Y2wWk4fDsPD8A9aQrmFJG9eivydjPpBFYdQ_pFWLmKL44R_eH3oaIrHc5bYT7FKc0-YK8fBNKsz81GkqMzT7kl"
+      },
+      {
+        "claim": "buildable_today",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLaP_ULQKv8xKVzvxk-RRMwx-6zs1C26Klr2ty6yQwnX7qVCjGLPE6iAD2d_hA3PRdJRvwY2kOWOkDK4izdnGv2vU_JLxY1jYaAhF0so2xYHtXtr_Vezmwrm5Bu-eBq8tR5RcXWe2MEHRVn_FVm5heYGrEiR4ZrsZ2JJshRKTYId8F5SizF8O2w7sHQaBlUZp-jbfvvPgc3_MgKdoT09tyIA=="
+      },
+      {
+        "claim": "buildable_today",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqc9kOyGHoZ2fqlotImW_7dV8DEf9gBYMqHNbIGbuVsCq0PDPuasYI7ekPx2vrtTSYeJmI5n2niM43JZA6pG1CTATugB0rgEuBobk_fGkrW7r2uwy6EwpyckBa0_tiFbYyIsA="
+      }
+    ],
+    "confidence": "high",
+    "notes": "The 'MCP server' is an interesting feature specifically for AI agents, allowing them to interact with Attio. While API access is available on all plans, including free, there are limits on objects, records, and automation credits depending on the plan.",
+    "researched_at": "2026-07-09T14:41:22.264Z",
+    "pass": "first"
+  },
+  {
+    "name": "Twenty",
+    "id": 5,
+    "category": "CRM and Sales",
+    "one_liner": "Twenty is an open-source CRM designed for modern teams, offering customizable data models, workflows, and AI-powered insights to manage customer relationships.",
+    "auth_methods": [
+      "API key",
+      "OAuth2"
+    ],
+    "self_serve": "trial-gated",
+    "self_serve_detail": "Developers can sign up for a free trial on twenty.com (7 days without a credit card, 30 days with a credit card) and generate API keys from their workspace settings under 'Settings → API & Webhooks'.",
+    "api_type": "REST+GraphQL",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The API provides comprehensive CRUD operations for core CRM data (people, companies, opportunities, custom objects) and includes a Metadata API for programmatic schema management, allowing creation, modification, and deletion of objects, fields, and relations.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://www.twenty.com/"
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://www.twenty.com/docs"
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://www.twenty.com/features"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://www.twenty.com/docs/apis"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://github.com/twentyhq/twenty/issues/10283"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://www.twenty.com/docs/developers"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://www.twenty.com/customers"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://www.twenty.com/docs/apis"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://www.twenty.com/customers"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://www.youtube.com/watch?v=s_4_2_0_0_0_0"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://www.twenty.com/docs/apis"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://github.com/twentyhq/twenty/issues/10283"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://www.twenty.com/docs"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://www.twenty.com/docs/extend"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://www.twenty.com/docs/developers"
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://www.twenty.com/docs/apis"
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://github.com/twentyhq/twenty/issues/10283"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://www.twenty.com/docs/apis"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://github.com/twentyhq/twenty/issues/10283"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://dev.to/twentyhq/twenty-crm-update-new-features-up-to-version-20-and-skipping-versions-on-upgrade-2025-4h2c"
+      }
+    ],
+    "confidence": "high",
+    "notes": "Twenty's API documentation is dynamic and generated per workspace based on its specific schema, meaning there is no single static API reference. While API keys are used for direct API access, OAuth is also supported for marketplace apps and integrations.",
+    "researched_at": "2026-07-09T14:41:11.840Z",
+    "pass": "first"
+  },
+  {
+    "name": "Podio",
+    "id": 6,
+    "category": "CRM and Sales",
+    "one_liner": "Podio is a customizable work management platform that helps teams collaborate, automate workflows, and manage projects by building no-code solutions.",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "self_serve_detail": "Developers can sign up for a free Podio account and then generate an API key (Client ID and Client Secret) from their account settings page to get credentials.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The Podio API provides a complete programmable interface to all Podio functionality, covering management of application definitions, items, tasks, comments, contacts, files, webhooks, and various other Podio objects and actions.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3prRUvwIHgC_HVBSuoBRsi6ebgjuDW5Avq-Svg9K8tDMbckCxfRjj5djLw4hiRd014yJIQkA7pkKaNltJRA7JKhJJECjBts5m3A_vPl6Xyw=="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfc2fXLIwdNHb-yssaFApMH9S5Df4vrXP_Pepuo5GbguBw6zAbGPY8q2tFHdrLUg0C45nVODD6tW0Y4IXbo2xq-enUXyijoQHd1jXZ-MD2EMB98aTxXZ7eeex8Wg=="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdkLDkoP4aLtegcyUInkSdflJNn_0S_zlkszbtZeMAT-ceS-oBDKiZv8DQ_proTeti1PsIa0IrWgNj8xhWZqeZdpD3PgKCbP9hF4vpaPlalVZyk06qiFl5Khdm3r4=="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6KV-YuafasvndUOB0o0tzZQ-8ZrCH009LOj-sQVjHhh19u_fmfnhmzfOtM-AOSwpvVk_yZM_qEUdRiL8H4gCt8kQ-n6LYrB1c2x9kDsEFtoU_iCnfnz126p0O"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1NtqIw3LnNG7LmFKnmLocZBdUsSLSaw1OCO_zJB27_g3AEKQYuTVIluyTzfuddIm5EYOEtUS6Qa0GVHaRDi5f7HOIkazYAZSW2aTf805Jekf9g4Yh76WxXK9mO6cP2WBBcqOv7A=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn_9a67FieRub0T_AaS5Wxb7PP1ykznNbrpjE-emkGrOXpglR9qkU_wLWn6GaQySZasNlRpvzPdE8v6FpH6z0lhH_nTa15gijruNo9V0Qghy5I8fth7m066t24ew5u"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG334tyfC42aJomK59-bRuB0eElWI1k9YFFayh_s6azgu1fGEx7bk7YvN9dvOsSlLwQhbp2UlmjWTtmymH9OHlfHH7Icx-TiUV6rMTl0v_ahgAhpkjJHuc0fwQ4ITcPlZU="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfvE3K7-_sV6U0d3-yXNfqk1b5al-Oboc1tMLEvA2ED36cHKGM8rrdQFLbPpNPFO2RkwFdaawWGh1SXQI0JfFDDAiMtdSiUNjH1Y8XyyNBdUFnJEZJuJf5D8azgJXC5tFa9k2ij3rjocHQ4F6GzgQAcdqfOtNRFC4RaR3B-ZYUnuILSete"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfS4KNZc0FKmKKAcIo52LoNafzA4lcr28t7U9J3xLTHs_P9V6o5bEORT7GLE9V7zltovwoTLWZuJDTCU57d5Gwzs0sw489WxEvlfWazUXVZzvAiFiVaYeEWVSYPr1LTm8="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWpR6ZO8Mi3hg_G1-mqnw0hbxix6ETs_9sWmGFjSwM4BTHNJtVwSAP6OVILkw97U8TFIRRtTRXaSI9pU_y5t0Gm9CrhMMZnS8IW0VKZWziKVAZirN9bHdD8QhcEgCb"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsG1VZI7Okr8JJkrvXmvPKgDNlZyzRa-VH26A7kuNePpvlimJacYFmgh9HOfMjfaANL3ed1fYMiizTwRR-bA1omCp8QddyicUHYbqIOSF3r95GTEeniJ8="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfS4KNZc0FKmKKAcIo52LoNafzA4lcr28t7U9J3xLTHs_P9V6o5bEORT7GLE9V7zltovwoTLWZuJDTCU57d5Gwzs0sw489WxEvlfWazUXVZzvAiFiVaYeEWVSYPr1LTm8="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWpR6ZO8Mi3hg_G1-mqnw0hbxix6ETs_9sWmGFjSwM4BTHNJtVwSAP6OVILkw97U8TFIRRtTRXaSI9pU_y5t0Gm9CrhMMZnS8IW0VKZWziKVAZirN9bHdD8QhcEgCb"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKu6RBpgKy6LJpEfZd4Pno81518kxQzq0Vp7AgU1o6RPdIC-cIiK_EiWUQzF5KmlGyz6Hv484iK2Fj-d-bdb0i8Q6rK5R9hFbqRbqH2xi0p3STF5eyqY2tWGbJz5p7l9rWhCY="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG334tyfC42aJomK59-bRuB0eElWI1k9YFFayh_s6azgu1fGEx7bk7YvN9dvOsSlLwQhbp2UlmjWTtmymH9OHlfHH7Icx-TiUV6rMTl0v_ahgAhpkjJHuc0fwQ4ITcPlZU="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsG1VZI7Okr8JJkrvXmvPKgDNlZyzRa-VH26A7kuNePpvlimJacYFmgh9HOfMjfaANL3ed1fYMiizTwRR-bA1omCp8QddyicUHYbqIOSF3r95GTEeniJ8="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaIBTho0atl0qcBJMo7voevmXoOII275LC-9LRtIqLVDQIEQgYhF-DBhl76dYDchyeDO1COizLISHWXltAUmPIh5w-C2gYeQBux4C6g1hhiztpckXsVS__7Lo="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsG1VZI7Okr8JJkrvXmvPKgDNlZyzRa-VH26A7kuNePpvlimJacYFmgh9HOfMjfaANL3ed1fYMiizTwRR-bA1omCp8QddyicUHYbqIOSF3r95GTEeniJ8="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaIBTho0atl0qcBJMo7voevmXoOII275LC-9LRtIqLVDQIEQgYhF-DBhl76dYDchyeDO1COizLISHWXltAUmPIh5w-C2gYeQBux4C6g1hhiztpckXsVS__7Lo="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsG1VZI7Okr8JJkrvXmvPKgDNlZyzRa-VH26A7kuNePpvlimJacYFmgh9HOfMjfaANL3ed1fYMiizTwRR-bA1omCp8QddyicUHYbqIOSF3r95GTEeniJ8="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnbe6530XwxkAGaEiX2hgyA1pdIomTFxOUOVajpViEGyx5wGY27aUYGbSEEO7T5sEB85dI0kNgnr_qGlM_Ocp2A3qURlMHuDDkr5MFKDAdTLKCkIqIc-HPFbyq20ig"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzPpCepFWJhBL_klcK0ne02mDnoqODKLRxRJRpm4uDe_d9i39KF0WgsPMC2VL680dkGNFdVDirHyEF8QRhxw3dq4pAJX1JO5L4ZVB6RNFVVr1NNehI44Tb8My1weFbTqU="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWA78GZLmNHfr67ynT74IGhTu8jNSiz2_hCz0S3SimFBBzwW_KnMoEB8GdPNBOWxWuXRTxhqIBo-0T_F0TsKdrxxHl4rW9Z-LI6zHYf3Dc3xa9OeCOrsi99nITgcg="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkfKBoKLZftwP4RYFkmSNRlxvvRlvT_tEFP0BUUWP2hm7407rvHzWl0GVr1DI9VuUmaF_-PH_MFLIW9AJgji3AS4IlZiSzQDK3TrNWHHtjx8n8_JQOr5zR4bQZW5OepFk="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHucbMnlA2EUD2EMMaR_iIfs6yL18xeWrZmHM-RjmjqvDr73yPJMT_H9k7-R6eA-VhSmhTaJ8lVIEPx06IYWpdCOp9SzoqLWDK6DoQHbr-Xzvdscq7Cfp7u149A"
+      }
+    ],
+    "confidence": "high",
+    "notes": "While official client libraries are provided, the documentation states that Citrix (the former owner) does not maintain them and encourages users to fork the code for fixes. Additionally, there are tiered API add-ons for businesses with higher integration needs, starting at $23/month for 2,500 calls per hour, which could impact scaling beyond basic usage.",
+    "researched_at": "2026-07-09T14:41:37.416Z",
+    "pass": "first"
+  },
+  {
+    "name": "Zoho CRM",
+    "id": 7,
+    "category": "CRM and Sales",
+    "one_liner": "Zoho CRM is a comprehensive cloud-based customer relationship management software designed to help businesses manage their sales, marketing, and customer support activities.",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "self_serve": "self-serve",
+    "self_serve_detail": "Developers can register their application in the Zoho API Console (accounts.zoho.com/developerconsole) to obtain a Client ID and Client Secret, which are then used to generate a grant token and subsequently access and refresh tokens via OAuth 2.0, with a free plan offering 5000 API calls/day.",
+    "api_type": "REST+GraphQL",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The API allows developers to perform CRUD operations on CRM module entities (like Leads, Contacts, Deals), manage users, send emails, handle bulk data, receive notifications, execute queries using COQL, and manage workflows and custom fields.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF4mEPWZlMlp5WdHoOyG55FsdxV0ITpbYMbG6YphSbx4XJUNzW5rpe6Fw__IIkAhSuWi-5wNrvUH1dIc56natTsxU2VmmRdY4gTHVtZDdNlB7Pzy9C6HPY7d2dyasuJT3Fxw=="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_K6fuYY0loIbtXQL1bEGf-4L10bwuX60C4f5PsE2oqfuAy9A165U4uk1UWqd9uMqZ6DYr_NVKgJSCaQyC1vhwZhIzNyyq4FegScMhEinknFTPabTIHliEq7lu"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENlKvNf-rylT3Gr05Pm6ZTdQ3bsFqMw1Etie_7kKPju277cNzrn0eW4TrndAw5lqhVSlZajgpjEh37ZcaPWkqV199cmU98xReLpTn16Y8c29MUwAYhtwCJtdXtBFYkK_LTR5NnSpyqWw7fPcnE_WI6Dix-b7YVgY="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnL2kXpsXuKGRy83iJV1XP929b7nscy3et01awKx0ShbOYg-SiGGgdR3ML-afLbtpDO0Jtq8zjE4AJXpfnHxa4bKgc_5GUlJWKY3rbf3oinxyHkibk35Sp3VY0bR9fuXyQiMGRI14mNOljvPChD7wQD3T0K8hZXAEtEep9qw=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-7-BpgHf6_flDwqPxYwNBY4pyccHVV8j5Q_mxlMP5nCm-Fup1MmypqykPh3kNDwRmBJ8en8w_tK7c-4N2MJjvN8xc8-GIFTm3EOFy4BcQ1ks4U7kVjRPfATlFCzRcFpOSYc99bKg-AQ5IgfVYGKM_CJ3uQyQ1jcgO4PmhNbUAEY6jxKLBoOvOpOZ_SqOc6EfB0UZQYEHt-IsGrNuZCf3N"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtRcM4FRWeZfZF8BzvH665nS13YSD5v87CBOPq62qQyDPx9xykKw77SuVs5CKb7WlcKa9JVO9twcHzpiY_vNWh2vRpFmpwtXk5gmkb3qFkjutDCCoCpsR31nJ6etqlrFhfUxCwumJZGseXtvJh9_zKfpIG"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4oINpzH9cJFE7ud_91ju_XMORAoKekgk8RSzow_ws28f-9Wjzj8NCMeGCldX-Nd61hMNc6MPO__OO_GLohagjxZgMZKpGh0txzSzedHBBQoUzyJ7WEiHKQsusacyJ5AmyaGHtzAdKyJ7Qo6RQA44aguZFPMFDJ7WJ5h7vKk7wylGTIogOaJM2MjJnF_Gr-29caAuJzw=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAlqgJdCIzSiZTn5C6pZaQZm7ABsFLqSKScOis8zbPHp84Pq1VrTnEjjhGrAbAHWKSiuDK2FsnyfBgdJ0jrPnH4-I_HgzcaCdohuZC4Px9xHQv24qHIrs3J_hzM3c1Za6qxUVp8Sry2dq7e7UB9kth6nEKhatr9KXlDRR2E-IE"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtOD6UUK88Ieu5zYSohLnGuYo6z1vzK9E7BYIOpoSxU9iaCRdvKGRaV6BbbD9t9--c-c-ghKzUbqx3q6uPnw4w-QGB8bCsGKOnLTyOLxqkuPBJ65tSDRhdsGAfRKlVJbHAx23ElACmLLR0ORzlhce1vosQ-6KoIFztwdI="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdAnA6EvfMcf6IaiqLwn41n-6f0yseCXzyHEVOk2ektqBBFHHvvwOXUbxsCSvF7OXYIwZxnpp7UbKA22X1MtpGGagY1_Od35mIZXxVaA_N1f9VCIRsbp3WBw4Cj5MYcebydOFD_sgtci2ufr8nLmsEZ0Pe3tIF60e3r2vL"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7MluurVcbJX8zKaH_WJsE4S7vNzVX_J2xpyeGL3cfhgrw15UYT3IobMur3Jq7npMtC64IZNzvsrFQ8Z7p3HeYa5-CSpO7ZAv9yt4xS5dhCim5iFfcVZBauuMh4ZEAxIjkYUVQLjMA4Q=="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8CS9fOYoum5KMKeTuj-LCfrTzmfR7pMo-fdpBRkU1FmzBmaLt2x4Pc2ZmwRWvsZVWsTSXfMJQup0OqXlTq5mJyAQ7drKfTyhfye05B1FVvNta6IB9ZWvh4_dZiQ166FFP0_Z5"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-vQspCjgipItayuyBtp5yNY-Skf74Yq1BEAMMoraHPbXkEsK-nyUqQg5W0djrL-vWv8jJCe2hGApvn2jS2zrgjOTB5nsioEWmhPHtgNgYYS8azSneTTsa-hvQ2EKXA7tMRtsufE9iiw=="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENlKvNf-rylT3Gr05Pm6ZTdQ3bsFqMw1Etie_7kKPju277cNzrn0eW4TrndAw5lqhVSlZajgpjEh37ZcaPWkqV199cmU98xReLpTn16Y8c29MUwAYhtwCJtdXtBFYkK_LTR5NnSpyqWw7fPcnE_WI6Dix-b7YVgY="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4oINpzH9cJFE7ud_91ju_XMORAoKekgk8RSzow_ws28f-9Wjzj8NCMeGCldX-Nd61hMNc6MPO__OO_GLohagjxZgMZKpGh0txzSzedHBBQoUzyJ7WEiHKQsusacyJ5AmyaGHtzAdKyJ7Qo6RQA44aguZFPMFDJ7WJ5h7vKk7wylGTIogOaJM2MjJnF_Gr-29caAuJzw=="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtOD6UUK88Ieu5zYSohLnGuYo6z1vzK9E7BYIOpoSxU9iaCRdvKGRaV6BbbD9t9--c-c-ghKzUbqx3q6uPnw4w-QGB8bCsGKOnLTyOLxqkuPBJ65tSDRhdsGAfRKlVJbHAx23ElACmLLR0ORzlhce1vosQ-6KoIFztwdI="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-vQspCjgipItayuyBtp5yNY-Skf74Yq1BEAMMoraHPbXkEsK-nyUqQg5W0djrL-vWv8jJCe2hGApvn2jS2zrgjOTB5nsioEWmhPHtgNgYYS8azSneTTsa-hvQ2EKXA7tMRtsufE9iiw=="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGI1U9E6PRiJOuMbK3ftlQQK7PZCW4-1_eaHTWNsXMNBHo_2C1weTxfF0OTCpit0jUoNo4k3-4dW5uuzexbFw0HXTBcJb7ptMiB190oiMEQfTxJBjgup_Apo4cJuxi5gOnUlkDgg-4="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9uEcjpeoGqJEQ3ERJ2YPsvE46CCqKZfNcaHovWwjd2fKvMgG1kiTI4rUOZo7yVpeKn5_wO7SFuD6WcQIt9qPzGhU7Fo3KIHKOmuCYHv1ugoRU8BDhq_c__AsBoRK2SYhPRsg="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-7-BpgHf6_flDwqPxYwNBY4pyccHVV8j5Q_mxlMP5nCm-Fup1MmypqykPh3kNDwRmBJ8en8w_tK7c-4N2MJjvN8xc8-GIFTm3EOFy4BcQ1ks4U7kVjRPfATlFCzRcFpOSYc99bKg-AQ5IgfVYGKM_CJ3uQyQ1jcgO4PmhNbUAEY6jxKLBoOvOpOZ_SqOc6EfB0UZQYEHt-IsGrNuZCf3N"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqMcdS5J4rlAkoBaIhsMIpA1Wb1dRUEeyREMlzxKtR6jiPL2K6bR52UNEFCAh2wGEo_LzgEzCVxSDYBuXB52mD1OfGGmYB34_-VAEoXd72P_5IEJMKmM3sGx9tz4_6SkneCAn9J8-P"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_K6fuYY0loIbtXQL1bEGf-4L10bwuX60C4f5PsE2oqfuAy9A165U4uk1UWqd9uMqZ6DYr_NVKgJSCaQyC1vhwZhIzNyyq4FegScMhEinknFTPabTIHliEq7lu"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGI1U9E6PRiJOuMbK3ftlQQK7PZCW4-1_eaHTWNsXMNBHo_2C1weTxfF0OTCpit0jUoNo4k3-4dW5uuzexbFw0HXTBcJb7ptMiB190oiMEQfTxJBjgup_Apo4cJuxi5gOnUlkDgg-4="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHMD43eQjw7ejh384wNEtFw2CgjUgTxB-2seENh2xUdRcl4oobFtJ-iBM4vzJZBX6AvRHY35hS1-Ht4y0iDDFJmiONpjc4wXJx1cnGmFtyT2FBJVIohujVqJAPi8HIWMk45n4I8P_e2iDVJ1ul95iF-AlHlbBYRjT--UXNEfS87kWeAhfFuuUD_mJCPu80vURqfF0wkw_5k7ccvYM="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbN0ptLPbzYKOZz9m0Pgy-caCSCKe68JyLC8KJvWQLHau1T2SPtphbQ1q2RaRLXM_5HvjxA5fv3FbzOjCNI4THz5ZHRUvRhYZzTUNGG_Riz1bjDOw9_lmwcL46L1yHrSWGeaph63O48J4="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4Rl76xTfGN4S3BlLBj5xKKYxuEk6TLh1rigMeA44MB0BL_V3qG1-THYfDpZKKAo0lpbPWVEeS2P5ZpUvAXxmuObSf0nB5MfWfPqrUE0PPdpdMczvOvM72h_aZfj6L64pi7ckS7DUOggMamIL3450ShJZ7Zl7M31c="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzVlwuREq8m9EKxr5baUqdaRN71Rw-kQFBUClWa7W2nMskcDISjLbn_-lRUBQf8lRelmTa0lixEfTBC4VSZG_Ww5JTU5CMRn-2WOK9N4TD82HBEdJ5zAmeeA=="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOMWpNhw-X-ejI0bs-s9i3yWhL9K5rf4VDUFVLYttZbOvAFgZlnFUFbqmGZFET9jFg-QYZlnFLRrZSVKZ1Ec7npzwa_E4SPdIw-qyT2mtgoillsYWIb1NFantR8UUPRw3m54KAmRM5B3ARbCUm2huPQsjBdGznBJwh62qr"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDeMKyPZjq_TKs2ui2J_kZYhj8o3ge4cp6ikI1GcjpAQMsX6uHY7koJpnl9ntQt5H-jvNapa7W9sxKHqxav1Z9X0VtYfIWqj9Xi0BOozdG0-RxT0Is9uHYy7mtLZT1IBt5VdpyhlMYrGWRarClR3C7i6BMlTGsww5aJKE="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGI1U9E6PRiJOuMbK3ftlQQK7PZCW4-1_eaHTWNsXMNBHo_2C1weTxfF0OTCpit0jUoNo4k3-4dW5uuzexbFw0HXTBcJb7ptMiB190oiMEQfTxJBjgup_Apo4cJuxi5gOnUlkDgg-4="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9uEcjpeoGqJEQ3ERJ2YPsvE46CCqKZfNcaHovWwjd2fKvMgG1kiTI4rUOZo7yVpeKn5_wO7SFuD6WcQIt9qPzGhU7Fo3KIHKOmuCYHv1ugoRU8BDhq_c__AsBoRK2SYhPRsg="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHMD43eQjw7ejh384wNEtFw2CgjUgTxB-2seENh2xUdRcl4oobFtJ-iBM4vzJZBX6AvRHY35hS1-Ht4y0iDDFJmiONpjc4wXJx1cnGmFtyT2FBJVIohujVqJAPi8HIWMk45n4I8P_e2iDVJ1ul95iF-AlHlbBYRjT--UXNEfS87kWeAhfFuuUD_mJCPu80vURqfF0wkw_5k7ccvYM="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqMcdS5J4rlAkoBaIhsMIpA1Wb1dRUEeyREMlzxKtR6jiPL2K6bR52UNEFCAh2wGEo_LzgEzCVxSDYBuXB52mD1OfGGmYB34_-VAEoXd72P_5IEJMKmM3sGx9tz4_6SkneCAn9J8-P"
+      }
+    ],
+    "confidence": "high",
+    "notes": "Access tokens expire after 60 minutes and require refresh tokens. Zoho CRM also supports OpenAPI 3.0.0 Specification.",
+    "researched_at": "2026-07-09T14:41:51.345Z",
+    "pass": "first"
+  },
+  {
+    "name": "Close",
+    "id": 8,
+    "category": "CRM and Sales",
+    "one_liner": "Close CRM is a robust customer relationship management software designed to enhance sales processes for startups and small to medium-sized businesses, offering tools for lead management, communication, and automation.",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "self_serve": "trial-gated",
+    "self_serve_detail": "Developers can obtain API keys by logging into their Close CRM account, navigating to Settings > Developer > API Keys, and creating a new API key, which is available during the free trial.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The API allows for creating, retrieving, updating, and deleting leads, contacts, opportunities, and activities, managing custom fields, and utilizing webhooks for real-time notifications.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG603AuI_8ZNTjQvO30p3KB2BYA6h6f0jmA3zCqzX0rbe3bpzsNuT-wVm5Q25oImWqbEOcCpdZ_rvDUuNMOnxDBHp4pycQytOJAviTXlFKFLe4Q8RWhFnUz5kxVeCvN30_O1jzEH4naNlGASJcDKckh4Fs="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG603AuI_8ZNTjQvO30p3KB2BYA6h6f0jmA3zCqzX0rbe3bpzsNuT-wVm5Q25oImWqbEOcCpdZ_rvDUuNMOnxDBHp4pycQytOJAviTXlFKFLe4Q8RWhFnUz5kxVeCvN30_O1jzEH4naNlGASJcDKckh4Fs="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEt4BSUtvu1hdfwux1Jd4PjNbvYzW26JCbc6vdquybag8Z7-yrdVhubsxWRRSRJ4fT3JBC3fktQZ130_TgA0YlZw-kyp0TzjqQy8uL7h-tUeTCb1Boc-Lwsjb8VmFiKkdTAl4="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3Vbj5BcJzCQ9JcJhDj7GFFf0oWOK_dKtWHjfAfSvvEwXG88fv96GJEaWWea-TqUkpCYs4svvpiWVkjDN7mbFnBgOKEXsQGU59rAbzoN2rV9rne2U6ELHuI5X5vR6O5uIPAH37kbs="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM23QfC-e_niUSppi_Bjab1xd6ahWjcPa5GxY4v3e16RL1cnoZ07vE3iYVS905NJK-Hl2l3Gt-X8mPdQWpn_ZnL5GyNbdly8lG7MDm6Bwen2RdBz2XHf1K5tH_VFMLHZRakCLCIb3wkwUWIKXYgIU="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLbzBr70Wr1OocLtfiUNvVvGnUv_5PTFIBqpPqzDXm6ujnN19iMLTqBc1Ev_oiDZLMc2pSEwDFhwKRYmPRB1mHFkdj5zrGGUIUv-AqYjjNV_J94WBK1c-l_OtkJYv4QMYNT_BR7gl0Zw4="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2ML7DRPMQxYd-hrEqulZ7sjUrLD2Ej0m2WJPHFPD4XQtaRM9s7azaZrjO17cMqYCtrbrhnjd9DUOLYfouVlcy0T6w3eJyLpdwlGFf-CKOr9BhEyvX79NMlPAPxQZAYwRKbzOXHnn6IuEcEDoC"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgzZt6A4_f2k3pLxjvzKg0fDIHsJrrVlzDqs7Cvd_AXaOn8_Bi35-ZV5A1ens8P1jTBPYTR73g4oOzpY6NrFoy_1ZuVAtq7R07N88DGyHHZ77oOgciVrInOW-aGHVl14ByBUx--yHdQ8yQ3RrxcD63IkhwY4G-8qz2GkoE0MKORrWNnMEbyqbLTWEn9wBo8HR1AA="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoIcatF26LC7VJLCLNwy6QgDx-PQbZEY9DeDAqn0doKkZxoUJXmQmTIcJJXyOy-SyzHcYCOox2rEZ_Nn3zxDCYPoHqQEyXrmf0SaovM3JTwG6b0cY0xJHYDlTT7KOh3TP10SBPFmb165CmSpn-ouAlOaBQWuXafcDiTZ_C"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGgvu4od4cjD5id9kEi_VWxXo_B_n-_W5trd1dDZ-_Tpb1XMgI8dFAxepYdbwogxS0mfJGeeoFaT7vAznReB_HVRZpZ0AhiEuMwc7D0K_BFz6l3RduMT12YdC9d7Zjehq4ppcNkw=="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEt4BSUtvu1hdfwux1Jd4PjNbvYzW26JCbc6vdquybag8Z7-yrdVhubsxWRRSRJ4fT3JBC3fktQZ130_TgA0YlZw-kyp0TzjqQy8uL7h-tUeTCb1Boc-Lwsjb8VmFiKkdTAl4="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG603AuI_8ZNTjQvO30p3KB2BYA6h6f0jmA3zCqzX0rbe3bpzsNuT-wVm5Q25oImWqbEOcCpdZ_rvDUuNMOnxDBHp4pycQytOJAviTXlFKFLe4Q8RWhFnUz5kxVeCvN30_O1jzEH4naNlGASJcDKckh4Fs="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB5QP0XJdrruTY6M8DxVwUES-_p9jXQA2kNrGuLqGtKMjptAa1cCBo2ZW1FVgMG5wCgvFTflJDXzzBC6_fpk4kt9kD5hBsysEM7OG9lzcCnHWgohsY4eI="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEt4BSUtvu1hdfwux1Jd4PjNbvYzW26JCbc6vdquybag8Z7-yrdVhubsxWRRSRJ4fT3JBC3fktQZ130_TgA0YlZw-kyp0TzjqQy8uL7h-tUeTCb1Boc-Lwsjb8VmFiKkdTAl4="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG603AuI_8ZNTjQvO30p3KB2BYA6h6f0jmA3zCqzX0rbe3bpzsNuT-wVm5Q25oImWqbEOcCpdZ_rvDUuNMOnxDBHp4pycQytOJAviTXlFKFLe4Q8RWhFnUz5kxVeCvN30_O1jzEH4naNlGASJcDKckh4Fs="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8FD5qb5l0NtlcXYgAiZTnqIRU13uuLkpYqHIHfEobknu4TDmLV6gRFJDkNY-6CBFVNXcD88YnTdYSU4RuVzITh7CA-IT___kYvSnab51OD3gWmkVIi0OB_A6cxjkncaSX4xo8drdrjEdzbNWbqFuB"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHacLyJFMx8QCaAswzXg12_Qoj0GkhFtHKP7K9H9MNo_Md1cmHiBwRqRH1E-p4A8vSJ1y_1fbgTa72h6M42LOIyDL76gxGSenwdLwzXh1UZsjulSP8jALND6SHJ2WOvnM8="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2wgH6qnrbP1pkuXV5GwjodQIxySgD5hD0d2tlV3aEtNJrQFLPw7n6uvguowD6D5Gk0AYWhZB33NTa96903Cjt5ECCzpFRZBHMHrICuvBMkdvcJLe2StvEvY3Nd6wKcLSszMo="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMTC1ON7x530RoCnXGK7T58MVBLGj-3fazt0rYFWp2cZKsg4ttoyI0QYXw-KQXYvPoY_Kvr0M9jKXmEVcdPueCRgCYlePvUIiWizXEdiQZciYsMh7NKw1sSZo="
+      },
+      {
+        "claim": "notes",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB5QP0XJdrruTY6M8DxVwUES-_p9jXQA2kNrGuLqGtKMjptAa1cCBo2ZW1FVgMG5wCgvFTflJDXzzBC6_fpk4kt9kD5hBsysEM7OG9lzcCnHWgohsY4eI="
+      }
+    ],
+    "confidence": "high",
+    "notes": "Close also mentions a 'Model Context Protocol for AI agents' in its developer platform, which could be relevant for future agent toolkits.",
+    "researched_at": "2026-07-09T14:41:51.354Z",
+    "pass": "first"
+  },
+  {
+    "name": "Copper",
+    "id": 9,
+    "category": "CRM and Sales",
+    "one_liner": "Copper is a CRM and sales platform deeply integrated with Google Workspace, designed to help businesses manage contacts, leads, and sales pipelines, and automate sales tasks.",
+    "auth_methods": [
+      "API key",
+      "OAuth2"
+    ],
+    "self_serve": "trial-gated",
+    "self_serve_detail": "A developer can sign up for a free 14-day trial of Copper CRM, which provides access to the Business plan features, and then generate an API key from the settings under Integrations > API Keys.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The Copper Developer API offers a RESTful interface to access and manage most Copper resources, including leads, people (contacts), companies, opportunities, and activities.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHJe7WROHp_6_CaPs_Qq_fpaNLKnvkglHwcPTCHaiZNRcdukaOFw2m2ImDkKXbilazauV8Bo2VbqJMfa4ESSW9SiOwM1Rasc-fu79djE82xg6DxXYmeLRmy8nuNozQH0nJ0jnOOkZcw="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsVhfzWkao0ydSB4OECfN5pgDf4NZfRO_EGQdkNK1LYuIFLmLVaOQUNM4awk6otRH1w-NwJDiRrealeZkAgX4j7CxqIXkmbS0T8dHPpc3pE1srAdouE50IiuldvjIXhA=="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0yvM_l5O23c1wxOLlySvcpWLgjG3NKK0n5PTKCjUvBi8undDirb_iIPc84m5CA3Ssw0m2cD54qD_dcb5BAjkgkL3L9qxqwQ6_-M_m9dlb3NEILZEgPG-xzLERMbOPpxU2eqmcUg=="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwzjB1AEWU-tnwdiaYSQFhwB20pNnbsp4qF-uHtyv2Wjl-3nzNhBmJedrDnSAR2ife0tMr4awJEzA83aC2aeAbmNrW0VmGQbZrcndYBX-5PObXOEo8uozXO-NqpeYkmekqVQc_fZt2IiMTkqHfV0NCnNylfLeron9EEOJU7n3Q6dE7NDLatga0aONSSL72Xe8="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQgK05F9sJW1Ql3Y-O18GG12mmlzbbqXWFRohZ7tfQfWhPN2It5UIokeFYJaTuVbKAcZJAGsvSM-SS20CWsjIX3UnbfxwZQT_MEHS6Wf6TgDMq_T2E83xdfXtHK1gLuLPnQXyof4gTJyje916eraEoINL_3w=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzcPtkIWuZU3sgNtvJ-qWIgRI3BFxroJGKbCrheMxtlcs5y2swE2jKhwA9-TxFgoZxdwoa-ksdKPlzECSCZCBiankvgw4ToEDDI8Cfb1xFYSvUE8pXgp566_lrFWENdFJhPd7g4Kcry2IFcCCQQ1hBcj-LwLjBW3_YiNh_B5Daj9ykOIefB8lfNWanH8I="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbVROLMyLR61lVEfeyOXXUvcvpg9fl4kHCaSHuE97_JUcqrygylH_u7j8JaEA-Ci-3E0jG6fY2fi1lRGCj78j9Wc9HklZ5DDNVn72rKz4_f5jDGsuWRpUYceY-RbEEuqOQWEo1gV2qsATpuCFcHneA17werz-zKg=="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExxMRNlqY4Z83apSXs2-K7T_E82w9ftRUFwkIkTyYAkntviIlged3yc2u91HniajoVUyCsWhzjzA4Es-EmYAH1k3Bw-6TZhNtyAoW-pmeayNkPSdUZIvEVV0wyWpMHz-75Eg=="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGebnBR6rhLuaQD-rZV-n5VUzaXb_m4M9Qj2dYEUHLvNBLzT25Cv2-qhGWdjTZuxEjhnwapZA8Y7gsdxlEWMxRyf2qWWgGVDq26WVLOeQq9I2mNgD7IMp1dLjXp5-w="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExxMRNlqY4Z83apSXs2-K7T_E82w9ftRUFwkIkTyYAkntviIlged3yc2u91HniajoVUyCsWhzjzA4Es-EmYAH1k3Bw-6TZhNtyAoW-pmeayNkPSdUZIvEVV0wyWpMHz-75Eg=="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzcPtkIWuZU3sgNtvJ-qWIgRI3BFxroJGKbCrheMxtlcs5y2swE2jKhwA9-TxFgoZxdwoa-ksdKPlzECSCZCBiankvgw4ToEDDI8Cfb1xFYSvUE8pXgp566_lrFWENdFJhPd7g4Kcry2IFcCCQQ1hBcj-LwLjBW3_YiNh_B5Daj9ykOIefB8lfNWanH8I="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGebnBR6rhLuaQD-rZV-n5VUzaXb_m4M9Qj2dYEUHLvNBLzT25Cv2-qhGWdjTZuxEjhnwapZA8Y7gsdxlEWMxRyf2qWWgGVDq26WVLOeQq9I2mNgD7IMp1dLjXp5-w="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoIWp0AdK6TrNncFuh02Lm63_tGoZzX2yY8aSn-7c9m_YpN_3pJIu6S_kRn4p0MIMzMrGlUTSCD97kgSziyrXVeKP3DSZeUFBolHoTUtyHni9muWD-O2dupkO9oaMe67PLtiQlULt80N9hrh5HptfMcb4z2y553G9mCQ=="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBcwpNwGkLs1I3IwwtPfMxqyj6VLzPmCFSdRvL4YbLbzA5aBW_QQa4OHCza8dJg0qAtdraHNlqibUaeu_Q-uhOzrZtf41BcSQm1jzvQ5yTpfmgiRgdEkhMsadrRHlH1Q=="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYIrepKcOBZ1bPj5J22d5o62kW8cso_zAI3TgMEDmgpMJ4GEU0ZnPQiFLQFCnJzkwa4jivSS9xUcVjdEOAOTAKlW6-WOZkelmEqqCYDHk9o-y0DtIPrvA="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrztd84InBYPZywyPciyFhLdWzmYniHgPzVZHAiO1gEwJP3Z17qcA5lPKp2jbcuCYlg6ahdI4BkgLX7Zb5ETQ6O0y8YFt5tF7OjxaC_51okSFRoXIo2bueCu0c76kL0WlM8D0-g0AMTWfryXMJo0foJQ=="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYteNx9pjBJFZNsGyYFnk-mFQZWlhJDmbxQz23SNs_C2x29fq_q5H0Y3BURSfSaBMsVXXdPdbPX76HGcidd4vJ5capDK6zms08bHf45GWfTgbT5IxLQXSzhok7sanJdKTSdG1mr_YD2JAi"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYIrepKcOBZ1bPj5J22d5o62kW8cso_zAI3TgMEDmgpMJ4GEU0ZnPQiFLQFCnJzkwa4jivSS9xUcVjdEOAOTAKlW6-WOZkelmEqqCYDHk9o-y0DtIPrvA="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYteNx9pjBJFZNsGyYFnk-mFQZWlhJDmbxQz23SNs_C2x29fq_q5H0Y3BURSfSaBMsVXXdPdbPX76HGcidd4vJ5capDK6zms08bHf45GWfTgbT5IxLQXSzhok7sanJdKTSdG1mr_YD2JAi"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEFzKwLQ4AyJAM2qDQZtcAuk2DZBF-VxAgsUjOvueqIT7MHm3gyzI1ZKfHu2JubibxJ5AOyu8JG_0t7FIUYSonZDqmY1lGJW7YIWR_mXKmlQl-voIepZf9KdRp-JCpwRCg6rV4v8zoCN8LPEqJzdQrhjo6tTBK"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyYdTYixaCuIxMP21nz0z_DBc_qjPN7AH8gdXGs6KzsDEkzN3UGBslYIxa-IF3WGZz-5V5APgckZIEsYr4CKfaxxrhPoIA7gQd_Ro61HRj1kknVh6JyfLiDfnTC6yPXlcDIZc5XCTx9ZsX5GPzI5nKLpYNXFKaUgw066HwJF9mV0t0LnbL5-C4T35grCLkxA=="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGebnBR6rhLuaQD-rZV-n5VUzaXb_m4M9Qj2dYEUHLvNBLzT25Cv2-qhGWdjTZuxEjhnwapZA8Y7gsdxlEWMxRyf2qWWgGVDq26WVLOeQq9I2mNgD7IMp1dLjXp5-w="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKpyqLl8X62N9FzY10_uUXxoOFbQBwBbY_qdPo41OGKuEXzm0p1NdV2ofNT4DcqNGJWSDdJxXTb-UvAaVOfy7aAoJ-_ipWVtKQvEQR9hPtOln9HlMYo8y1tpugpJSp0V8fhO5Utw="
+      }
+    ],
+    "confidence": "high",
+    "notes": "",
+    "researched_at": "2026-07-09T14:42:00.236Z",
+    "pass": "first"
+  },
+  {
+    "name": "DealCloud",
+    "id": 10,
+    "category": "CRM and Sales",
+    "one_liner": "DealCloud is a specialized CRM and deal management platform designed for capital markets and financial services firms to manage relationships, deals, and fund management.",
+    "auth_methods": [
+      "API key",
+      "Token"
+    ],
+    "self_serve": "paid-plan",
+    "self_serve_detail": "A developer needs to have an existing DealCloud account with a system admin role (e.g., Platform Manager) to retrieve the API key and client ID from their profile settings.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The API offers comprehensive endpoints for authentication, user management, schema querying, CRUD operations on core data like deals, contacts, and companies, as well as backups, real-time event publications, and relationship intelligence integrations.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "paid-plan",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmxrWkpp9opcQXFXBdfVtnCWf2yA-k4bRGcFNdfR3zycaOXCiYnkBUn9KpdJlGLUcPEMsYiH8i4hwfgGXXu15d0rZfxr5QqKr6qQvMRlJjoMEE5WJACPsN9ywx"
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9G4c3Tek2aURvWAnLmQPOwLX6E-gHdMdT9lXCPUSvJ6a9AL7MgDlxXsXF6RfS_N5CBhdy4xatLxI-9bFj7ZG8uK3UGLPnjCc80MvGhrtrbuXBdcRqCWuwPQZnz8kT9lZIxYC36PYbONNJ8g=="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2ePmGTU1qsetOoyD3uockMsxdFf-QVZmsCp4fDtOM5SlIBxT0qS1njHmw6IzaaPDOsO7oilVU07paGaRuZnUf26IPWpX-OR_P7RnkOVh71t-ZWjceWB3u5aDAWfNJpBedB7leqdaQfjBa5g=="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1yMvHO5OqQ6i8YlUDgvG7n0Nu4jTJBeYB3sb7umEelanaee-_0G97h5aLZ3UUpYuRiyGUSzWXaciiYLHCSMyFYGZmqa2ePinbQP5ig_Q25eF175tuvcgN-jXO"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMJ3qjUvmZJCkNipMPZgBptdPcPfBk0r6G40JL7qPEjaXk3806lWNqbmvrGpoS7jZDTyJretOLShsHjt0ZRDKpYe-2ttgIMr63aaPrUeTb_dV-YhT-AQmL3P0xW4A="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhF_1cG68VwWcTF6c5sEfruDYbQGIXKb2FJ3Lovmz3OuP5Hih7GHxxsurXLTbQwpjHbgQzHfoecN6lWmx4WuDz4gwWhrdEPO1gtNPFeUpF00dUwcKniQ_GEnpwGBuFmL09ns352MKf07cTJXntEQVX96oLJofBsCI-mRArX9_X5_hrm6CTa2lvAjHcFZv9-ynWHLEq"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhF_1cG68VwWcTF6c5sEfruDYbQGIXKb2FJ3Lovmz3OuP5Hih7GHxxsurXLTbQwpjHbgQzHfoecN6lWmx4WuDz4gwWhrdEPO1gtNPFeUpF00dUwcKniQ_GEnpwGBuFmL09ns352MKf07cTJXntEQVX96oLJofBsCI-mRArX9_X5_hrm6CTa2lvAjHcFZv9-ynWHLEq"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhF_1cG68VwWcTF6c5sEfruDYbQGIXKb2FJ3Lovmz3OuP5Hih7GHxxsurXLTbQwpjHbgQzHfoecN6lWmx4WuDz4gwWhrdEPO1gtNPFeUpF00dUwcKniQ_GEnpwGBuFmL09ns352MKf07cTJXntEQVX96oLJofBsCI-mRArX9_X5_hrm6CTa2lvAjHcFZv9-ynWHLEq"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMJ3qjUvmZJCkNipMPZgBptdPcPfBk0r6G40JL7qPEjaXk3806lWNqbmvrGpoS7jZDTyJretOLShsHjt0ZRDKpYe-2ttgIMr63aaPrUeTb_dV-YhT-AQmL3P0xW4A="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMJ3qjUvmZJCkNipMPZgBptdPcPfBk0r6G40JL7qPEjaXk3806lWNqbmvrGpoS7jZDTyJretOLShsHjt0ZRDKpYe-2ttgIMr63aaPrUeTb_dV-YhT-AQmL3P0xW4A="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMJ3qjUvmZJCkNipMPZgBptdPcPfBk0r6G40JL7qPEjaXk3806lWNqbmvrGpoS7jZDTyJretOLShsHjt0ZRDKpYe-2ttgIMr63aaPrUeTb_dV-YhT-AQmL3P0xW4A="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWKg2og4NT6-j1IqzF87pKTbdviY91YQFNVIGrS7iKWccZAscD6VHFfNXfwrtCc0LGn4xTzG4WkGJRNv7aX-wCqnX3MWMPN2bIWoBMTQRnt2mFi59fz4igaOFkDdfsw2P7nQ=="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGREer6ksTWB_FowwD1k4StSAEjcei7ezQMzBwwvnTwnIWUBrKjDREc--EWu2g7tjx8lgfldctIobFLo2P5MN6b5UAD39x3HA3rWuZWY3TjdIQMjKmbq3ZJwVpXsdnmfgLG81CHbkQ="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECHzp3g9SA4Q1qeSP-3KgpqrxUe1YbpFKRkxPxeVsjRgSAbrklvp3xK_qAF4M0zQSMG1vB5ABdOUqRhYLw8UqI0ecz516JTZ5m3FTF6Sp9qBt8CClXbq16FmegrACRt--ps1891IrOh2C8"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxsC38wyjGtUkt7oNsX3_0Dt3HMp5iHxVOuxmBUB_P-iUBv20GY-A3FYJ6bY1RcRgG7JVQ0VGT5B_7ULJcMRegha6Rni7aHfr8I9XasqyI1ktAQmslEBH15YVE3c6kovlCDLk1nBzJuB4="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEflbDTiM3fL2E-ZwFIAgT7gqIlMS2s3P1LSneAuUV_86NZRYn9kkgVdQIgD5wOSnOpPslg0hlMiTi7RTbNsI5mspMSwcUQQc_j2h1a1f1i1frCeLrjnR3V272_yb2ORjWj"
+      }
+    ],
+    "confidence": "high",
+    "notes": "Access to the DealCloud API requires an existing DealCloud account with system administrator privileges, indicating it is not available for free self-serve developer access.",
+    "researched_at": "2026-07-09T14:41:57.779Z",
+    "pass": "first"
+  },
+  {
+    "name": "Zendesk",
+    "id": 11,
+    "category": "Support and Helpdesk",
+    "one_liner": "Zendesk provides a customer service and engagement platform that allows businesses to manage customer interactions across various channels, including ticketing, help center, live chat, and voice.",
+    "auth_methods": [
+      "OAuth2",
+      "API key",
+      "Basic",
+      "JWT"
+    ],
+    "self_serve": "self-serve",
+    "self_serve_detail": "Developers can create a free 14-day trial account for the Zendesk Sunshine Platform, which grants access to all features of the Professional plan, allowing them to generate API tokens or configure OAuth clients for API access without needing to contact sales.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The Zendesk API covers a wide range of functionalities including ticketing, help center management, live chat, voice, sales CRM, custom data, messaging, and AI agents, allowing for extensive customization and integration.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "what the app does, one sentence",
+        "url": "https://developer.zendesk.com/documentation/getting_started/develop-on-the-zendesk-sunshine-platform/"
+      },
+      {
+        "claim": "OAuth2",
+        "url": "https://developer.zendesk.com/documentation/developer-docs/security-and-authentication/"
+      },
+      {
+        "claim": "API key",
+        "url": "https://developer.zendesk.com/documentation/developer-docs/security-and-authentication/"
+      },
+      {
+        "claim": "Basic",
+        "url": "https://developer.zendesk.com/documentation/developer-docs/security-and-authentication/"
+      },
+      {
+        "claim": "JWT",
+        "url": "https://developer.zendesk.com/documentation/developer-docs/sunshine-conversations/api-authentication/"
+      },
+      {
+        "claim": "self-serve",
+        "url": "https://www.zendesk.com/pricing/"
+      },
+      {
+        "claim": "exactly how a developer gets credentials, and what gates exist",
+        "url": "https://www.zendesk.com/pricing/"
+      },
+      {
+        "claim": "exactly how a developer gets credentials, and what gates exist",
+        "url": "https://developer.zendesk.com/documentation/getting_started/develop-on-the-zendesk-sunshine-platform/"
+      },
+      {
+        "claim": "REST",
+        "url": "https://developer.zendesk.com/documentation/getting_started/develop-on-the-zendesk-sunshine-platform/"
+      },
+      {
+        "claim": "SDK-only",
+        "url": "https://developer.zendesk.com/documentation/developer-docs/web-widget-and-sdks/"
+      },
+      {
+        "claim": "broad",
+        "url": "https://developer.zendesk.com/documentation/developer-docs/api-reference/"
+      },
+      {
+        "claim": "1 sentence on what the API covers",
+        "url": "https://developer.zendesk.com/documentation/developer-docs/api-reference/"
+      },
+      {
+        "claim": "yes-official",
+        "url": "https://developer.zendesk.com/documentation/getting_started/develop-on-the-zendesk-sunshine-platform/"
+      },
+      {
+        "claim": "yes-official",
+        "url": "https://developer.zendesk.com/documentation/developer-docs/web-widget-and-sdks/"
+      }
+    ],
+    "confidence": "high",
+    "notes": "Basic authentication using email and password is still supported for existing customers but Zendesk recommends switching to API tokens or OAuth for improved security. JWT is specifically for the Sunshine Conversations API.",
+    "researched_at": "2026-07-09T14:42:19.397Z",
+    "pass": "first"
+  },
+  {
+    "name": "Intercom",
+    "id": 12,
+    "category": "Support and Helpdesk",
+    "one_liner": "Intercom is a platform for AI-powered customer communication, combining messaging, automation, and human support to help businesses connect with their customers at scale.",
+    "auth_methods": [
+      "OAuth2",
+      "API key",
+      "JWT"
+    ],
+    "self_serve": "self-serve",
+    "self_serve_detail": "A developer can create a free developer workspace and then create an app within that workspace to obtain an Access Token for private app development; for public apps, OAuth is used, which also implies a self-serve setup process.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The Intercom API allows programmatic interaction with customer data, messages, conversations, users, leads, companies, articles, and support workflows, enabling comprehensive customer engagement and support platform integration.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv_mkRP4Zh-MbYeC-2Ob6ztgwjy225Ju33WlUwsv3zidJ_tbHja0GzjXAHnyHBL80cNgUPaXU8NXoKnBhIGL8D7HL3XhhKFas1P3vloC3hV32jbgJoFuY6rND8F1ErCV7r1Y0guPI="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdTwfTJ_CCB9AOnq_t41VIOWlgO5cnfwGnqRA2H6rkd4dh9PyQg2V6NK8VMqe9wRFD5Y-JHTvLHzLlVL2fC_ShIm7ETsG_9imtiKNd9TQODedz9d33cVwr06ne4RYvpQj-lO8aglRFGsRoWyKmHmYb62B82qFgp_h7_QieSfAOh1BMkiC8G_VB4CF9LXU="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuwr_5BQljDe19mkDsH9IR_QuW1X2KQGBkiytgz9Unkp7jH21s_iaexX15jXPo6-pruPuRSXwlMlEgWwFejO4MXetCKEQHQUa8_JdCS4XVy70UEF7r5QG7GpGcXg=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNi4kiZ8i_MOAuaZ2zMC9725BoAb6qeufx4lxeYXGE8Q2d8fn6k9vdabm5Nc75XPKns4aHrpdDZ2ql1Y0UhsTClsQhTnf6dsdd7TsLgCaJPSqoWWIcHlNFcukExuHamW_VwHUTeuqeFxCXW8oA1RnD4-sT4wBncrg4GQqnM-BYM0QjrxBA9tY="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqfdrfohDaZ8iF0Ch0lYwo_Iv_aSraXInLRs6S2u8Ex97N7PV4VGa38238Hel3uGSoiooaPe87TVd-CgMzaOGpH7UFAysQF6GoAIcTb5xRrMIZa3KOyCjB0YsBew6YbnJDHVAsAAlLuq6diVVnErhAw3Xv2OpKBYWt32rxi6K4qE0T8qr3RdKocW9SdoVUi4jkPsntpjWaljRQKbU2UXUrHcJa6UK126Op4iT7"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6VCiZMvMkvkLyOdHWrM_zX13NJ5rvCL4vdadGr3SVOAY6DTWdtHhn4AV8Okx6XMEhOiE7-ptH4Vcpp6ibaQZQBeEMWZF9CmATzs61n_BF2GAz27aH3DNWshk="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoXiWw77UHLLLM2509ZWvP4ci3K2JxMxkVoplj6fXzZMwoyl7PQWAN_YDTxJJyMHQKnzdaLgUFIRUSTeHYqz3fp3rIg-NgPT3TQaI3tttihQFc3dBfw6Fkz5q5Kz8m12e2XNEBkZ_w8vpeUQrODHsKanoVm52rudf3iZBw8SGHHo9qKw=="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdTwfTJ_CCB9AOnq_t41VIOWlgO5cnfwGnqRA2H6rkd4dh9PyQg2V6NK8VMqe9wRFD5Y-JHTvLHzLlVL2fC_ShIm7ETsG_9imtiKNd9TQODedz9d33cVwr06ne4RYvpQj-lO8aglRFGsRoWyKmHmYb62B82qFgp_h7_QieSfAOh1BMkiC8G_VB4CF9LXU="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6VCiZMvMkvkLyOdHWrM_zX13NJ5rvCL4vdadGr3SVOAY6DTWdtHhn4AV8Okx6XMEhOiE7-ptH4Vcpp6ibaQZQBeEMWZF9CmATzs61n_BF2GAz27aH3DNWshk="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoXiWw77UHLLLM2509ZWvP4ci3K2JxMxkVoplj6fXzZMwoyl7PQWAN_YDTxJJyMHQKnzdaLgUFIRUSTeHYqz3fp3rIg-NgPT3TQaI3tttihQFc3dBfw6Fkz5q5Kz8m12e2XNEBkZ_w8vpeUQrODHsKanoVm52rudf3iZBw8SGHHo9qKw=="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkyy6tHsjVzoZhGArV1_IeXA0sRoMw8AtZ8-aR3_HFFkUFpCvlvx6gkp0wER45YRhfQJG1g4mgND3u3-L4K6bgkLqWk7YUU9U8TNf2KMSnlEUaK4gn26wKowvLvGrHrOvJumFFx2Da7BO5Hv4="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv_mkRP4Zh-MbYeC-2Ob6ztgwjy225Ju33WlUwsv3zidJ_tbHja0GzjXAHnyHBL80cNgUPaXU8NXoKnBhIGL8D7HL3XhhKFas1P3vloC3hV32jbgJoFuY6rND8F1ErCV7r1Y0guPI="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoAJKt1PALu0KdgkxfvPGCxfryA9AQqsoAHctBFyWSGkTbXSyc21U4AVhsPQhHPQ333mO9PVxzzzU-25H7CfMW-t0On4CsrqkkQYo2ynhJoullKeLym30sJGDoi331zGt0b6RhvJ0Z2PrIXIqW-wcKZYUiMXPbRuVXGtNL8GhHrs8-qq6JVT4z"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeXxaSsAvm9tAr1Y-d5NA0SXiwEjkngS5JPomjv5fNLdpYo9GsJsOiP_Y2SNpuZn-xTOFliWYHElhwmZS_W0vRErD3gb-nOz5F0w88lv1RhiUfbmc5GdFEMBkw5Lghs0AmrchE_q-NDuI8yEo6HI3v4JJmEkq4"
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLG6OT6b8gNOBbJ70MaU44U-8jOLZ3mriqJ1rmh_pHE6fGy0YyBDuWBIgdtdjJeENp17JAwpN-FTvGfLSx_JV_cCFiO2pccWOmJOkfdRGhYjoCLh9xGx8-UL-uP-0rvzs="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkyy6tHsjVzoZhGArV1_IeXA0sRoMw8AtZ8-aR3_HFFkUFpCvlvx6gkp0wER45YRhfQJG1g4mgND3u3-L4K6bgkLqWk7YUU9U8TNf2KMSnlEUaK4gn26wKowvLvGrHrOvJumFFx2Da7BO5Hv4="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv_mkRP4Zh-MbYeC-2Ob6ztgwjy225Ju33WlUwsv3zidJ_tbHja0GzjXAHnyHBL80cNgUPaXU8NXoKnBhIGL8D7HL3XhhKFas1P3vloC3hV32jbgJoFuY6rND8F1ErCV7r1Y0guPI="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuT3ijIZdRelAMU3__Rflitu_fyEHTbK0WQjBdN7V3abw50IGUHK-EJ9gvBneVo7_TDgXG1yxL86-27Y8X35w430Gjn28Wsxv1T0EPSxYXiEleheaa5xLGlUGUOCiDFzBRWh89eOd-AMQCIOsnGzWZarY8L6NykGOjCuqRbUL6SR9E"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuwr_5BQljDe19mkDsH9IR_QuW1X2KQGBkiytgz9Unkp7jH21s_iaexX15jXPo6-pruPuRSXwlMlEgWwFejO4MXetCKEQHQUa8_JdCS4XVy70UEF7r5QG7GpGcXg=="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLG6OT6b8gNOBbJ70MaU44U-8jOLZ3mriqJ1rmh_pHE6fGy0YyBDuWBIgdtdjJeENp17JAwpN-FTvGfLSx_JV_cCFiO2pccWOmJOkfdRGhYjoCLh9xGx8-UL-uP-0rvzs="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkyy6tHsjVzoZhGArV1_IeXA0sRoMw8AtZ8-aR3_HFFkUFpCvlvx6gkp0wER45YRhfQJG1g4mgND3u3-L4K6bgkLqWk7YUU9U8TNf2KMSnlEUaK4gn26wKowvLvGrHrOvJumFFx2Da7BO5Hv4="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv_mkRP4Zh-MbYeC-2Ob6ztgwjy225Ju33WlUwsv3zidJ_tbHja0GzjXAHnyHBL80cNgUPaXU8NXoKnBhIGL8D7HL3XhhKFas1P3vloC3hV32jbgJoFuY6rND8F1ErCV7r1Y0guPI="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuT3ijIZdRelAMU3__Rflitu_fyEHTbK0WQjBdN7V3abw50IGUHK-EJ9gvBneVo7_TDgXG1yxL86-27Y8X35w430Gjn28Wsxv1T0EPSxYXiEleheaa5xLGlUGUOCiDFzBRWh89eOd-AMQCIOsnGzWZarY8L6NykGOjCuqRbUL6SR9E"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpifsbDbMaGiweu2vtQjRA3enfmPKTxSPpllsSNMHp7_TdRqIlxNr3ghcXo_dvmZboNBgiOLctdkLHi2N_R0Ybpf0CWqUDUcPQfdUWvW8vWyqbhIlGNNWX7eUQRBGE5E_OZVrtfyWf"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5qB8LDjM5jW400_7zYD9xdbSPJ1_Fqi2x3XQd5OG7_xo3oF2GzW7In-dKqdb8XpGQi83Sc9VKNHVA6B46Ipi8gajuq9ZMO_FwmN_eZXrOsBzhDZIRO9fTwMVWwinnD8Swd8PaMSCX"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHL_mhQFT9waUzfd7qGQt_V-tgoqkI7D4xUaqgZmHwHZeTPvakxF6IsEq16ZOIEzRKmax5e2TsZv6P5Y7p7ZoqsvlLoccrajucgj4XhO0t5VUhDx6oIjgBmkBmd-V0R4N9e9kToYElvGovwnU8K6ztNRrouTQUxZhd3EkXOFa4vJ0Yc_Jt5b6k9WO4V8bZ6bJDfwiIu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "",
+    "researched_at": "2026-07-09T14:42:18.056Z",
+    "pass": "first"
+  },
+  {
+    "name": "Freshdesk",
+    "id": 13,
+    "category": "Support and Helpdesk",
+    "one_liner": "Freshdesk is a cloud-based customer support platform that enables companies to provide multi-channel customer service and manage helpdesk data.",
+    "auth_methods": [
+      "API key",
+      "Basic"
+    ],
+    "self_serve": "trial-gated",
+    "self_serve_detail": "Developers can obtain API credentials by signing up for a free trial of a paid Freshdesk plan, logging in, and finding their API key in their profile settings, though the completely free plan does not include API functionality.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The API allows for comprehensive operations such as creating, reading, updating, and deleting tickets, managing contacts and agents, handling conversations, and configuring various helpdesk settings like SLA policies and custom objects.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZQy4mP2UfBqR5LUQVRyb3hurEsFvXDn5F5YFXwoTCij0-LCrxEOvhV4MhiULWRr_CR1EXh1Y2X5Fag7Z-nYXaWQz-lNYidDkq-pkzJ9d9oL9cIbhbmJ7FS49-YSMT2YI="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG92mzkwbWwd1HHvvbDD_76wl4cJXTesYQr_ZvWxIhCowkfLMtILShhCrS9ZyFteSq9YmEyb67YJ0Z9BSeIl-JTxupMML773ajqqCyRpHinL2h8pxEuRcdGWrgTRQ=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEv98zUj6O9bu4LObMTThL1UFnszg83UMWsQznapHQLt11HZxfrZQWS_Y0VfdORh7grhxoNEqEdxkXrqq4pgTcXb3SKkciy0lCJn7tyC__NOFSvTERaJZBuRVZ2qa1Yfy_"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpvZIXYR3X9qpdv0glxV3p39Nw5d2rD8FiltpaDWHZrxHqZ93_hvvUpNY4Ks1r8eLntUbDJMKwuGNvfO4203jBoD6czoBWiBTIXpf3z-8gCh8fiwqsVg8Fw2iNks71GrD4ban21E3_VKpcFDNVOJ123djMF7l6Tt5Zds46E2rC5ico46E"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3mf3yA2_tTlINxfaYQY_DB3Pz4nqo0YTXmUTHiSzvWZugyWn1bDFIHAKgWrctz7oQ-7PLJpnNMfp5OznnC0HUQtX8-npi1Q-7r64bTzchs0nq-PvM11gd-Wn95iaIC5jRxnU_nRw64uPbVN3x"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdoNbNrbIzXZAJ2hjGdjE6NSWPqlFXTBo2PF9J3Y4JYm1UyFjL5wPU0Lc-7ZXJoaT31DbJMH_uaMzF4FCiDQbNCcfPCiyEMJckm013EWuRFbLOrdXV8eGTm-OzqmCMRuhGv1NyxJ7VXO3G-UiAoK_rX1U="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLzvuqdfq52QG0rMtNV88jyAjXidiL1pWWCJhQqt7CDdN-t_ry1mHtJKpukAUC-gZzNx5zH0Lat_2RCGOidZWviZAKyqo237srBRZyKi5VARXzcPcl9ZcmSmt3OidOMAR84mnTuOjy9NRi0KI45ptbonS5mmfoSVAWNhZ6z3FQbldnGeUDdT8_3Hlr9b2QUdEhZTU="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFxsK8Bj-hQkB4OBtPKWKOPei6ez6-eLkJJrrQHwjhZZ8D2KIBRvLlbPT8RE8vksTZHcN39ooNrkfQ5uUWQGqfJ8ThJ_X3prhcmLLFHiSTpVOZspoRC-6M-Na3SJUVRsWINTzdcNwo"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE65k0cUqctfaCtMSH60TIkNlgIzKYw5CB0qNEANyeKF2rD1-wrDZLaO9Keldmj1egw_zaR7JjBZcFqQ_ParT9J08D7D74W4VIhskGIU8UO7LYT2YOm3OKEoSFOGgXRBzgXxIvWUoB7epf6ExxLzTU2AjwbvOPwe-8r5ky9OLFxtYbTnbQtBUQxBM7YjqxTWYozYCAfzYO2"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLzvuqdfq52QG0rMtNV88jyAjXidiL1pWWCJhQqt7CDdN-t_ry1mHtJKpukAUC-gZzNx5zH0Lat_2RCGOidZWviZAKyqo237srBRZyKi5VARXzcPcl9ZcmSmt3OidOMAR84mnTuOjy9NRi0KI45ptbonS5mmfoSVAWNhZ6z3FQbldnGeUDdT8_3Hlr9b2QUdEhZTU="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFxsK8Bj-hQkB4OBtPKWKOPei6ez6-eLkJJrrQHwjhZZ8D2KIBRvLlbPT8RE8vksTZHcN39ooNrkfQ5uUWQGqfJ8ThJ_X3prhcmLLFHiSTpVOZspoRC-6M-Na3SJUVRsWINTzdcNwo"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE65k0cUqctfaCtMSH60TIkNlgIzKYw5CB0qNEANyeKF2rD1-wrDZLaO9Keldmj1egw_zaR7JjBZcFqQ_ParT9J08D7D74W4VIhskGIU8UO7LYT2YOm3OKEoSFOGgXRBzgXxIvWUoB7epf6ExxLzTU2AjwbvOPwe-8r5ky9OLFxtYbTnbQtBUQxBM7YjqxTWYozYCAfzYO2"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEv98zUj6O9bu4LObMTThL1UFnszg83UMWsQznapHQLt11HZxfrZQWS_Y0VfdORh7grhxoNEqEdxkXrqq4pgTcXb3SKkciy0lCJn7tyC__NOFSvTERaJZBuRVZ2qa1Yfy_"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZQy4mP2UfBqR5LUQVRyb3hurEsFvXDn5F5YFXwoTCij0-LCrxEOvhV4MhiULWRr_CR1EXh1Y2X5Fag7Z-nYXaWQz-lNYidDkq-pkzJ9d9oL9cIbhbmJ7FS49-YSMT2YI="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpvZIXYR3X9qpdv0glxV3p39Nw5d2rD8FiltpaDWHZrxHqZ93_hvvUpNY4Ks1r8eLntUbDJMKwuGNvfO4203jBoD6czoBWiBTIXpf3z-8gCh8fiwqsVg8Fw2iNks71GrD4ban21E3_VKpcFDNVOJ123djMF7l6Tt5Zds46E2rC5ico46E"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdoNbNrbIzXZAJ2hjGdjE6NSWPqlFXTBo2PF9J3Y4JYm1UyFjL5wPU0Lc-7ZXJoaT31DbJMH_uaMzF4FCiDQbNCcfPCiyEMJckm013EWuRFbLOrdXV8eGTm-OzqmCMRuhGv1NyxJ7VXO3G-UiAoK_rX1U="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZQy4mP2UfBqR5LUQVRyb3hurEsFvXDn5F5YFXwoTCij0-LCrxEOvhV4MhiULWRr_CR1EXh1Y2X5Fag7Z-nYXaWQz-lNYidDkq-pkzJ9d9oL9cIbhbmJ7FS49-YSMT2YI="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3mf3yA2_tTlINxfaYQY_DB3Pz4nqo0YTXmUTHiSzvWZugyWn1bDFIHAKgWrctz7oQ-7PLJpnNMfp5OznnC0HUQtX8-npi1Q-7r64bTzchs0nq-PvM11gd-Wn95iaIC5jRxnU_nRw64uPbVN3x"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEv98zUj6O9bu4LObMTThL1UFnszg83UMWsQznapHQLt11HZxfrZQWS_Y0VfdORh7grhxoNEqEdxkXrqq4pgTcXb3SKkciy0lCJn7tyC__NOFSvTERaJZBuRVZ2qa1Yfy_"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZQy4mP2UfBqR5LUQVRyb3hurEsFvXDn5F5YFXwoTCij0-LCrxEOvhV4MhiULWRr_CR1EXh1Y2X5Fag7Z-nYXaWQz-lNYidDkq-pkzJ9d9oL9cIbhbmJ7FS49-YSMT2YI="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3mf3yA2_tTlINxfaYQY_DB3Pz4nqo0YTXmUTHiSzvWZugyWn1bDFIHAKgWrctz7oQ-7PLJpnNMfp5OznnC0HUQtX8-npi1Q-7r64bTzchs0nq-PvM11gd-Wn95iaIC5jRxnU_nRw64uPbVN3x"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdoNbNrbIzXZAJ2hjGdjE6NSWPqlFXTBo2PF9J3Y4JYm1UyFjL5wPU0Lc-7ZXJoaT31DbJMH_uaMzF4FCiDQbNCcfPCiyEMJckm013EWuRFbLOrdXV8eGTm-OzqmCMRuhGv1NyxJ7VXO3G-UiAoK_rX1U="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZQy4mP2UfBqR5LUQVRyb3hurEsFvXDn5F5YFXwoTCij0-LCrxEOvhV4MhiULWRr_CR1EXh1Y2X5Fag7Z-nYXaWQz-lNYidDkq-pkzJ9d9oL9cIbhbmJ7FS49-YSMT2YI="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFunvuc6LW2QyfLa_PrgVMWVViNKy9ITUda8cKr_EK7ajZ0rRRFgpPYu7Rr0FMcnGHhKO0lAaEIJC5T4OEdhxN96IMJF-bxbQHQN4vGTvv0APF6-OaAA956Z3xww=="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7qO-tmPfzIZPzdikL1qeWDBrg_-gcMz4Cexoaou5Tk-MXEGYbwmQSP--dGF7g51JJGkJq203jA5ksJ553caW2Ju5XmeVXoWLWAHRtg-5fglCGOrv8RVKgjERCiT0="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlXj-DASTT9ptObsEv0PQJaw0gEUk5122M63b-wlyVlLTUUlrr5FxXfJ4wxFoqBh7uga07RD_PAP8Zj4_GuTt6rxIKftqRE1g8-sXnGzBF5Az1FJtifdtozITEFyzyWuWGQw=="
+      },
+      {
+        "claim": "buildable_today",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3mf3yA2_tTlINxfaYQY_DB3Pz4nqo0YTXmUTHiSzvWZugyWn1bDFIHAKgWrctz7oQ-7PLJpnNMfp5OznnC0HUQtX8-npi1Q-7r64bTzchs0nq-PvM11gd-Wn95iaIC5jRxnU_nRw64uPbVN3x"
+      },
+      {
+        "claim": "buildable_today",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdoNbNrbIzXZAJ2hjGdjE6NSWPqlFXTBo2PF9J3Y4JYm1UyFjL5wPU0Lc-7ZXJoaT31DbJMH_uaMzF4FCiDQbNCcfPCiyEMJckm013EWuRFbLOrdXV8eGTm-OzqmCMRuhGv1NyxJ7VXO3G-UiAoK_rX1U="
+      }
+    ],
+    "confidence": "high",
+    "notes": "The 'Free' Freshdesk plan does not include API access; API functionality is available starting with paid plans, which can be accessed via a free trial. Authentication uses Basic Auth with an API key (or username/password), and OAuth 2.0 is not supported for the v2 REST API. Rate limits are tiered based on the Freshdesk plan.",
+    "researched_at": "2026-07-09T14:42:48.366Z",
+    "pass": "first"
+  },
+  {
+    "name": "Front",
+    "id": 14,
+    "category": "Support and Helpdesk",
+    "one_liner": "Front is an AI-powered customer operations platform that unifies customer communication across multiple channels into a shared inbox for teams to collaborate and automate workflows.",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "self_serve_detail": "A developer can create a free developer account by signing up on the Front Developer Portal, which provides access to a sandbox environment and allows the generation of API tokens for building and testing integrations.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The Core API allows developers to read, create, update, and delete a wide range of data across Front's entities such as conversations, contacts, inboxes, messages, comments, and tags, and also supports webhooks for real-time updates.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEH4yHzxNi8R44SGxFAnNUQknkNpl6q7Gb-A7Q1urTAlBhNk31u2VLzJKOF9tIOArc3aMxaJx3DGwPJsP220pDN19jT0shPDkFfPf3yQJzVKk-OckhjEuUYgOfsvtAzSqjQ4R5BAa0qVYG8"
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbTOsMn23ZbS4JdDOwSmoRQuZ9nZFLuMfdAGqMbVriCfIadxTNdxn6847XZEUk1_xDTdGUCq69S5y4CRuVA0AwKK1_7cTdMShtBV3v-PBHNbNFZ1xb6ki7XHByRCPhQHsHW2w16kr2_XeiLFGG"
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnl79IyRvMJ6LF4RbLAUh5kjqm3VfKdc9SI7vCVz-L75uoyBQ_yau_sG-ZrTgZVcD4ndmLhsP7An2Ef2XiIl5IMBCJ-Mw-C9t40LUJ_24WRM2gIEi02KXRsA2VK0hl5ndd9Q=="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZSjIsHFH5-rYVSXtF2Vm6wxg4YwMg7Lj8kvmfqmoYBVTYEg-wuzA69YNFennDbF5ruJh8wKsb6XQrApu6wehBxwhANE3JJKvxehYNfHWYGpd9wmWrJ0DP7liw0wu2K9gQ6gok3n5KbiAerBLbd2vhfO6yGzX4zhwjsG-Q"
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZNRW385AA8zn10Jnw1KgxXDSLPhJf32WE1Q0E3U1OnTZg31gj7glR1j2ma9HiLtTK0v54GbgswOl0mLvTMJPA7sb8QQucPAeqCgnrf13xq5I5ha_iCYgV1jaZ66IRMn5yibr8YYQSJH-HOxCo7vxucpTyIOFA8g=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQv6RFfZ66IR0nkxDNVMovr8QK0IvFWBaLwmmCMtwbYas4ortHagkXeL15sWuJ7kld7iu49F92y-zS5cDS-9KEFOgqHkrvsodpgD4vcRIzh4gagdsUu-Um8QUbK2z2T7pLZhJR-VxkkogH"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGcTUg-X_xKnuc5Qr5ZCfk8PdzCswwNFOqxhnnG2Lk3xmfXGamm4lmabu2wqDW1ixesAn-g3ITvUbz2v5KDcAwZGY49HwUg0mbJazFENj4IAA5Jj2Z0DI9oqU3TPuhbdJNJ6e32RQ-"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF79xsCnyjW3L_ZLtzsxQGQCYHyXTphF_GNvsRqXfDb2EVVdwLvSOGKkhSTln-F2q5XjXKhkcVrlO61MLu_Ln5Z90ng3TaQSA9eysnHeSV46XJ6PrGkOydxfpzDai-0b0="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSSfn3uQT7ScD5UoD2JWl_XDFgkujtoqy7AXFmd8UcYFXKbQlGz9AVN-bkBdH8uFeccTRbxq18_uvXG1UUNepDanYp3SXSz5q6KzOLhNftKU7qn7VtNlD5P1vrjfSQ89-5xIMrByh6lNUD4H2gkLU-mf6OUukQ0JAL1ZXVANpY3nE7Zok-CHyt-B_bBIvj9GMznzYt"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdTod0t_eZAKW-1ZKZlJuPmDc2C07h0ZQT_ntiW-hGb_AEeHX12nhKnIHC1GJr0i43NTCBSp3IMhe0aF7EJpZ77l8OKYjjsSjQYo7tEOetC7FteCeuPaxcj2w3LEsla9hvG8vJ"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF79xsCnyjW3L_ZLtzsxQGQCYHyXTphF_GNvsRqXfDb2EVVdwLvSOGKkhSTln-F2q5XjXKhkcVrlO61MLu_Ln5Z90ng3TaQSA9eysnHeSV46XJ6PrGkOydxfpzDai-0b0="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsiBJ1CgkzKNRNFXfXl-bb1YncHdkMZzOaIZRknJlq0Pw1qyoOQzih-ACmjztg8QAyNADL3150kT52bTfTqnB9ec-d0xL6_c4Y09DZ9shsmR90wEPdtxAQuuD-tZS9RXVSfA=="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSSfn3uQT7ScD5UoD2JWl_XDFgkujtoqy7AXFmd8UcYFXKbQlGz9AVN-bkBdH8uFeccTRbxq18_uvXG1UUNepDanYp3SXSz5q6KzOLhNftKU7qn7VtNlD5P1vrjfSQ89-5xIMrByh6lNUD4H2gkLU-mf6OUukQ0JAL1ZXVANpY3nE7Zok-CHyt-B_bBIvj9GMznzYt"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQv6RFfZ66IR0nkxDNVMovr8QK0IvFWBaLwmmCMtwbYas4ortHagkXeL15sWuJ7kld7iu49F92y-zS5cDS-9KEFOgqHkrvsodpgD4vcRIzh4gagdsUu-Um8QUbK2z2T7pLZhJR-VxkkogH"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmsOapjG4IXUEjQ2gW9QFiwYpg4LOYjIv7U6ow9dRDQ1t90mlphnUYwk_226cFKK9DU6kXYM2FzHmVIddKOE4XgjT6cTB9oQ0X_NfGcndiqp0anXz-GtP6YuFYB0lXBO8="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQv6RFfZ66IR0nkxDNVMovr8QK0IvFWBaLwmmCMtwbYas4ortHagkXeL15sWuJ7kld7iu49F92y-zS5cDS-9KEFOgqHkrvsodpgD4vcRIzh4gagdsUu-Um8QUbK2z2T7pLZhJR-VxkkogH"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqPtkxfacsR80PjhtVtNspSBaI5m555SLnvCymVddwhL81ZDfGsklvtfffdJqSkvuzmL6FIUN67ln8xMmi0W7wnP0IYT4nWKO-cKMx0PhYbC4D02kDiwF9bhlKUAA1jrZ-Pw=="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF79xsCnyjW3L_ZLtzsxQGQCYHyXTphF_GNvsRqXfDb2EVVdwLvSOGKkhSTln-F2q5XjXKhkcVrlO61MLu_Ln5Z90ng3TaQSA9eysnHeSV46XJ6PrGkOydxfpzDai-0b0="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeB-w4FBWpdlNbSlxq3e_wlBWYbwV6fF1DCN-fF-cwSrPKms4NjTXFoq_QDekGRmMbuk3x1hSo4qRRaGqSP8yaYq6uk3_fLyGZe5JHCMGhgPQGUT911QgKTamXwzLX9g_kbR8akAcp6j7L"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGcTUg-X_xKnuc5Qr5ZCfk8PdzCswwNFOqxhnnG2Lk3xmfXGamm4lmabu2wqDW1ixesAn-g3ITvUbz2v5KDcAwZGY49HwUg0mbJazFENj4IAA5Jj2Z0DI9oqU3TPuhbdJNJ6e32RQ-"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_KicTej9jDnCJDcOWXlTFDZhXyTiWodkz7RV5lCmIT9Uk15p0GONo1NoZ14Fo73Le09IWIn_q2AyMFKPYRQEuURtDrlnC4cTCTb9YmgnzuNIEK4EMaVR4ypDNzGnbgSi7"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLo2qjNoFLfKQFFzakurH8bG4ae9lU_5tvuF_7icSVP8V1zt6PkX8CXLWN6WeRrmNtDNWCjc9sXrR7ynJVwdF8qHmIKD1hILNh5mrNy3PMLvDHiIoz6YQ1nm4HFJ56pNETs4k="
+      }
+    ],
+    "confidence": "high",
+    "notes": "The search results also mentioned 'Front Systems API', which appears to be a separate product for retail systems, distinct from the main 'Front' customer operations platform (front.com or frontapp.com). All information gathered pertains to the latter.",
+    "researched_at": "2026-07-09T14:42:31.894Z",
+    "pass": "first"
+  },
+  {
+    "name": "Pylon",
+    "id": 15,
+    "category": "Support and Helpdesk",
+    "one_liner": "Pylon is a B2B customer support and operations platform that unifies various communication channels (Slack, Teams, email, chat) into a single ticketing system, offering AI automation, knowledge management, and account intelligence.",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "paid-plan",
+    "self_serve_detail": "Developers with an active Pylon account and Admin user role can generate API tokens from the API settings page within their Pylon dashboard.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The API provides comprehensive CRUD and workflow operations for managing customer accounts, contacts, support issues, knowledge base articles, users, teams, and various other support-related data and activities.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6F2Yf450ImJdDfI2CiiloMmugrCbnwdVdAVF_zTwRdl0HSIvSlsPahbLYe65fvD7vsZUm_HwWMvYSMpIS-BScMIA1kiIFuLgIuUUHLlK2rSCY2am_Dj3ktEr6TJmbEgpD1sbNv7KoXN418oWkDyGsSN6L90nAhHawFQmHalJMuS7gudByi2E="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhSc363MZ0nHb3cWvBZHuS0XcEEDlupoO7ULVwMSg5oXc3T27bU661Zq7P_38PwCcfhm_g3oTYd00jFqDApNRUxRfKlVtN--lE-STgWIbAYIvY2DLvugAZa9Sn1iCCpUxoFbLvcC3fng=="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw_49_wvXC8K19D-cIw42XqXxvqNOj4NGQylJnHJKDJaF8suL9k7bwV0rPWoBdRGBdt3KuZucth9_aMBiMiwJIIBHFSd9L8pfcpzadh9TCtI7BPro="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiVR-86RA2ZY_x7Uqokd8AKtqFjx5jcP7Dq8giAmXlgJEVKNkBmp6PagKqC5Nq-UYonzgfPAtvxIvCmzjPngRXWIGR3rPJLWCPTtYeX8m7oPsQXI91_s3N0qCYt7dC_aPZsDodVeeOBQ=="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXVNhoanI-spotmed6_cPHhn17757ye23I01GoSHGzUY3iTpIry0Yd-IswexClcfTj649viBkJkDCgUVVPSxiUaIrD-Mn26gXRxjqWiv8VQW_2YF2bm8PeMkcHYWv-_g=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM_8ioERsrNcFUnJyog-bIaiwrvwLD0vUFDXI0ZP_A0b1CCa-R4hEwj-fRpN1DBlA8cmDKuxERB9k_EM34HCycABbq7FpzJo4ABT5kmqSlZjAA9buW-n_5bbpC3NBZ_nAZy8cIfx4XU_Q1IKMnPL5pQiY186YwGoNjIqfW"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRXK1RTUtzCmmbVelQnDW9fGzNRtdv12-IT24OUMKqbndyYktNgy6H6mAYSdwWy4U-chn6CAA4wEWRGCOvHkljhcrAHznbtVXxl_6pCux_oC99r_rGIdC-aCPGMruaGS3T_ESdh2RpFrmDSrodW8J"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyo8G95CW4eMmsqtZFB62uABZN-2aoV1L-oL6paNilMvOazHQjGYOmIwp9KcKQWgbNK9qw6nE8zDj8YS5MIRrXytcz1nu9WQC1FAgnD8-x6wnJdPdjEcv38bOE_Y0="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi2q9T8z7YCpk8MyzPJCbEiLEYnZhXzp1TLdFh8Z2N3E-WWGgNeMLaBQHbNZsCH4Lu9DUfmi6tNaKe4sQrOeyvrt0PeMBLdAY2GY90XVpEDk-lSUXtW4yB9MPub4MAWoe5P63hESEIX1Rl5GH6"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM_8ioERsrNcFUnJyog-bIaiwrvwLD0vUFDXI0ZP_A0b1CCa-R4hEwj-fRpN1DBlA8cmDKuxERB9k_EM34HCycABbq7FpzJo4ABT5kmqSlZjAA9buW-n_5bbpC3NBZ_nAZy8cIfx4XU_Q1IKMnPL5pQiY186YwGoNjIqfW"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRXK1RTUtzCmmbVelQnDW9fGzNRtdv12-IT24OUMKqbndyYktNgy6H6mAYSdwWy4U-chn6CAA4wEWRGCOvHkljhcrAHznbtVXxl_6pCux_oC99r_rGIdC-aCPGMruaGS3T_ESdh2RpFrmDSrodW8J"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQtfP-arOV8ivXXRnSr9L08rq1UNEVdlezk2rbeWzppdm2Mu5PygnRuhGaWANXGg54-w0QN9HnU-9gZsjLF4O9cKWdGO7TIvrIqPzTsmCF4HjerVdws5rgsltg"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyo8G95CW4eMmsqtZFB62uABZN-2aoV1L-oL6paNilMvOazHQjGYOmIwp9KcKQWgbNK9qw6nE8zDj8YS5MIRrXytcz1nu9WQC1FAgnD8-x6wnJdPdjEcv38bOE_Y0="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi2q9T8z7YCpk8MyzPJCbEiLEYnZhXzp1TLdFh8Z2N3E-WWGgNeMLaBQHbNZsCH4Lu9DUfmi6tNaKe4sQrOeyvrt0PeMBLdAY2GY90XVpEDk-lSUXtW4yB9MPub4MAWoe5P63hESEIX1Rl5GH6"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM_8ioERsrNcFUnJyog-bIaiwrvwLD0vUFDXI0ZP_A0b1CCa-R4hEwj-fRpN1DBlA8cmDKuxERB9k_EM34HCycABbq7FpzJo4ABT5kmqSlZjAA9buW-n_5bbpC3NBZ_nAZy8cIfx4XU_Q1IKMnPL5pQiY186YwGoNjIqfW"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRXK1RTUtzCmmbVelQnDW9fGzNRtdv12-IT24OUMKqbndyYktNgy6H6mAYSdwWy4U-chn6CAA4wEWRGCOvHkljhcrAHznbtVXxl_6pCux_oC99r_rGIdC-aCPGMruaGS3T_ESdh2RpFrmDSrodW8J"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyo8G95CW4eMmsqtZFB62uABZN-2aoV1L-oL6paNilMvOazHQjGYOmIwp9KcKQWgbNK9qw6nE8zDj8YS5MIRrXytcz1nu9WQC1FAgnD8-x6wnJdPdjEcv38bOE_Y0="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQtfP-arOV8ivXXRnSr9L08rq1UNEVdlezk2rbeWzppdm2Mu5PygnRuhGaWANXGg54-w0QN9HnU-9gZsjLF4O9cKWdGO7TIvrIqPzTsmCF4HjerVdws5rgsltg"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCZ4CtU6BxdXFzb_qSxIwiPdcvl_zqV5lEcLyCKk8NK5jKSZJ61_k-KXtI3PgsAn_ACdS2qr27H57FsqvLv8xkzBGygL_9XbgJqlveXMeZGBazkf8nSdP3IJNHulm6lw8="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdL-JvQA-CmJ_Tn8fAWiaQ-VoksBXkhqR41CZsMIPe2InqESFBPLjsTJEDGwEsfdrnRJsWEdQmqPMnUEKhURB88ZQUGkRtMY_T0i0qzY1WeRWLcH0OOlebDCdXJpcdSvW7fg=="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi2q9T8z7YCpk8MyzPJCbEiLEYnZhXzp1TLdFh8Z2N3E-WWGgNeMLaBQHbNZsCH4Lu9DUfmi6tNaKe4sQrOeyvrt0PeMBLdAY2GY90XVpEDk-lSUXtW4yB9MPub4MAWoe5P63hESEIX1Rl5GH6"
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6F2Yf450ImJdDfI2CiiloMmugrCbnwdVdAVF_zTwRdl0HSIvSlsPahbLYe65fvD7vsZUm_HwWMvYSMpIS-BScMIA1kiIFuLgIuUUHLlK2rSCY2am_Dj3ktEr6TJmbEgpD1sbNv7KoXN418oWkDyGsSN6L90nAhHawFQmHalJMuS7gudByi2E="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdL-JvQA-CmJ_Tn8fAWiaQ-VoksBXkhqR41CZsMIPe2InqESFBPLjsTJEDGwEsfdrnRJsWEdQmqPMnUEKhURB88ZQUGkRtMY_T0i0qzY1WeRWLcH0OOlebDCdXJpcdSvW7fg=="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdSuLmERmb2st0wosBJ_jUI-TMPqCtK6257jrSglXG0aON7DcKnzAetfms0Ziw8UkbXeCO4NtKFjkXI6gheyTTycABDFqxiXvQUw7O7Wg3w5fgsmz2lSAJGhiJ3Py8jwXzBBzSSxrfyjg0PgnxFd5LdaduOGgTOUwIGDE="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi2q9T8z7YCpk8MyzPJCbEiLEYnZhXzp1TLdFh8Z2N3E-WWGgNeMLaBQHbNZsCH4Lu9DUfmi6tNaKe4sQrOeyvrt0PeMBLdAY2GY90XVpEDk-lSUXtW4yB9MPub4MAWoe5P63hESEIX1Rl5GH6"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6F2Yf450ImJdDfI2CiiloMmugrCbnwdVdAVF_zTwRdl0HSIvSlsPahbLYe65fvD7vsZUm_HwWMvYSMpIS-BScMIA1kiIFuLgIuUUHLlK2rSCY2am_Dj3ktEr6TJmbEgpD1sbNv7KoXN418oWkDyGsSN6L90nAhHawFQmHalJMuS7gudByi2E="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdL-JvQA-CmJ_Tn8fAWiaQ-VoksBXkhqR41CZsMIPe2InqESFBPLjsTJEDGwEsfdrnRJsWEdQmqPMnUEKhURB88ZQUGkRtMY_T0i0qzY1WeRWLcH0OOlebDCdXJpcdSvW7fg=="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdSuLmERmb2st0wosBJ_jUI-TMPqCtK6257jrSglXG0aON7DcKnzAetfms0Ziw8UkbXeCO4NtKFjkXI6gheyTTycABDFqxiXvQUw7O7Wg3w5fgsmz2lSAJGhiJ3Py8jwXzBBzSSxrfyjg0PgnxFd5LdaduOGgTOUwIGDE="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6F2Yf450ImJdDfI2CiiloMmugrCbnwdVdAVF_zTwRdl0HSIvSlsPahbLYe65fvD7vsZUm_HwWMvYSMpIS-BScMIA1kiIFuLgIuUUHLlK2rSCY2am_Dj3ktEr6TJmbEgpD1sbNv7KoXN418oWkDyGsSN6L90nAhHawFQmHalJMuS7gudByi2E="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGD_rkRmoDdMSZF9laEW5tOXeW0GAvgQc_acdTEhXPvgYDgTNilH6mRUyCUxeg4mOT7GMVs8Sagx-MqVliIIR2EKn33I2XSVMga82yuWBLj7t-LRNIoFwFdFXF_bICIZHopEHi4e76V"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCZ4CtU6BxdXFzb_qSxIwiPdcvl_zqV5lEcLyCKk8NK5jKSZJ61_k-KXtI3PgsAn_ACdS2qr27H57FsqvLv8xkzBGygL_9XbgJqlveXMeZGBazkf8nSdP3IJNHulm6lw8="
+      },
+      {
+        "claim": "buildable_today",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6F2Yf450ImJdDfI2CiiloMmugrCbnwdVdAVF_zTwRdl0HSIvSlsPahbLYe65fvD7vsZUm_HwWMvYSMpIS-BScMIA1kiIFuLgIuUUHLlK2rSCY2am_Dj3ktEr6TJmbEgpD1sbNv7KoXN418oWkDyGsSN6L90nAhHawFQmHalJMuS7gudByi2E="
+      },
+      {
+        "claim": "buildable_today",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGD_rkRmoDdMSZF9laEW5tOXeW0GAvgQc_acdTEhXPvgYDgTNilH6mRUyCUxeg4mOT7GMVs8Sagx-MqVliIIR2EKn33I2XSVMga82yuWBLj7t-LRNIoFwFdFXF_bICIZHopEHi4e76V"
+      },
+      {
+        "claim": "buildable_today",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCZ4CtU6BxdXFzb_qSxIwiPdcvl_zqV5lEcLyCKk8NK5jKSZJ61_k-KXtI3PgsAn_ACdS2qr27H57FsqvLv8xkzBGygL_9XbgJqlveXMeZGBazkf8nSdP3IJNHulm6lw8="
+      }
+    ],
+    "confidence": "high",
+    "notes": "The search results also showed a 'Pylon' framework (pylonsync.com) which is a full-stack framework with its own authentication methods (OAuth, API keys, JWT). However, based on the prompt's hint (usepylon.com) and the category (Support and Helpdesk), the research focused solely on the Pylon B2B support platform's API.",
+    "researched_at": "2026-07-09T14:43:37.727Z",
+    "pass": "first"
+  },
+  {
+    "name": "LiveAgent",
+    "id": 16,
+    "category": "Support and Helpdesk",
+    "one_liner": "LiveAgent is an integrated customer support software offering ticketing, live chat, social helpdesk, and voice helpdesk functionalities.",
+    "auth_methods": [
+      "API key",
+      "Basic"
+    ],
+    "self_serve": "self-serve",
+    "self_serve_detail": "Developers can obtain API keys by signing up for a free 30-day trial account and navigating to Configuration > System > API within their LiveAgent admin panel.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The API covers core helpdesk functionalities, allowing management of companies, conversations (tickets/chats), customers, agents, departments, and knowledge base entries, with capabilities for data retrieval, creation, and deletion.",
+    "existing_mcp": "yes-community",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWecH1L89ltXuhOoyR3TtHUyvBUoUtCehkyYjAjUM26Gm9WQs33MMlDJAgo46_T6RZPdF4IJTyD0EO9OLU5IdWc53Hr0YZbR-JUNWEtAynxhOJvSQQFQzEGK8NmKQl4NDcD01-2DZEvcMmtWVj"
+      },
+      {
+        "claim": "API key",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3opdFHAc1PW0ctnMNKk8T_5Avw2BqV2BjMKYBK03gM4udNfjosJcS7nj9gdJOVMKQzdtNY2kThD87HbZA7rXSiojQEEYuCVy1Y5yHaQnsuNGjSMOHeJXreIHZX5nj21t4V2jc2h9G"
+      },
+      {
+        "claim": "Basic",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxxFWlOuUXDgywo1R9GUw_5XHKRfhZnGWFkarRcDc88CJ3WlxAUl2eSnMxpReusSoeSJsfEsIAvy39U32CTzG_1fArw9TPyhwRVcpeLDBf-oaYaaiCV7P3ggutnywE-lr6b5TeolxpU8IRZNDS"
+      },
+      {
+        "claim": "self-serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZW19d9LR54VV74M6IE7AK3jPMGUoi9jOTJK8TDi_2q3DKJS_kSCeHeouSI6tjzFRfJ3fzEscOsenLvwLZUIJZcEpY6aD2esFamRSxn4mHJtQJR-CJZK1AvC33Jqw"
+      },
+      {
+        "claim": "self-serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgJP5x68MaNCmXWx4JvxscEsCL6uNq9PWKd4GzngElhz7dw_JRpzeeNSIM__nQ9wtqiPYjw7p74JuO6CWorJllYvOimcnZhmzLr56OUsyoosrF8-8pzfTHL9mkMhfTlKmb88wKoLc"
+      },
+      {
+        "claim": "self-serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgJP5x68MaNCmXWx4JvxscEsCL6uNq9PWKd4GzngElhz7dw_JRpzeeNSIM__nQ9wtqiPYjw7p74JuO6CWorJllYvOimcnZhmzLr56OUsyoosrF8-8pzfTHL9mkMhfTlKmb88wKoLc"
+      },
+      {
+        "claim": "self-serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElcg1y63IBeihyW4cTBwHunvSJySnmuvOCzRW9Hy8FxAb_GptVoTPuDu3tJgR5eMBAkIVSs8IYtE_KTr6qefNtWxQg2h9i-O1-TqkwUfKJqL28Ih7h19hQIG4"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWecH1L89ltXuhOoyR3TtHUyvBUoUtCehkyYjAjUM26Gm9WQs33MMlDJAgo46_T6RZPdF4IJTyD0EO9OLU5IdWc53Hr0YZbR-JUNWEtAynxhOJvSQQFQzEGK8NmKQl4NDcD01-2DZEvcMmtWVj"
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiKtlb8QGHD2Sig8jvGdRgBy7O0nChV12YVzX--7BL_qENqiLlaMYzqVh6FIKVVRA9aSnwdJMWTJbvru8ksLFVlQwV9Q6axxwFAOY37UE_pSNq1n-EfUIDZR_2xE8StkaeUQ=="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiKtlb8QGHD2Sig8jvGdRgBy7O0nChV12YVzX--7BL_qENqiLlaMYzqVh6FIKVVRA9aSnwdJMWTJbvru8ksLFVlQwV9Q6axxwFAOY37UE_pSNq1n-EfUIDZR_2xE8StkaeUQ=="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxMMDJfsgPp4EDaVumdbevUAHYcJ5Zf5xkx58xFKyM7CwqkeoJTSIYLhv7pInX-qRUmPM4lK-O_e9b-aOQyUjZeTLLxJV7OgBoqkeZRJ3AgUQpTMAj0h5nu6QWw245JARgWvnfBSxuhXJ6-pIo8CnkiGa45n1g"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgJP5x68MaNCmXWx4JvxscEsCL6uNq9PWKd4GzngElhz7dw_JRpzeeNSIM__nQ9wtqiPYjw7p74JuO6CWorJllYvOimcnZhmzLr56OUsyoosrF8-8pzfTHL9mkMhfTlKmb88wKoLc"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiKtlb8QGHD2Sig8jvGdRgBy7O0nChV12YVzX--7BL_qENqiLlaMYzqVh6FIKVVRA9aSnwdJMWTJbvru8ksLFVlQwV9Q6axxwFAOY37UE_pSNq1n-EfUIDZR_2xE8StkaeUQ=="
+      }
+    ],
+    "confidence": "high",
+    "notes": "The API documentation (v3) is primarily accessible from within a LiveAgent account, though a support article provides a direct link structure. The general 'Live Agent API' guide mentions OAuth 2.0 and JWT, but LiveAgent's specific documentation emphasizes API keys and username/password for its REST API.",
+    "researched_at": "2026-07-09T14:42:46.367Z",
+    "pass": "first"
+  },
+  {
+    "name": "Plain",
+    "id": 17,
+    "category": "Support and Helpdesk",
+    "one_liner": "Plain is an API-first customer infrastructure platform for B2B SaaS, designed to consolidate customer interactions and data to streamline support operations and enable custom workflows and AI agents.",
+    "auth_methods": [
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "self_serve_detail": "A developer can generate an API key from \"Settings → API Keys\" in their Plain workspace to get credentials.",
+    "api_type": "GraphQL",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The API provides full feature parity with the UI, enabling programmatic access to manage customers, companies, threads, events, labels, messaging, tasks, notes, webhooks, and more, allowing for custom workflows and integrations.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQET3A_eQyGozA-nocww39ysIOtdFv5cSso0QnEgqsCMaE1CH8_SQgK9kUfKUbRa_IK4o3j4hSJKzyoQ4wORKFtNYZO0NICE9aONYwuLsGg_kLQ="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGd28YL9kl4KKlB0C44IA42R-ChPwIfY3JjraJXITv0NRmLvTj6hjGYaNU5u29G_Kzxw9V_tJ2PStNVXThUYj5lFA72a8zdO2-PyYwAA7FXI5iR8aIJkqKKa9HFSJMMo_EODEnmkLR435saFTKiupmCvhKeUa-FZETx3qcVHD7JpY3AyAmabQbCFWxSMr01n2Q4g61cVxxmt4726GFhLFdex7cJH4GtXXP4XCX3zLxHzLSmH3Af2qRZop4IgWw__Nx3CmPNAPYucr5fxp5kEw=="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIxcQxawmvpRvd3u-K7ItK8QmTbPj-8Bpdl-1sEex8IGFh0HgWXmOfF7XDzgN4ySZ34P2BFxjmQFL6UQKIZ9bc9HKVZYO7ygMwnnt7h9gtpPT-aAQWWB-Il8McOyxQLPYru9GxL7QtI8lZSfK2Uz08xA=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGF02XKZX6vTyNSE_cJ33xDBI9V3NpeaQeIGPK1hg4yFM9OYfg4vxZPpof-4SXFiiANGAD5zE5ig3v-lafhgsP8DrfCL6GEWVlJ295FqdJKECCaM5y-sXjLw51FaoJ0ljPqIffUcA4VQ=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHN0RvzMwVWGrXcWvjSFTvuJZOiJK6wOSZe7-dbdfiYSIJ2gpDIVvT-8wc4lsLY9zHnW8tvtDSRU9iUFdtSTyZcm2BHD61XEfGHjAEG6EIn2ghFCIhXhjt2-3B5iNn9tfC2Ni-V40lUSLMM"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGF02XKZX6vTyNSE_cJ33xDBI9V3NpeaQeIGPK1hg4yFM9OYfg4vxZPpof-4SXFiiANGAD5zE5ig3v-lafhgsP8DrfCL6GEWVlJ295FqdJKECCaM5y-sXjLw51FaoJ0ljPqIffUcA4VQ=="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGF02XKZX6vTyNSE_cJ33xDBI9V3NpeaQeIGPK1hg4yFM9OYfg4vxZPpof-4SXFiiANGAD5zE5ig3v-lafhgsP8DrfCL6GEWVlJ295FqdJKECCaM5y-sXjLw51FaoJ0ljPqIffUcA4VQ=="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGF02XKZX6vTyNSE_cJ33xDBI9V3NpeaQeIGPK1hg4yFM9OYfg4vxZPpof-4SXFiiANGAD5zE5ig3v-lafhgsP8DrfCL6GEWVlJ295FqdJKECCaM5y-sXjLw51FaoJ0ljPqIffUcA4VQ=="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHN0RvzMwVWGrXcWvjSFTvuJZOiJK6wOSZe7-dbdfiYSIJ2gpDIVvT-8wc4lsLY9zHnW8tvtDSRU9iUFdtSTyZcm2BHD61XEfGHjAEG6EIn2ghFCIhXhjt2-3B5iNn9tfC2Ni-V40lUSLMM"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgV0OhuCSSk29zG6MRTyjFRcs10TimdpDm-qlG2Y4ccsXRdLc-hQXib5DR7Eyppe1ygWB-ZLpkmFcgtnX3OUqcb7zeKj-VOPnaDJR3Ujr2v11CQ0QLaRo1MFTRjnW91xhxPMkDTjPDDEE2vFwKaYr_0Q=="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHN0RvzMwVWGrXcWvjSFTvuJZOiJK6wOSZe7-dbdfiYSIJ2gpDIVvT-8wc4lsLY9zHnW8tvtDSRU9iUFdtSTyZcm2BHD61XEfGHjAEG6EIn2ghFCIhXhjt2-3B5iNn9tfC2Ni-V40lUSLMM"
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgV0OhuCSSk29zG6MRTyjFRcs10TimdpDm-qlG2Y4ccsXRdLc-hQXib5DR7Eyppe1ygWB-ZLpkmFcgtnX3OUqcb7zeKj-VOPnaDJR3Ujr2v11CQ0QLaRo1MFTRjnW91xhxPMkDTjPDDEE2vFwKaYr_0Q=="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIxcQxawmvpRvd3u-K7ItK8QmTbPj-8Bpdl-1sEex8IGFh0HgWXmOfF7XDzgN4ySZ34P2BFxjmQFL6UQKIZ9bc9HKVZYO7ygMwnnt7h9gtpPT-aAQWWB-Il8McOyxQLPYru9GxL7QtI8lZSfK2Uz08xA=="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGF02XKZX6vTyNSE_cJ33xDBI9V3NpeaQeIGPK1hg4yFM9OYfg4vxZPpof-4SXFiiANGAD5zE5ig3v-lafhgsP8DrfCL6GEWVlJ295FqdJKECCaM5y-sXjLw51FaoJ0ljPqIffUcA4VQ=="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHN0RvzMwVWGrXcWvjSFTvuJZOiJK6wOSZe7-dbdfiYSIJ2gpDIVvT-8wc4lsLY9zHnW8tvtDSRU9iUFdtSTyZcm2BHD61XEfGHjAEG6EIn2ghFCIhXhjt2-3B5iNn9tfC2Ni-V40lUSLMM"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgV0OhuCSSk29zG6MRTyjFRcs10TimdpDm-qlG2Y4ccsXRdLc-hQXib5DR7Eyppe1ygWB-ZLpkmFcgtnX3OUqcb7zeKj-VOPnaDJR3Ujr2v11CQ0QLaRo1MFTRjnW91xhxPMkDTjPDDEE2vFwKaYr_0Q=="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIxcQxawmvpRvd3u-K7ItK8QmTbPj-8Bpdl-1sEex8IGFh0HgWXmOfF7XDzgN4ySZ34P2BFxjmQFL6UQKIZ9bc9HKVZYO7ygMwnnt7h9gtpPT-aAQWWB-Il8McOyxQLPYru9GxL7QtI8lZSfK2Uz08xA=="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGF02XKZX6vTyNSE_cJ33xDBI9V3NpeaQeIGPK1hg4yFM9OYfg4vxZPpof-4SXFiiANGAD5zE5ig3v-lafhgsP8DrfCL6GEWVlJ295FqdJKECCaM5y-sXjLw51FaoJ0ljPqIffUcA4VQ=="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHN0RvzMwVWGrXcWvjSFTvuJZOiJK6wOSZe7-dbdfiYSIJ2gpDIVvT-8wc4lsLY9zHnW8tvtDSRU9iUFdtSTyZcm2BHD61XEfGHjAEG6EIn2ghFCIhXhjt2-3B5iNn9tfC2Ni-V40lUSLMM"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgV0OhuCSSk29zG6MRTyjFRcs10TimdpDm-qlG2Y4ccsXRdLc-hQXib5DR7Eyppe1ygWB-ZLpkmFcgtnX3OUqcb7zeKj-VOPnaDJR3Ujr2v11CQ0QLaRo1MFTRjnW91xhxPMkDTjPDDEE2vFwKaYr_0Q=="
+      },
+      {
+        "claim": "notes",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQET3A_eQyGozA-nocww39ysIOtdFv5cSso0QnEgqsCMaE1CH8_SQgK9kUfKUbRa_IK4o3j4hSJKzyoQ4wORKFtNYZO0NICE9aONYwuLsGg_kLQ="
+      },
+      {
+        "claim": "notes",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgV0OhuCSSk29zG6MRTyjFRcs10TimdpDm-qlG2Y4ccsXRdLc-hQXib5DR7Eyppe1ygWB-ZLpkmFcgtnX3OUqcb7zeKj-VOPnaDJR3Ujr2v11CQ0QLaRo1MFTRjnW91xhxPMkDTjPDDEE2vFwKaYr_0Q=="
+      },
+      {
+        "claim": "notes",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIxcQxawmvpRvd3u-K7ItK8QmTbPj-8Bpdl-1sEex8IGFh0HgWXmOfF7XDzgN4ySZ34P2BFxjmQFL6UQKIZ9bc9HKVZYO7ygMwnnt7h9gtpPT-aAQWWB-Il8McOyxQLPYru9GxL7QtI8lZSfK2Uz08xA=="
+      }
+    ],
+    "confidence": "high",
+    "notes": "Plain strongly emphasizes its \"API-first\" approach, stating that everything in the product can be done programmatically. They also offer \"Machine Users\" for API identities with fine-grained permission scopes.",
+    "researched_at": "2026-07-09T14:43:29.740Z",
+    "pass": "first"
+  },
+  {
+    "name": "Help Scout",
+    "id": 18,
+    "category": "Support and Helpdesk",
+    "one_liner": "Help Scout is a customer service platform that provides an email-based help desk, a knowledge base (Docs), and a live chat widget (Beacon) to help businesses manage customer inquiries and provide support.",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "self_serve_detail": "A developer can get credentials by logging into their Help Scout account, navigating to 'Your Profile' -> 'My Apps' to create an OAuth2 application (getting an App ID and App Secret), or to 'Authentication' -> 'API Keys' to generate a Docs API key; access is tied to an active, invited user in the Help Scout account.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The API allows programmatic interaction with conversations, customers, mailboxes, knowledge base articles, and provides webhooks for events, along with a Beacon API for customizing the support widget.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes-with-caveats",
+    "main_blocker": "The API does not support user creation via REST (new users must be provisioned through the UI or SCIM on a Pro plan), and the OAuth2 client credentials flow lacks a refresh token, requiring re-authentication every 48 hours.",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzVXnaopb_Syoyilu9Qm_zDvZzRi1MY9jYVBwuYud8nyxwiCdAhgbKqfSSTNOrYYBGdX-nuA-zVE2CcLfOLNPnb8wDfIUki9eJTnt-Ab3o9Plu9w9sK6iIXd5Cf6ikBYRdb0A="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHybQn64nqYO4o4IPQ0hfGda3xDIBbN6ZZFXPIlzJpizS025qek5jYxjGPvkdu-dsPlQn6aG1lYQ51zxG_Yc1xN_O4famQ9pXJYSBgQRdO_Kc9bcnwHUwCPyh0ZKPl3AcKnhg45_kabJveXHLxicFPgDhTCLE0DoMHqcQUnrQqmP0S7bdurQU="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAMC-T2eS6tzIziTpPEjL58J73JgW1F0LyfwhgLfFWzxGwHqmZKtdk_kVN6ozCu4uR3OFvjp7vA_NHEphLRhmQWQ7s4K_pCvKjAyOpK8y89di1HXsR3uBGTvkQHcoZb0z_vy-gGXPJ0g=="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHozaB4kHlR35336Ue3rBa7JUtS-FjnQHKr6vR9eGF4BdKF8dKYM40XDGIncH4PtNULUbK3G12D047Gr0qPh_fwhnsUEAh2N9vW2JI9rmsoxw3KSNIwLv1OPmdgmJ4cWiszAwc4dEk="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCxHZuEav2suyFLW9NJah9be1gI_O8eqJZVQYQMTlo7UoOllXaUXdgvRJ5uka7z5BwbK1d1FMaJIa74vYbfb9PEFShDIdjLrV3FPLhzoWtoNqTUq6HH5Jw_RoCQ6V4tumJ4L0_HKiqxNvAUUeMmaUML80jyA=="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUkw1fHnN6MVIF7vJLiSPEAqzKYZYauzE2mSncljcVwIprZXvgyvLoUMOba5uuMaiWDZjWeNWgg2eC59RzKnffvtOkVmL_lwgQi20g8zDZkcme6QwdS85_Fiy4ZwvTObIpgli4"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFPvmTHh0NCz6Srvoa-ZBjVUGr9jkgiqcy8fBkK4Joj9-iYQPAXqIPOsoeRzFES541V1XnAFqwO4k01XzoxBiQXU2T-01KUfaiCGke6CsqyLVypfaOBSwnkIA1PI3LWLPskFMx8gWIqW4aHVeiuM_nRX8ZUUIW6YfIa8v5MI="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCxHZuEav2suyFLW9NJah9be1gI_O8eqJZVQYQMTlo7UoOllXaUXdgvRJ5uka7z5BwbK1d1FMaJIa74vYbfb9PEFShDIdjLrV3FPLhzoWtoNqTUq6HH5Jw_RoCQ6V4tumJ4L0_HKiqxNvAUUeMmaUML80jyA=="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUkw1fHnN6MVIF7vJLiSPEAqzKYZYauzE2mSncljcVwIprZXvgyvLoUMOba5uuMaiWDZjWeNWgg2eC59RzKnffvtOkVmL_lwgQi20g8zDZkcme6QwdS85_Fiy4ZwvTObIpgli4"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFPvmTHh0NCz6Srvoa-ZBjVUGr9jkgiqcy8fBkK4Joj9-iYQPAXqIPOsoeRzFES541V1XnAFqwO4k01XzoxBiQXU2T-01KUfaiCGke6CsqyLVypfaOBSwnkIA1PI3LWLPskFMx8gWIqW4aHVeiuM_nRX8ZUUIW6YfIa8v5MI="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2xsGP5Q4OK5Hba_prUpZz-z61duKVl9daZCyU3YYxnDfk0GvBa79TIzG3vANXeHhjuBP4fC500WsTPEY02sVw_D-WyhP6FnFKSashP6M9YiW_NvVqj7KQbJL2Ply9P0b4H8dMWRyw0q359NXRBXC9g1QiMSghu36UM6G1WE1-jhBXKNJSkOzfoH6x3A=="
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrQT32DR4tW4g5S7WoSEx4CjdoWtE78-s4lQFtvN-DiUyO93r4671gYxJ1YPVDB-Hro0m6CM42Jlb1GYNsnr5nUqo5g4_5JoUrQiTHV1IM1uVlJPKZhAVqrRLLUFnIZPDMnvU87Cs_ru9MS-JLiB2wOPbsMu9DU3LCynqaYLzIx1k="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCxHZuEav2suyFLW9NJah9be1gI_O8eqJZVQYQMTlo7UoOllXaUXdgvRJ5uka7z5BwbK1d1FMaJIa74vYbfb9PEFShDIdjLrV3FPLhzoWtoNqTUq6HH5Jw_RoCQ6V4tumJ4L0_HKiqxNvAUUeMmaUML80jyA=="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUkw1fHnN6MVIF7vJLiSPEAqzKYZYauzE2mSncljcVwIprZXvgyvLoUMOba5uuMaiWDZjWeNWgg2eC59RzKnffvtOkVmL_lwgQi20g8zDZkcme6QwdS85_Fiy4ZwvTObIpgli4"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFPvmTHh0NCz6Srvoa-ZBjVUGr9jkgiqcy8fBkK4Joj9-iYQPAXqIPOsoeRzFES541V1XnAFqwO4k01XzoxBiQXU2T-01KUfaiCGke6CsqyLVypfaOBSwnkIA1PI3LWLPskFMx8gWIqW4aHVeiuM_nRX8ZUUIW6YfIa8v5MI="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2xsGP5Q4OK5Hba_prUpZz-z61duKVl9daZCyU3YYxnDfk0GvBa79TIzG3vANXeHhjuBP4fC500WsTPEY02sVw_D-WyhP6FnFKSashP6M9YiW_NvVqj7KQbJL2Ply9P0b4H8dMWRyw0q359NXRBXC9g1QiMSghu36UM6G1WE1-jhBXKNJSkOzfoH6x3A=="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrQT32DR4tW4g5S7WoSEx4CjdoWtE78-s4lQFtvN-DiUyO93r4671gYxJ1YPVDB-Hro0m6CM42Jlb1GYNsnr5nUqo5g4_5JoUrQiTHV1IM1uVlJPKZhAVqrRLLUFnIZPDMnvU87Cs_ru9MS-JLiB2wOPbsMu9DU3LCynqaYLzIx1k="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCxHZuEav2suyFLW9NJah9be1gI_O8eqJZVQYQMTlo7UoOllXaUXdgvRJ5uka7z5BwbK1d1FMaJIa74vYbfb9PEFShDIdjLrV3FPLhzoWtoNqTUq6HH5Jw_RoCQ6V4tumJ4L0_HKiqxNvAUUeMmaUML80jyA=="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUkw1fHnN6MVIF7vJLiSPEAqzKYZYauzE2mSncljcVwIprZXvgyvLoUMOba5uuMaiWDZjWeNWgg2eC59RzKnffvtOkVmL_lwgQi20g8zDZkcme6QwdS85_Fiy4ZwvTObIpgli4"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPKch2Z3HY_DBJQ7HIqaseSsIINN1rBuAcZYHwkjofvp2sCNHj6RIoPxNFvbD9QL1TkLlWsOiCLUoK8urV_K-Qa4UNFwgzVjUTvnvqrOnDhfrR0cmSMofF-mAjzFJyz2HWvsGdOyb0="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA2eAIO0UTYOmrO9giSYatxjlWUxMTbgj2reOHHNawgsu3FxHmHPblYjCu63LGHHzQ1GLzHSBNJAqdw2Amy-eRhb-8yynXFnc7cQ9pAOe5NQBus7Juf0t0MTBZtrlOMLTNbriZ0fNZAwrmkAXy1A="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHs02-Wfx5LnInWTNWw9k5D_tP1iID0Rr5mw4SFwPgUPBiOb3AFE4tlQdXqgi2R4Nk93wIBWKNVekJrqXoXFT_U4BiVe_lNhOb_m2yH-pyN5jIHc9MqL6vJIFW8tn1NB3jW9Bs1JczN2hfvhs58ZmEN"
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQluFlW1eh9-WiCGHIQhbzAoiorp9KD7wlcqns1__jkbIOpZV14T3XVJQ-tWT7eQRDk9QLNR0IZQXSPNEXU4cHDU-CX0lQ3pQd4obSTjOnYpisFYGmGHmxbugL0FMDxg93aQ=="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqqcDm8fNpYajeUKUToBUb2c1op5iz3p4IQ1unlcQAPtYzHT6Ad1TBBbiMakIYbDlA4sUgAyTtu-PYiVN0GCsnmTghwX98LIamSydMPhZTtQ0UeF6LJOR7nwGO"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQluFlW1eh9-WiCGHIQhbzAoiorp9KD7wlcqns1__jkbIOpZV14T3XVJQ-tWT7eQRDk9QLNR0IZQXSPNEXU4cHDU-CX0lQ3pQd4obSTjOnYpisFYGmGHmxbugL0FMDxg93aQ=="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqqcDm8fNpYajeUKUToBUb2c1op5iz3p4IQ1unlcQAPtYzHT6Ad1TBBbiMakIYbDlA4sUgAyTtu-PYiVN0GCsnmTghwX98LIamSydMPhZTtQ0UeF6LJOR7nwGO"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsTZEN8PmIc91JI5XA2K4DO0Zgmzg3nlpC07yWg8UxRS8A9V0nVwiJE6-KxuPKd0Xhv20xFRGSkqLslnNSD4nPG_9SeHJdnTP1t8lmNcxOceyS14t_pDxB7yT_CpFMl5I="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeBxLl6SHa19RXGNPG3rO5ZCoLkeywqVwk4hSvN_Id_Y43om4iZAphn-lvb2ZaUErJ_Z5Ez6OBVaZZRm_Nx_EVH2KMFdL4syDPrIgT-VGRvat_O8-3EtBL8elWPzQZW2xJ4p3RL1di"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZV_X6TLTzAHL5bF_afg1racGRaTBU-YRj3HkBsTkUwtEnBNuH0EBqxJczmt1cjSwHoKDepdl0btsz4qwLcDqb71bdxDyCoUvV00_aaznuSSP5UpQhSAlOU9eHoPKz8xMjh4hntquggkC9dw=="
+      },
+      {
+        "claim": "buildable_today",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqqcDm8fNpYajeUKUToBUb2c1op5iz3p4IQ1unlcQAPtYzHT6Ad1TBBbiMakIYbDlA4sUgAyTtu-PYiVN0GCsnmTghwX98LIamSydMPhZTtQ0UeF6LJOR7nwGO"
+      },
+      {
+        "claim": "main_blocker",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCxHZuEav2suyFLW9NJah9be1gI_O8eqJZVQYQMTlo7UoOllXaUXdgvRJ5uka7z5BwbK1d1FMaJIa74vYbfb9PEFShDIdjLrV3FPLhzoWtoNqTUq6HH5Jw_RoCQ6V4tumJ4L0_HKiqxNvAUUeMmaUML80jyA=="
+      },
+      {
+        "claim": "main_blocker",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFPvmTHh0NCz6Srvoa-ZBjVUGr9jkgiqcy8fBkK4Joj9-iYQPAXqIPOsoeRzFES541V1XnAFqwO4k01XzoxBiQXU2T-01KUfaiCGke6CsqyLVypfaOBSwnkIA1PI3LWLPskFMx8gWIqW4aHVeiuM_nRX8ZUUIW6YfIa8v5MI="
+      }
+    ],
+    "confidence": "high",
+    "notes": "The Docs API uses API keys with Basic Authentication, while the Inbox API uses OAuth2. The OAuth2 client credentials flow does not have a refresh token, requiring re-authentication every 48 hours. User creation is not available via the public REST API; it must be done through the UI or SCIM (Pro plan only).",
+    "researched_at": "2026-07-09T14:43:36.877Z",
+    "pass": "first"
+  },
+  {
+    "name": "Gorgias",
+    "id": 19,
+    "category": "Support and Helpdesk",
+    "one_liner": "Gorgias is a customer support and helpdesk platform purpose-built for ecommerce brands to unify customer conversations and automate support tasks.",
+    "auth_methods": [
+      "API key",
+      "OAuth2"
+    ],
+    "self_serve": "trial-gated",
+    "self_serve_detail": "Developers can obtain API credentials (Base API URL, email, and API key) from their Gorgias account settings under \"REST API\" after signing up for a Gorgias plan, which includes a 7-day free trial.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The Gorgias API V2 provides full CRUD access to manage tickets, messages, customers, users, macros, rules, integrations, and widgets, allowing for comprehensive customization and data synchronization.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR3-_0zUqD2V6DqenEzyL81vC5Lc6Pzv6ovMWout0su5qMnUODqawKyzQiaFy2cxS6Vi7beZHLNXkHJlkC2kmSNHDVt9WlllFjvvgFYIlopAhN1nIQ7heG_xAR_1BK3AEv4SQ="
+      },
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm6wWpIJDBSg8BQgsOZV4Xs7OmSyveehC5iaVtID3oBnxNbbJccWvAlWJTebJ51RLx9KUfUMTrc67B3Tk5JtbtNWW_-3sHPXMwXZTELbg-s-paIGSCOw2IwtnKq84hh8jZRWzC"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVN-c6wWEDTZKTBTY3R4uKFoSz_6KIldw2KtfArGCa6gWnnj-L2HHZA7x0VjlEypFHmhW1PVWvTAWKzaO7uMbVY337UZ8OPdS1dSMyooV4ZE1txOSMVzz09bMiMVpeKF8gTpc-65EsHGq59QvcCu-i8MpP"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYwJ6PbxiCqYiRNjaXDK21QXtCXWOUM8vCL68wOdMNRQwMukLOnGWLQlbryaMc7m9Zu_6NbFa78T2eQOtV8uXkgokl3NCOMt4eg2ID1BqfZRjQ2DacjjMfswoB0AHPlb6SAn0j"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH288SWcEIX81vDg9XN73wZe0tOz3oHy56vuO65k9-DgrsJ9YUCLtmCVqGMLzkNKgiKY02fNS8YYN5yocGcUpf5thIvBFDi413Ki3PKpDNX_Z9UGzL7al9CO90lDSWJzD8SALeRxNXw0eU="
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzPaRoHpuGTjTnMtMQ8E7IvMg2MsHjEieAMioboilo7uv0FkcOdS8NYHY0RQyXhHND2LwqDF5eQIgg7NSjF7CfSlVHVC3Jwg_A_71tMg1y1DpHmpN1KL-bNXKissqtESapug9zColNevzPhrAhGVvg"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm6wWpIJDBSg8BQgsOZV4Xs7OmSyveehC5iaVtID3oBnxNbbJccWvAlWJTebJ51RLx9KUfUMTrc67B3Tk5JtbtNWW_-3sHPXMwXZTELbg-s-paIGSCOw2IwtnKq84hh8jZRWzC"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVN-c6wWEDTZKTBTY3R4uKFoSz_6KIldw2KtfArGCa6gWnnj-L2HHZA7x0VjlEypFHmhW1PVWvTAWKzaO7uMbVY337UZ8OPdS1dSMyooV4ZE1txOSMVzz09bMiMVpeKF8gTpc-65EsHGq59QvcCu-i8MpP"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH288SWcEIX81vDg9XN73wZe0tOz3oHy56vuO65k9-DgrsJ9YUCLtmCVqGMLzkNKgiKY02fNS8YYN5yocGcUpf5thIvBFDi413Ki3PKpDNX_Z9UGzL7al9CO90lDSWJzD8SALeRxNXw0eU="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzPaRoHpuGTjTnMtMQ8E7IvMg2MsHjEieAMioboilo7uv0FkcOdS8NYHY0RQyXhHND2LwqDF5eQIgg7NSjF7CfSlVHVC3Jwg_A_71tMg1y1DpHmpN1KL-bNXKissqtESapug9zColNevzPhrAhGVvg"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmRvPRncx3_sv5JDrID8Kkd7z9GIHKcsDLd_uYUmohHC-RCKxpsvcb8FGwbu4WZV4-3PPDbmh_EQXUweS2_sY7Z0RHGDO7vdqWZuBq4tcgkffVkwH7NIzO5QtPhHJZcf77KX89"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR3-_0zUqD2V6DqenEzyL81vC5Lc6Pzv6ovMWout0su5qMnUODqawKyzQiaFy2cxS6Vi7beZHLNXkHJlkC2kmSNHDVt9WlllFjvvgFYIlopAhN1nIQ7heG_xAR_1BK3AEv4SQ="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVN-c6wWEDTZKTBTY3R4uKFoSz_6KIldw2KtfArGCa6gWnnj-L2HHZA7x0VjlEypFHmhW1PVWvTAWKzaO7uMbVY337UZ8OPdS1dSMyooV4ZE1txOSMVzz09bMiMVpeKF8gTpc-65EsHGq59QvcCu-i8MpP"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYwJ6PbxiCqYiRNjaXDK21QXtCXWOUM8vCL68wOdMNRQwMukLOnGWLQlbryaMc7m9Zu_6NbFa78T2eQOtV8uXkgokl3NCOMt4eg2ID1BqfZRjQ2DacjjMfswoB0AHPlb6SAn0j"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm6wWpIJDBSg8BQgsOZV4Xs7OmSyveehC5iaVtID3oBnxNbbJccWvAlWJTebJ51RLx9KUfUMTrc67B3Tk5JtbtNWW_-3sHPXMwXZTELbg-s-paIGSCOw2IwtnKq84hh8jZRWzC"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR3-_0zUqD2V6DqenEzyL81vC5Lc6Pzv6ovMWout0su5qMnUODqawKyzQiaFy2cxS6Vi7beZHLNXkHJlkC2kmSNHDVt9WlllFjvvgFYIlopAhN1nIQ7heG_xAR_1BK3AEv4SQ="
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVN-c6wWEDTZKTBTY3R4uKFoSz_6KIldw2KtfArGCa6gWnnj-L2HHZA7x0VjlEypFHmhW1PVWvTAWKzaO7uMbVY337UZ8OPdS1dSMyooV4ZE1txOSMVzz09bMiMVpeKF8gTpc-65EsHGq59QvcCu-i8MpP"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYwJ6PbxiCqYiRNjaXDK21QXtCXWOUM8vCL68wOdMNRQwMukLOnGWLQlbryaMc7m9Zu_6NbFa78T2eQOtV8uXkgokl3NCOMt4eg2ID1BqfZRjQ2DacjjMfswoB0AHPlb6SAn0j"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm6wWpIJDBSg8BQgsOZV4Xs7OmSyveehC5iaVtID3oBnxNbbJccWvAlWJTebJ51RLx9KUfUMTrc67B3Tk5JtbtNWW_-3sHPXMwXZTELbg-s-paIGSCOw2IwtnKq84hh8jZRWzC"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2muhvJIFhZF2EuKhWl7pAD4zFUImZ1iIuGykLeVUk2d4Jrr-n2RDw6Yi9gY6RkT9e8eFuH6JeI4yyzWC4jaENzCRGKIYSI8uT-VeQ8DRdrKptdjs0KCtlb9c="
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkfPjk_BW_J81yVsGlgPmHGH8jxHN7XBM8E-T717Bx7FfV_ZzbE8r45FuF0AzmwdMeSLKx_mPq3-GvlyogguvKv36lz8zZ8InxmWqenmL80oZGwZW6u_rB8Y11DCGHdw=="
+      },
+      {
+        "claim": "buildable_today",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2muhvJIFhZF2EuKhWl7pAD4zFUImZ1iIuGykLeVUk2d4Jrr-n2RDw6Yi9gY6RkT9e8eFuH6JeI4yyzWC4jaENzCRGKIYSI8uT-VeQ8DRdrKptdjs0KCtlb9c="
+      }
+    ],
+    "confidence": "high",
+    "notes": "",
+    "researched_at": "2026-07-09T14:43:14.993Z",
+    "pass": "first"
+  },
+  {
+    "name": "Gladly",
+    "id": 20,
+    "category": "Support and Helpdesk",
+    "one_liner": "Gladly is a customer service software that centralizes customer interactions across multiple channels into a single conversation timeline, enabling efficient and personalized support.",
+    "auth_methods": [
+      "Basic",
+      "OAuth2"
+    ],
+    "self_serve": "trial-gated",
+    "self_serve_detail": "A 30-day free trial is available for the Shopify plan, which is usage-based and has a spending cap. Other plans require a demo and are quote-based.",
+    "api_type": "REST",
+    "api_breadth": "moderate",
+    "api_breadth_detail": "The API covers managing customer profile data, interacting with customer timelines, retrieving order information, and enabling actions in external systems.",
+    "existing_mcp": "no",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "auth_methods",
+        "url": "https://help.gladly.com/hc/en-us/articles/4407908747417-Authentication"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://developer.gladly.com/rest-api/"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://apps.shopify.com/gladly"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://apps.shopify.com/gladly"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://developer.gladly.com/rest-api/"
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://developer.gladly.com/rest-api/"
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://developer.gladly.com/actions-api/"
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://developer.gladly.com/lookup-api/"
+      }
+    ],
+    "confidence": "high",
+    "notes": "",
+    "researched_at": "2026-07-09T15:19:42.965Z",
+    "pass": "first"
+  },
+  {
+    "name": "Slack",
+    "id": 21,
+    "category": "Communications and Messaging",
+    "one_liner": "Slack is a channel-based messaging platform that transforms how organizations communicate and work.",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "self_serve": "self-serve",
+    "self_serve_detail": "Developers can create a Slack app and obtain credentials by visiting the Slack API website and following the app creation process, which involves defining scopes and installing the app to a workspace.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The API covers a wide range of functionalities including messaging, channel management, user information, file handling, and workflow automation.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://api.slack.com/"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://api.slack.com/authentication/overview"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://api.slack.com/authentication/oauth-v2-cli"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://api.slack.com/authentication/oauth-v2-cli"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://api.slack.com/web-api"
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://api.slack.com/web-api"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://api.slack.com/web-api"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://slack.com/integrations"
+      },
+      {
+        "claim": "buildable_today",
+        "url": "https://api.slack.com/"
+      }
+    ],
+    "confidence": "high",
+    "notes": "",
+    "researched_at": "2026-07-09T15:19:39.068Z",
+    "pass": "first"
+  },
+  {
+    "name": "Twilio",
+    "id": 22,
+    "category": "Communications and Messaging",
+    "one_liner": "Twilio is a cloud communications platform that enables developers to build and scale communication features like voice calls, messaging, video chats, and email into their applications.",
+    "auth_methods": [
+      "API key",
+      "Basic"
+    ],
+    "self_serve": "self-serve",
+    "self_serve_detail": "Developers can sign up for a free trial account on the Twilio website to obtain API credentials (Account SID and Auth Token, or API Keys).",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "Twilio offers a wide range of APIs for messaging (SMS, MMS, WhatsApp), voice calls, video, email (SendGrid), authentication (Verify API), and customer data management.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXlyDHnyNmogWvE-VcsCWTDQ9kL4N0MLob4iG-XaFGMTxHRNA-nI9ZdkcSd9DvWibjpwmwMK3RF4jWM8_LUt34QxeJ3hKqlZKbJQoJueoTVwFewegykhnJH66E-yAx"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUljt0iSR6jP5XmxzeaCIYg-uvBwdR9Bs4F--wLOzjf0TtbCOOVCxJrNqmokwlfH2ulSbjUXCmtX-Fy4QXtjHYHwxD9hJPdlkez4er5OGqoOmbDSrqo4p57w9cuJn4"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmCli7mP0bWF2PEVthOz9D8_KNL1gD_smKkMEkDitcizlaMQo7YUdLDEXlNhMuXSObcA3O7zwYi_PVWaZiwr8LKopSNqq5CJAUj_ZbxaSUVIx12gHa6fSZefBroCN8-JxleJ-CNLc="
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG64a3Rk4W24TzIwSAGaibvP4-X1zx9bWRm5uQ-euFfIE87DSPBLjlsKSPEm3LsNGiaNmEUIO1qY_LVIv3FXCm18A4ih8Wl7IAX1TQ_TTl5sp5e03Eq72Ws9dvvjoc9nHk="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXlyDHnyNmogWvE-VcsCWTDQ9kL4N0MLob4iG-XaFGMTxHRNA-nI9ZdkcSd9DvWibjpwmwMK3RF4jWM8_LUt34QxeJ3hKqlZKbJQoJueoTVwFewegykhnJH66E-yAx"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXlyDHnyNmogWvE-VcsCWTDQ9kL4N0MLob4iG-XaFGMTxHRNA-nI9ZdkcSd9DvWibjpwmwMK3RF4jWM8_LUt34QxeJ3hKqlZKbJQoJueoTVwFewegykhnJH66E-yAx"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoJNeRdFhqClWPWTnDHm42_rpyTi_XBfZkEvOFQsk40BRmw9V5ZedMHoeOi_cdU2OpAdX2z8YwwdWl3pVlMgMuyiqe5Ls242mAMU_iME23q83qVHeRSu-iQA="
+      }
+    ],
+    "confidence": "high",
+    "notes": "",
+    "researched_at": "2026-07-09T15:19:10.164Z",
+    "pass": "first"
+  },
+  {
+    "name": "Discord",
+    "id": 26,
+    "category": "Communications and Messaging",
+    "one_liner": "A free voice and text chat app for communities ranging from gamers to education and businesses.",
+    "auth_methods": [
+      "OAuth2",
+      "Token"
+    ],
+    "self_serve": "self-serve",
+    "self_serve_detail": "Developers can obtain API credentials (Client ID and Client Secret for OAuth2, or Bot Tokens) directly from the Discord Developer Portal without sales interaction.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The API covers a wide range of functionalities including user and guild management, message handling, bot interactions, application commands, and more.",
+    "existing_mcp": "yes-community",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://discord.com/"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://discord.com/developers/docs/topics/oauth2"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://discord.com/developers/docs/reference/authentication"
+      },
+      {
+        "claim": "self_serve",
+        "url": "https://discord.com/developers/applications"
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://discord.com/developers/applications"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://discord.com/developers/docs/intro#api-overview"
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://discord.com/developers/docs/intro#api-overview"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://discord.com/developers/docs/resources/channel#list-guild-channels"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://github.com/SaseQ/discord-mcp"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://github.com/BrainDAO/mcp-discord"
+      }
+    ],
+    "confidence": "high",
+    "notes": "",
+    "researched_at": "2026-07-09T15:20:06.079Z",
+    "pass": "first"
+  },
+  {
+    "name": "Aircall",
+    "id": 29,
+    "category": "Communications and Messaging",
+    "one_liner": "Aircall is a cloud-based phone system and call-center platform that provides REST APIs and webhooks for accessing calls, contacts, users, numbers, and other related resources.",
+    "auth_methods": [
+      "Basic",
+      "OAuth2"
+    ],
+    "self_serve": "paid-plan",
+    "self_serve_detail": "Developers can generate API keys from the Aircall Dashboard under Integrations & API > API Keys. However, sending messages via the Message API requires the Aircall Professional plan.",
+    "api_type": "REST",
+    "api_breadth": "broad",
+    "api_breadth_detail": "The API covers core functionalities such as managing calls, users, teams, numbers, and contacts, as well as enabling messaging and webhook functionalities.",
+    "existing_mcp": "yes-official",
+    "buildable_today": "yes",
+    "main_blocker": "none",
+    "evidence": [
+      {
+        "claim": "one_liner",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKdjQ-MFIk81mpPWUqzzINCv04hXqEkeQhMy7p-IRBcQ8tCl7IPVIg9aM39NISsM7juOldhY2cWSJQviGqSx7afxKrXv2waEowEcPe1DeJ2WZfWBOB_Axrx7R7k07sWDVkAgO2PYlAAsKrEfW4PL0J04Cogmd7"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKdjQ-MFIk81mpPWUqzzINCv04hXqEkeQhMy7p-IRBcQ8tCl7IPVIg9aM39NISsM7juOldhY2cWSJQviGqSx7afxKrXv2waEowEcPe1DeJ2WZfWBOB_Axrx7R7k07sWDVkAgO2PYlAAsKrEfW4PL0J04Cogmd7"
+      },
+      {
+        "claim": "auth_methods",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIlCU1smBkz-T97JbJxEUaKSMZ19UTzSrVPReh1rlQumsk0C5Jkvun00lHGktrgQT9IlNQ_sKrwvHrDoTeHRI-f7PCZkGiQhq6Nb8WCWo89gIMnAfHhhYudgxq1MvdV6azGgGLxg=="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEHocwMx68jY1PNI1Ie2NtdKGSgMoo6wSfER5TdG38vXNtx9M0xontq6G_Xb6iRpv_Pw_mezlH4658xfLdG06ihHH65mLrvGCjP9OTrV6EhDIgbM3QZfXA27R_tt3BGjseL-hn1RNwUbuoEx3TQljAGko="
+      },
+      {
+        "claim": "self_serve_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQSnmHp6glLpGBnlkprgcx-x6jaPPezXsHzEVyTmZkP1eaLQWtV2tHnWy_enig5rxnot9_AT1SFravSKKrPbGQ_OnnIcYX_XEXbcaj1p8S6mKstuisxOyePMBjOIB94rMLFF3lH6JJt3ahZNoP1UrwQGMT1G6vcuWbKuoGG1Q_0XRV"
+      },
+      {
+        "claim": "api_type",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIlCU1smBkz-T97JbJxEUaKSMZ19UTzSrVPReh1rlQumsk0C5Jkvun00lHGktrgQT9IlNQ_sKrwvHrDoTeHRI-f7PCZkGiQhq6Nb8WCWo89gIMnAfHhhYudgxq1MvdV6azGgGLxg=="
+      },
+      {
+        "claim": "api_breadth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKdjQ-MFIk81mpPWUqzzINCv04hXqEkeQhMy7p-IRBcQ8tCl7IPVIg9aM39NISsM7juOldhY2cWSJQviGqSx7afxKrXv2waEowEcPe1DeJ2WZfWBOB_Axrx7R7k07sWDVkAgO2PYlAAsKrEfW4PL0J04Cogmd7"
+      },
+      {
+        "claim": "api_breadth_detail",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKdjQ-MFIk81mpPWUqzzINCv04hXqEkeQhMy7p-IRBcQ8tCl7IPVIg9aM39NISsM7juOldhY2cWSJQviGqSx7afxKrXv2waEowEcPe1DeJ2WZfWBOB_Axrx7R7k07sWDVkAgO2PYlAAsKrEfW4PL0J04Cogmd7"
+      },
+      {
+        "claim": "existing_mcp",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTxRj3IkGzEU0af0p_P-186Hg9IcOhOjJVWHAwiugqkjxnibJH0RN5lPOZ0OZ7KZsHPx4rPhrvMHSkYOuuzE8WLqdMDwEPXAYium_l9f6PoHXzBVl1sUTjfBLNvz1l74SwLucSMwnUIunW8d7tWA9XbZg0FL0Cg5iBOcsq1-8ghu8Myp2-tJ3Ibm5d84hI"
+      }
+    ],
+    "confidence": "high",
+    "notes": "",
+    "researched_at": "2026-07-09T15:20:30.570Z",
+    "pass": "first"
+  }
+]

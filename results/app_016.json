@@ -1,0 +1,76 @@
+{
+  "name": "LiveAgent",
+  "id": 16,
+  "category": "Support and Helpdesk",
+  "one_liner": "LiveAgent is an integrated customer support software offering ticketing, live chat, social helpdesk, and voice helpdesk functionalities.",
+  "auth_methods": [
+    "API key",
+    "Basic"
+  ],
+  "self_serve": "self-serve",
+  "self_serve_detail": "Developers can obtain API keys by signing up for a free 30-day trial account and navigating to Configuration > System > API within their LiveAgent admin panel.",
+  "api_type": "REST",
+  "api_breadth": "broad",
+  "api_breadth_detail": "The API covers core helpdesk functionalities, allowing management of companies, conversations (tickets/chats), customers, agents, departments, and knowledge base entries, with capabilities for data retrieval, creation, and deletion.",
+  "existing_mcp": "yes-community",
+  "buildable_today": "yes",
+  "main_blocker": "none",
+  "evidence": [
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWecH1L89ltXuhOoyR3TtHUyvBUoUtCehkyYjAjUM26Gm9WQs33MMlDJAgo46_T6RZPdF4IJTyD0EO9OLU5IdWc53Hr0YZbR-JUNWEtAynxhOJvSQQFQzEGK8NmKQl4NDcD01-2DZEvcMmtWVj"
+    },
+    {
+      "claim": "API key",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3opdFHAc1PW0ctnMNKk8T_5Avw2BqV2BjMKYBK03gM4udNfjosJcS7nj9gdJOVMKQzdtNY2kThD87HbZA7rXSiojQEEYuCVy1Y5yHaQnsuNGjSMOHeJXreIHZX5nj21t4V2jc2h9G"
+    },
+    {
+      "claim": "Basic",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxxFWlOuUXDgywo1R9GUw_5XHKRfhZnGWFkarRcDc88CJ3WlxAUl2eSnMxpReusSoeSJsfEsIAvy39U32CTzG_1fArw9TPyhwRVcpeLDBf-oaYaaiCV7P3ggutnywE-lr6b5TeolxpU8IRZNDS"
+    },
+    {
+      "claim": "self-serve",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZW19d9LR54VV74M6IE7AK3jPMGUoi9jOTJK8TDi_2q3DKJS_kSCeHeouSI6tjzFRfJ3fzEscOsenLvwLZUIJZcEpY6aD2esFamRSxn4mHJtQJR-CJZK1AvC33Jqw"
+    },
+    {
+      "claim": "self-serve",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgJP5x68MaNCmXWx4JvxscEsCL6uNq9PWKd4GzngElhz7dw_JRpzeeNSIM__nQ9wtqiPYjw7p74JuO6CWorJllYvOimcnZhmzLr56OUsyoosrF8-8pzfTHL9mkMhfTlKmb88wKoLc"
+    },
+    {
+      "claim": "self-serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgJP5x68MaNCmXWx4JvxscEsCL6uNq9PWKd4GzngElhz7dw_JRpzeeNSIM__nQ9wtqiPYjw7p74JuO6CWorJllYvOimcnZhmzLr56OUsyoosrF8-8pzfTHL9mkMhfTlKmb88wKoLc"
+    },
+    {
+      "claim": "self-serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElcg1y63IBeihyW4cTBwHunvSJySnmuvOCzRW9Hy8FxAb_GptVoTPuDu3tJgR5eMBAkIVSs8IYtE_KTr6qefNtWxQg2h9i-O1-TqkwUfKJqL28Ih7h19hQIG4"
+    },
+    {
+      "claim": "api_type",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWecH1L89ltXuhOoyR3TtHUyvBUoUtCehkyYjAjUM26Gm9WQs33MMlDJAgo46_T6RZPdF4IJTyD0EO9OLU5IdWc53Hr0YZbR-JUNWEtAynxhOJvSQQFQzEGK8NmKQl4NDcD01-2DZEvcMmtWVj"
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiKtlb8QGHD2Sig8jvGdRgBy7O0nChV12YVzX--7BL_qENqiLlaMYzqVh6FIKVVRA9aSnwdJMWTJbvru8ksLFVlQwV9Q6axxwFAOY37UE_pSNq1n-EfUIDZR_2xE8StkaeUQ=="
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiKtlb8QGHD2Sig8jvGdRgBy7O0nChV12YVzX--7BL_qENqiLlaMYzqVh6FIKVVRA9aSnwdJMWTJbvru8ksLFVlQwV9Q6axxwFAOY37UE_pSNq1n-EfUIDZR_2xE8StkaeUQ=="
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxMMDJfsgPp4EDaVumdbevUAHYcJ5Zf5xkx58xFKyM7CwqkeoJTSIYLhv7pInX-qRUmPM4lK-O_e9b-aOQyUjZeTLLxJV7OgBoqkeZRJ3AgUQpTMAj0h5nu6QWw245JARgWvnfBSxuhXJ6-pIo8CnkiGa45n1g"
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgJP5x68MaNCmXWx4JvxscEsCL6uNq9PWKd4GzngElhz7dw_JRpzeeNSIM__nQ9wtqiPYjw7p74JuO6CWorJllYvOimcnZhmzLr56OUsyoosrF8-8pzfTHL9mkMhfTlKmb88wKoLc"
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiKtlb8QGHD2Sig8jvGdRgBy7O0nChV12YVzX--7BL_qENqiLlaMYzqVh6FIKVVRA9aSnwdJMWTJbvru8ksLFVlQwV9Q6axxwFAOY37UE_pSNq1n-EfUIDZR_2xE8StkaeUQ=="
+    }
+  ],
+  "confidence": "high",
+  "notes": "The API documentation (v3) is primarily accessible from within a LiveAgent account, though a support article provides a direct link structure. The general 'Live Agent API' guide mentions OAuth 2.0 and JWT, but LiveAgent's specific documentation emphasizes API keys and username/password for its REST API.",
+  "researched_at": "2026-07-09T14:42:46.367Z",
+  "pass": "first"
+}

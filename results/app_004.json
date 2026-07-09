@@ -1,0 +1,117 @@
+{
+  "name": "Attio",
+  "id": 4,
+  "category": "CRM and Sales",
+  "one_liner": "Attio is a data-driven, AI-native CRM built for go-to-market teams that offers a flexible, customizable data model, automatic enrichment, and AI features to manage customer relationships and automate workflows.",
+  "auth_methods": [
+    "OAuth2",
+    "API key",
+    "Basic"
+  ],
+  "self_serve": "self-serve",
+  "self_serve_detail": "Developers can obtain API keys by navigating to 'Workspace settings' -> 'Developers' -> '+ New access token' in their Attio account, selecting appropriate scopes, and copying the generated token, which is available on all plans including the free tier.",
+  "api_type": "REST",
+  "api_breadth": "broad",
+  "api_breadth_detail": "The Attio REST API provides full read and write access to CRM data, enabling management of contacts, companies, deals, users, lists, custom objects, attributes, and webhooks for real-time event subscriptions.",
+  "existing_mcp": "yes-official",
+  "buildable_today": "yes",
+  "main_blocker": "none",
+  "evidence": [
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaAbdLT4JtwXbK83vi9kJChUz4GnCIsLKroBl4AkLmJ7lYEOS9rWeVE7_aE5xdI5ETKxr-E0p42YnVOmff3emJhRfE2eUlogoR0Kql5eKKX6txznfCQVzsIIV-yxty5c_4BiklAK8HG4Mo7-2QdbvLYvLIGghlVIBydo-ZdY8iEJr9OoAhfRh33b0"
+    },
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDwNHT2xp7gP5IAPkwaE5FXrKs43_2gO55Eo2rpgIK62nnKYO0YtR5u_7ZaIJyJB1sfTB_aG79PhLvTG-fbbZGVrw-7qvxldwqhpsXixZGhwpkpGr9tOWfSXuGiWTO3QVtXjhl_7BHnd2Gy3Zv5hlO3aOKgcmy24CM3bxBEvvXZun9VnzI5s0Ha9PXD-k"
+    },
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKs6gjXrdSndLdyU9yM_HzMhqTDntNV2SW4AhMjQdQLCIlWPvur6vvC8XD1Pz91yn3cB_lB0cQbpvNH_pfpJYvZbsnXY4ipGZX7WRClYs_bdOl-9F0ZrGpd7RKgKHuux3LooQ-9JXxTQ=="
+    },
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHqDfXO4a88g7D9choQcsxGDEKdKM96_s9LM2yeGTdsL9l8zKd_Jkd0TeOHBimwy4hPovkZaG5p9ErLsnyVJ9Af3dhGf9av3HJxvSRue0zeGXWqWxstCvcx--0_ZfickTfR_jdzCSuZ3M8ZeP1I6JVzJIhkkE3"
+    },
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEAl8G22mfRP_QlaL4_gmbmcHPlqoX7L02NdHEs_jOqD9GYQX7oY-cVExJ9hqBm06HOLJqcZymgK3DzP-rqJCckMlPANH_hVXcdx58_Q=="
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUarTU1VYXHkVANiZTkFzODnjXuQjWOTgPoo1STcIt2aY-W0ijwN0M61X8cwCfM_Y2wWk4fDsPD8A9aQrmFJG9eivydjPpBFYdQ_pFWLmKL44R_eH3oaIrHc5bYT7FKc0-YK8fBNKsz81GkqMzT7kl"
+    },
+    {
+      "claim": "self_serve",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGD1TMGX0RKln18ayjQI5777d1RU2pzD5bKQTKP-9BA7jb_KoiRhYVvivyJapMTLHAJ3ygVWzaYtI5LlGNy-7i0TWSHPhpy45RQXeSUR77SBIR4Y58="
+    },
+    {
+      "claim": "self_serve",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMVywv2WsQKAKq7mho7BPkk1pXAEFQO3H1Fp4iIEtkMgT-h62LqxT1ln5i6KbfEhr6Y7nNnslEeoM35o7YwNPW2mWuVHI7wQyT3fj5V-KZ2fhkkN8GKIfIAjnMsoLe7gae7UQAREM77zPlsfJz7aYnqHpKrpSLP-vE-QwJRBMWW1RQL-wvyXFxKunUZjTW0Q=="
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ4YK3EK-Ao6uHynvMvA0zxa8MaRM6wqNCMESeWsvypdracpsBlLu2n1fmYKU-cNk1L0nJyLAuiGc4ip4rVQzYHVdBE4HDEp62JSVD2z_ZNAF0gp68Xdg=="
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLaP_ULQKv8xKVzvxk-RRMwx-6zs1C26Klr2ty6yQwnX7qVCjGLPE6iAD2d_hA3PRdJRvwY2kOWOkDK4izdnGv2vU_JLxY1jYaAhF0so2xYHtXtr_Vezmwrm5Bu-eBq8tR5RcXWe2MEHRVn_FVm5heYGrEiR4ZrsZ2JJshRKTYId8F5SizF8O2w7sHQaBlUZp-jbfvvPgc3_MgKdoT09tyIA=="
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUUG1LETCqzAlYgDvdmdoPRMSuYtIluegliDPMK_6NpcTkwecDRM4KkJ7HR2T1BeW9aVJ4NtOWzgWsbz92W3D9qD7IjI9_KUIgcOKKRMkfe2foI_4baaxIVTCrty_q944GNmseOYk92-xAWkJxG5iYoOghOzHUwQ=="
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUarTU1VYXHkVANiZTkFzODnjXuQjWOTgPoo1STcIt2aY-W0ijwN0M61X8cwCfM_Y2wWk4fDsPD8A9aQrmFJG9eivydjPpBFYdQ_pFWLmKL44R_eH3oaIrHc5bYT7FKc0-YK8fBNKsz81GkqMzT7kl"
+    },
+    {
+      "claim": "api_type",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqc9kOyGHoZ2fqlotImW_7dV8DEf9gBYMqHNbIGbuVsCq0PDPuasYI7ekPx2vrtTSYeJmI5n2niM43JZA6pG1CTATugB0rgEuBobk_fGkrW7r2uwy6EwpyckBa0_tiFbYyIsA="
+    },
+    {
+      "claim": "api_type",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5Wlj3I1cR-4DP-JGtqrJjSH900qdSlN7YfDWD21XYQh2LPyqSWgE5rs70VyCKCqp1SU4izjqsPVgtRloeRM75uXL16EN1nVoFToT33lvZbRomQsrsUqKs2KGjifVvgQ=="
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDwNHT2xp7gP5IAPkwaE5FXrKs43_2gO55Eo2rpgIK62nnKYO0YtR5u_7ZaIJyJB1sfTB_aG79PhLvTG-fbbZGVrw-7qvxldwqhpsXixZGhwpkpGr9tOWfSXuGiWTO3QVtXjhl_7BHnd2Gy3Zv5hlO3aOKgcmy24CM3bxBEvvXZun9VnzI5s0Ha9PXD-k"
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLaP_ULQKv8xKVzvxk-RRMwx-6zs1C26Klr2ty6yQwnX7qVCjGLPE6iAD2d_hA3PRdJRvwY2kOWOkDK4izdnGv2vU_JLxY1jYaAhF0so2xYHtXtr_Vezmwrm5Bu-eBq8tR5RcXWe2MEHRVn_FVm5heYGrEiR4ZrsZ2JJshRKTYId8F5SizF8O2w7sHQaBlUZp-jbfvvPgc3_MgKdoT09tyIA=="
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5Wlj3I1cR-4DP-JGtqrJjSH900qdSlN7YfDW21XYQh2LPyqSWgE5rs70VyCKCqp1SU4izjqsPVgtRloeRM75uXL16EN1nVoFToT33lvZbRomQsrsUqKs2KGjifVvgQ=="
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEr-i3-57Ul6qt-nGcQCI3BGulbOt7htfNasISsEAGvrOEvzO9nzb6O637ZP6fC9m2gtWiHjhMbGAMKBX6v1RAE_fefKyOgrfQhiXNydemp5JFwcP8FPo31bAOPs4z9gFw="
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5Wlj3I1cR-4DP-JGtqrJjSH900qdSlN7YfDW21XYQh2LPyqSWgE5rs70VyCKCqp1SU4izjqsPVgtRloeRM75uXL16EN1nVoFToT33lvZbRomQsrsUqKs2KGjifVvgQ=="
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEr-i3-57Ul6qt-nGcQCI3BGulbOt7htfNasISsEAGvrOEvzO9nzb6O637ZP6fC9m2gtWiHjhMbGAMKBX6v1RAE_fefKyOgrfQhiXNydemp5JFwcP8FPo31bAOPs4z9gFw="
+    },
+    {
+      "claim": "buildable_today",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUarTU1VYXHkVANiZTkFzODnjXuQjWOTgPoo1STcIt2aY-W0ijwN0M61X8cwCfM_Y2wWk4fDsPD8A9aQrmFJG9eivydjPpBFYdQ_pFWLmKL44R_eH3oaIrHc5bYT7FKc0-YK8fBNKsz81GkqMzT7kl"
+    },
+    {
+      "claim": "buildable_today",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLaP_ULQKv8xKVzvxk-RRMwx-6zs1C26Klr2ty6yQwnX7qVCjGLPE6iAD2d_hA3PRdJRvwY2kOWOkDK4izdnGv2vU_JLxY1jYaAhF0so2xYHtXtr_Vezmwrm5Bu-eBq8tR5RcXWe2MEHRVn_FVm5heYGrEiR4ZrsZ2JJshRKTYId8F5SizF8O2w7sHQaBlUZp-jbfvvPgc3_MgKdoT09tyIA=="
+    },
+    {
+      "claim": "buildable_today",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqc9kOyGHoZ2fqlotImW_7dV8DEf9gBYMqHNbIGbuVsCq0PDPuasYI7ekPx2vrtTSYeJmI5n2niM43JZA6pG1CTATugB0rgEuBobk_fGkrW7r2uwy6EwpyckBa0_tiFbYyIsA="
+    }
+  ],
+  "confidence": "high",
+  "notes": "The 'MCP server' is an interesting feature specifically for AI agents, allowing them to interact with Attio. While API access is available on all plans, including free, there are limits on objects, records, and automation credits depending on the plan.",
+  "researched_at": "2026-07-09T14:41:22.264Z",
+  "pass": "first"
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Close",
+  "id": 8,
+  "category": "CRM and Sales",
+  "one_liner": "Close CRM is a robust customer relationship management software designed to enhance sales processes for startups and small to medium-sized businesses, offering tools for lead management, communication, and automation.",
+  "auth_methods": [
+    "OAuth2",
+    "API key"
+  ],
+  "self_serve": "trial-gated",
+  "self_serve_detail": "Developers can obtain API keys by logging into their Close CRM account, navigating to Settings > Developer > API Keys, and creating a new API key, which is available during the free trial.",
+  "api_type": "REST",
+  "api_breadth": "broad",
+  "api_breadth_detail": "The API allows for creating, retrieving, updating, and deleting leads, contacts, opportunities, and activities, managing custom fields, and utilizing webhooks for real-time notifications.",
+  "existing_mcp": "yes-official",
+  "buildable_today": "yes",
+  "main_blocker": "none",
+  "evidence": [
+    {
+      "claim": "one_liner",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG603AuI_8ZNTjQvO30p3KB2BYA6h6f0jmA3zCqzX0rbe3bpzsNuT-wVm5Q25oImWqbEOcCpdZ_rvDUuNMOnxDBHp4pycQytOJAviTXlFKFLe4Q8RWhFnUz5kxVeCvN30_O1jzEH4naNlGASJcDKckh4Fs="
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG603AuI_8ZNTjQvO30p3KB2BYA6h6f0jmA3zCqzX0rbe3bpzsNuT-wVm5Q25oImWqbEOcCpdZ_rvDUuNMOnxDBHp4pycQytOJAviTXlFKFLe4Q8RWhFnUz5kxVeCvN30_O1jzEH4naNlGASJcDKckh4Fs="
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEt4BSUtvu1hdfwux1Jd4PjNbvYzW26JCbc6vdquybag8Z7-yrdVhubsxWRRSRJ4fT3JBC3fktQZ130_TgA0YlZw-kyp0TzjqQy8uL7h-tUeTCb1Boc-Lwsjb8VmFiKkdTAl4="
+    },
+    {
+      "claim": "self_serve",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3Vbj5BcJzCQ9JcJhDj7GFFf0oWOK_dKtWHjfAfSvvEwXG88fv96GJEaWWea-TqUkpCYs4svvpiWVkjDN7mbFnBgOKEXsQGU59rAbzoN2rV9rne2U6ELHuI5X5vR6O5uIPAH37kbs="
+    },
+    {
+      "claim": "self_serve",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM23QfC-e_niUSppi_Bjab1xd6ahWjcPa5GxY4v3e16RL1cnoZ07vE3iYVS905NJK-Hl2l3Gt-X8mPdQWpn_ZnL5GyNbdly8lG7MDm6Bwen2RdBz2XHf1K5tH_VFMLHZRakCLCIb3wkwUWIKXYgIU="
+    },
+    {
+      "claim": "self_serve",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLbzBr70Wr1OocLtfiUNvVvGnUv_5PTFIBqpPqzDXm6ujnN19iMLTqBc1Ev_oiDZLMc2pSEwDFhwKRYmPRB1mHFkdj5zrGGUIUv-AqYjjNV_J94WBK1c-l_OtkJYv4QMYNT_BR7gl0Zw4="
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2ML7DRPMQxYd-hrEqulZ7sjUrLD2Ej0m2WJPHFPD4XQtaRM9s7azaZrjO17cMqYCtrbrhnjd9DUOLYfouVlcy0T6w3eJyLpdwlGFf-CKOr9BhEyvX79NMlPAPxQZAYwRKbzOXHnn6IuEcEDoC"
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgzZt6A4_f2k3pLxjvzKg0fDIHsJrrVlzDqs7Cvd_AXaOn8_Bi35-ZV5A1ens8P1jTBPYTR73g4oOzpY6NrFoy_1ZuVAtq7R07N88DGyHHZ77oOgciVrInOW-aGHVl14ByBUx--yHdQ8yQ3RrxcD63IkhwY4G-8qz2GkoE0MKORrWNnMEbyqbLTWEn9wBo8HR1AA="
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoIcatF26LC7VJLCLNwy6QgDx-PQbZEY9DeDAqn0doKkZxoUJXmQmTIcJJXyOy-SyzHcYCOox2rEZ_Nn3zxDCYPoHqQEyXrmf0SaovM3JTwG6b0cY0xJHYDlTT7KOh3TP10SBPFmb165CmSpn-ouAlOaBQWuXafcDiTZ_C"
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGgvu4od4cjD5id9kEi_VWxXo_B_n-_W5trd1dDZ-_Tpb1XMgI8dFAxepYdbwogxS0mfJGeeoFaT7vAznReB_HVRZpZ0AhiEuMwc7D0K_BFz6l3RduMT12YdC9d7Zjehq4ppcNkw=="
+    },
+    {
+      "claim": "api_type",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEt4BSUtvu1hdfwux1Jd4PjNbvYzW26JCbc6vdquybag8Z7-yrdVhubsxWRRSRJ4fT3JBC3fktQZ130_TgA0YlZw-kyp0TzjqQy8uL7h-tUeTCb1Boc-Lwsjb8VmFiKkdTAl4="
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG603AuI_8ZNTjQvO30p3KB2BYA6h6f0jmA3zCqzX0rbe3bpzsNuT-wVm5Q25oImWqbEOcCpdZ_rvDUuNMOnxDBHp4pycQytOJAviTXlFKFLe4Q8RWhFnUz5kxVeCvN30_O1jzEH4naNlGASJcDKckh4Fs="
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB5QP0XJdrruTY6M8DxVwUES-_p9jXQA2kNrGuLqGtKMjptAa1cCBo2ZW1FVgMG5wCgvFTflJDXzzBC6_fpk4kt9kD5hBsysEM7OG9lzcCnHWgohsY4eI="
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEt4BSUtvu1hdfwux1Jd4PjNbvYzW26JCbc6vdquybag8Z7-yrdVhubsxWRRSRJ4fT3JBC3fktQZ130_TgA0YlZw-kyp0TzjqQy8uL7h-tUeTCb1Boc-Lwsjb8VmFiKkdTAl4="
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG603AuI_8ZNTjQvO30p3KB2BYA6h6f0jmA3zCqzX0rbe3bpzsNuT-wVm5Q25oImWqbEOcCpdZ_rvDUuNMOnxDBHp4pycQytOJAviTXlFKFLe4Q8RWhFnUz5kxVeCvN30_O1jzEH4naNlGASJcDKckh4Fs="
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8FD5qb5l0NtlcXYgAiZTnqIRU13uuLkpYqHIHfEobknu4TDmLV6gRFJDkNY-6CBFVNXcD88YnTdYSU4RuVzITh7CA-IT___kYvSnab51OD3gWmkVIi0OB_A6cxjkncaSX4xo8drdrjEdzbNWbqFuB"
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHacLyJFMx8QCaAswzXg12_Qoj0GkhFtHKP7K9H9MNo_Md1cmHiBwRqRH1E-p4A8vSJ1y_1fbgTa72h6M42LOIyDL76gxGSenwdLwzXh1UZsjulSP8jALND6SHJ2WOvnM8="
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2wgH6qnrbP1pkuXV5GwjodQIxySgD5hD0d2tlV3aEtNJrQFLPw7n6uvguowD6D5Gk0AYWhZB33NTa96903Cjt5ECCzpFRZBHMHrICuvBMkdvcJLe2StvEvY3Nd6wKcLSszMo="
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMTC1ON7x530RoCnXGK7T58MVBLGj-3fazt0rYFWp2cZKsg4ttoyI0QYXw-KQXYvPoY_Kvr0M9jKXmEVcdPueCRgCYlePvUIiWizXEdiQZciYsMh7NKw1sSZo="
+    },
+    {
+      "claim": "notes",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB5QP0XJdrruTY6M8DxVwUES-_p9jXQA2kNrGuLqGtKMjptAa1cCBo2ZW1FVgMG5wCgvFTflJDXzzBC6_fpk4kt9kD5hBsysEM7OG9lzcCnHWgohsY4eI="
+    }
+  ],
+  "confidence": "high",
+  "notes": "Close also mentions a 'Model Context Protocol for AI agents' in its developer platform, which could be relevant for future agent toolkits.",
+  "researched_at": "2026-07-09T14:41:51.354Z",
+  "pass": "first"
+}

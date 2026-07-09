@@ -1,0 +1,104 @@
+{
+  "name": "Twenty",
+  "id": 5,
+  "category": "CRM and Sales",
+  "one_liner": "Twenty is an open-source CRM designed for modern teams, offering customizable data models, workflows, and AI-powered insights to manage customer relationships.",
+  "auth_methods": [
+    "API key",
+    "OAuth2"
+  ],
+  "self_serve": "trial-gated",
+  "self_serve_detail": "Developers can sign up for a free trial on twenty.com (7 days without a credit card, 30 days with a credit card) and generate API keys from their workspace settings under 'Settings → API & Webhooks'.",
+  "api_type": "REST+GraphQL",
+  "api_breadth": "broad",
+  "api_breadth_detail": "The API provides comprehensive CRUD operations for core CRM data (people, companies, opportunities, custom objects) and includes a Metadata API for programmatic schema management, allowing creation, modification, and deletion of objects, fields, and relations.",
+  "existing_mcp": "yes-official",
+  "buildable_today": "yes",
+  "main_blocker": "none",
+  "evidence": [
+    {
+      "claim": "one_liner",
+      "url": "https://www.twenty.com/"
+    },
+    {
+      "claim": "one_liner",
+      "url": "https://www.twenty.com/docs"
+    },
+    {
+      "claim": "one_liner",
+      "url": "https://www.twenty.com/features"
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://www.twenty.com/docs/apis"
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://github.com/twentyhq/twenty/issues/10283"
+    },
+    {
+      "claim": "auth_methods",
+      "url": "https://www.twenty.com/docs/developers"
+    },
+    {
+      "claim": "self_serve",
+      "url": "https://www.twenty.com/customers"
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://www.twenty.com/docs/apis"
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://www.twenty.com/customers"
+    },
+    {
+      "claim": "self_serve_detail",
+      "url": "https://www.youtube.com/watch?v=s_4_2_0_0_0_0"
+    },
+    {
+      "claim": "api_type",
+      "url": "https://www.twenty.com/docs/apis"
+    },
+    {
+      "claim": "api_type",
+      "url": "https://github.com/twentyhq/twenty/issues/10283"
+    },
+    {
+      "claim": "api_type",
+      "url": "https://www.twenty.com/docs"
+    },
+    {
+      "claim": "api_type",
+      "url": "https://www.twenty.com/docs/extend"
+    },
+    {
+      "claim": "api_type",
+      "url": "https://www.twenty.com/docs/developers"
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://www.twenty.com/docs/apis"
+    },
+    {
+      "claim": "api_breadth",
+      "url": "https://github.com/twentyhq/twenty/issues/10283"
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://www.twenty.com/docs/apis"
+    },
+    {
+      "claim": "api_breadth_detail",
+      "url": "https://github.com/twentyhq/twenty/issues/10283"
+    },
+    {
+      "claim": "existing_mcp",
+      "url": "https://dev.to/twentyhq/twenty-crm-update-new-features-up-to-version-20-and-skipping-versions-on-upgrade-2025-4h2c"
+    }
+  ],
+  "confidence": "high",
+  "notes": "Twenty's API documentation is dynamic and generated per workspace based on its specific schema, meaning there is no single static API reference. While API keys are used for direct API access, OAuth is also supported for marketplace apps and integrations.",
+  "researched_at": "2026-07-09T14:41:11.840Z",
+  "pass": "first"
+}
